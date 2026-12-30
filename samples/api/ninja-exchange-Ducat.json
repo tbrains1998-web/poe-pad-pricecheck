@@ -1,0 +1,55 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.008005
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "merricks-ducat",
+   "primaryValue": 51.91,
+   "volumePrimaryValue": 1082,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01926,
+   "sparkline": {
+    "totalChange": 220.7,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     220.7
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "merricks-ducat",
+   "name": "Merrick's Ducat",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVlcHdhdGVyL0R1Y2F0QWJ5c3NhbCIsInNjYWxlIjoxfV0/fba53bdbf2/DucatAbyssal.png",
+   "category": "Ducats",
+   "detailsId": "merricks-ducat"
+  }
+ ]
+}

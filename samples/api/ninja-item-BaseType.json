@@ -1,0 +1,959 @@
+{
+ "lines": [
+  {
+   "id": 168132,
+   "name": "Goliath Talisman",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9UYWxpc21hbldoaXRlMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/8f8a4eaa88/TalismanWhite1.png",
+   "levelRequired": 85,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "flavourText": "\"This land was always harsh and brutal,\never seeking ways to kill and maim us.\nWe had to grow and change to survive,\nbut each clan had its own ideas how...\"",
+   "itemType": "Amulet",
+   "chaosValue": 55234,
+   "exaltedValue": 106219,
+   "divineValue": 455.7,
+   "count": 1,
+   "detailsId": "goliath-talisman-85-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 33625,
+   "name": "Crimson Round Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckRleDQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/f50adf0569/ShieldStrDex4.png",
+   "levelRequired": 85,
+   "variant": "Crusader",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 14544,
+   "exaltedValue": 27969,
+   "divineValue": 120.0,
+   "count": 1,
+   "detailsId": "crimson-round-shield-85-crusader",
+   "listingCount": 1
+  },
+  {
+   "id": 10512,
+   "name": "Eye Gouger",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9DbGF3NSIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/1d5586ea56/Claw5.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Claw",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "eye-gouger-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 11557,
+   "name": "Coronal Maul",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVHdvSGFuZE1hY2U4IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/d7f01f7a37/TwoHandMace8.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Two Handed Mace",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "coronal-maul-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 37365,
+   "name": "Sleek Coat",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5RGV4SW50MkIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/360c5ce7d4/BodyDexInt2B.png",
+   "levelRequired": 86,
+   "variant": "Redeemer",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Body Armour",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "sleek-coat-86-redeemer",
+   "listingCount": 1
+  },
+  {
+   "id": 52082,
+   "name": "Onyx Amulet",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9BbXVsZXQ3IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/58942b1ab3/Amulet7.png",
+   "levelRequired": 84,
+   "variant": "Shaper/Warlord",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Amulet",
+   "chaosValue": 7272,
+   "exaltedValue": 13985,
+   "divineValue": 60.0,
+   "count": 1,
+   "detailsId": "onyx-amulet-84-shaper-warlord",
+   "listingCount": 1
+  },
+  {
+   "id": 60125,
+   "name": "Artillery Quiver",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9DaGlzZWxRdWl2ZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e316e63433/ChiselQuiver.png",
+   "levelRequired": 84,
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Quiver",
+   "chaosValue": 7272,
+   "exaltedValue": 13985,
+   "divineValue": 60.0,
+   "count": 1,
+   "detailsId": "artillery-quiver-84",
+   "listingCount": 1
+  },
+  {
+   "id": 137412,
+   "name": "Cord Belt",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvU291bGNvcmRCZWx0IiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/48ebd82bfa/SoulcordBelt.png",
+   "levelRequired": 85,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Belt",
+   "chaosValue": 6969,
+   "exaltedValue": 13402,
+   "divineValue": 57.5,
+   "count": 2,
+   "detailsId": "cord-belt-85-hunter",
+   "listingCount": 2
+  },
+  {
+   "id": 50348,
+   "name": "Ezomyte Tower Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0cjUiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/ee43ed9cee/ShieldStr5.png",
+   "levelRequired": 85,
+   "variant": "Shaper/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "ezomyte-tower-shield-85-shaper-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 112134,
+   "name": "Helical Ring",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvSGVpc3RSaW5nMURhcmsiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/50914baa93/HeistRing1Dark.png",
+   "levelRequired": 86,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Ring",
+   "chaosValue": 4848,
+   "exaltedValue": 9323,
+   "divineValue": 40.0,
+   "count": 1,
+   "detailsId": "helical-ring-86-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 66312,
+   "name": "Archdemon Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL01hc2tDcm93biIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/dbad72643e/MaskCrown.png",
+   "levelRequired": 83,
+   "variant": "Elder/Crusader",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Helmet",
+   "chaosValue": 4242,
+   "exaltedValue": 8158,
+   "divineValue": 35.0,
+   "count": 1,
+   "detailsId": "archdemon-crown-83-elder-crusader",
+   "listingCount": 1
+  },
+  {
+   "id": 167841,
+   "name": "Rhex Talisman",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9UYWxpc21hblJlZDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/25b4056f52/TalismanRed3.png",
+   "levelRequired": 85,
+   "variant": "Shaper/Warlord",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "flavourText": "\"There began an eternal summer, as the\ndaughters of the Hag perfected their mastery\nof the Tower. The forests became as gardens.\nThe hungry had only to pick a fruit and eat.\"",
+   "itemType": "Amulet",
+   "chaosValue": 4242,
+   "exaltedValue": 8158,
+   "divineValue": 35.0,
+   "count": 1,
+   "detailsId": "rhex-talisman-85-shaper-warlord",
+   "listingCount": 1
+  },
+  {
+   "id": 122090,
+   "name": "Divine Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0ckludDkiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/6ad7c513a8/HelmetStrInt9.png",
+   "levelRequired": 85,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Helmet",
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "divine-crown-85-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 14104,
+   "name": "Sundering Axe",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9Ud29IYW5kQXhlMyIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/7d35a55caa/TwoHandAxe3.png",
+   "levelRequired": 84,
+   "variant": "Elder",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Two Handed Axe",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "sundering-axe-84-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 35343,
+   "name": "Stygian Vise",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQWJ5c3NCZWx0IiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/973fb5fe7a/AbyssBelt.png",
+   "levelRequired": 83,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Belt",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "stygian-vise-83-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 52113,
+   "name": "Astral Plate",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyMUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/94a3d5d98e/BodyStr1C.png",
+   "levelRequired": 85,
+   "variant": "Crusader/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Body Armour",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "astral-plate-85-crusader-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 121130,
+   "name": "Wyvernscale Gauntlets",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyRGV4MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/01471b423e/GlovesStrDex3.png",
+   "levelRequired": 85,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Gloves",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "wyvernscale-gauntlets-85-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 124757,
+   "name": "Leviathan Greaves",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0cjQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/82bedfd1e0/BootsStr4.png",
+   "levelRequired": 85,
+   "variant": "Shaper/Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Boots",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "leviathan-greaves-85-shaper-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 11682,
+   "name": "Elegant Round Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckRleDUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/b81ab44241/ShieldStrDex5.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 2788,
+   "exaltedValue": 5361,
+   "divineValue": 23.0,
+   "count": 1,
+   "detailsId": "elegant-round-shield-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 60286,
+   "name": "Artillery Quiver",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9DaGlzZWxRdWl2ZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e316e63433/ChiselQuiver.png",
+   "levelRequired": 85,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Quiver",
+   "chaosValue": 2763,
+   "exaltedValue": 5314,
+   "divineValue": 22.8,
+   "count": 2,
+   "detailsId": "artillery-quiver-85-hunter",
+   "listingCount": 2
+  },
+  {
+   "id": 121153,
+   "name": "Giantslayer Helmet",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0cjExIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/d288bbe11b/HelmetStr11.png",
+   "levelRequired": 85,
+   "variant": "Shaper/Elder",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Helmet",
+   "chaosValue": 2666,
+   "exaltedValue": 5128,
+   "divineValue": 22.0,
+   "count": 1,
+   "detailsId": "giantslayer-helmet-85-shaper-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 8989,
+   "name": "Siege Axe",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9PbmVIYW5kQXhlMyIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/126bb32028/OneHandAxe3.png",
+   "levelRequired": 83,
+   "variant": "Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "One Handed Axe",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "siege-axe-83-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 9483,
+   "name": "Opal Sceptre",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9zY2VwdGVyNCIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/c986bafb78/scepter4.png",
+   "levelRequired": 83,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "One Handed Mace",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "opal-sceptre-83-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 10873,
+   "name": "Gladius",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL09uZUhhbmRTd29yZDQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/936e00e3e6/OneHandSword4.png",
+   "levelRequired": 84,
+   "variant": "Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "One Handed Sword",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "gladius-84-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 12860,
+   "name": "Tarnished Spirit Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZEludDQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/2fcc8b522c/ShieldInt4.png",
+   "levelRequired": 86,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "tarnished-spirit-shield-86-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 51644,
+   "name": "Ancient Gauntlets",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyMyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f5896830bf/GlovesStr3.png",
+   "levelRequired": 86,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Gloves",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "ancient-gauntlets-86-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 52978,
+   "name": "Vermillion Ring",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVmVybWlsbGlvblJpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/b0570b8efc/VermillionRing.png",
+   "levelRequired": 85,
+   "variant": "Elder/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Ring",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "vermillion-ring-85-elder-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 55944,
+   "name": "Nexus Gloves",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvUml0dWFsSW50R2xvdmVzIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/b698da54ed/RitualIntGloves.png",
+   "levelRequired": 84,
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Gloves",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "nexus-gloves-84",
+   "listingCount": 1
+  },
+  {
+   "id": 59248,
+   "name": "Imperial Claw",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9DbGF3NyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/9efad90cdb/Claw7.png",
+   "levelRequired": 83,
+   "variant": "Shaper/Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Claw",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "imperial-claw-83-shaper-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 11315,
+   "name": "Opal Wand",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNCIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/b505ad92e7/Wand4.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Wand",
+   "chaosValue": 2303,
+   "exaltedValue": 4428,
+   "divineValue": 19.0,
+   "count": 1,
+   "detailsId": "opal-wand-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 13620,
+   "name": "Murder Boots",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c0RleEludDQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/bad1ba72df/BootsDexInt4.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Boots",
+   "chaosValue": 2303,
+   "exaltedValue": 4428,
+   "divineValue": 19.0,
+   "count": 1,
+   "detailsId": "murder-boots-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 119573,
+   "name": "Sacred Chainmail",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RySW50M0MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/900b4f2c03/BodyStrInt3C.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Body Armour",
+   "chaosValue": 2303,
+   "exaltedValue": 4428,
+   "divineValue": 19.0,
+   "count": 1,
+   "detailsId": "sacred-chainmail-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 13645,
+   "name": "Silken Wrap",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5SW50MkIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/3689be0ddd/BodyInt2B.png",
+   "levelRequired": 84,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Body Armour",
+   "chaosValue": 2182,
+   "exaltedValue": 4195,
+   "divineValue": 18.0,
+   "count": 1,
+   "detailsId": "silken-wrap-84-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 33327,
+   "name": "Crested Tower Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0cjciLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/80f9f1abea/ShieldStr7.png",
+   "levelRequired": 84,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 2060,
+   "exaltedValue": 3962,
+   "divineValue": 17.0,
+   "count": 1,
+   "detailsId": "crested-tower-shield-84-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 34077,
+   "name": "Stygian Vise",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQWJ5c3NCZWx0IiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/973fb5fe7a/AbyssBelt.png",
+   "levelRequired": 82,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Belt",
+   "chaosValue": 1879,
+   "exaltedValue": 3613,
+   "divineValue": 15.5,
+   "count": 2,
+   "detailsId": "stygian-vise-82-hunter",
+   "listingCount": 2
+  },
+  {
+   "id": 8833,
+   "name": "Archon Kite Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckludDUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/92beb951d5/ShieldStrInt5.png",
+   "levelRequired": 83,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "archon-kite-shield-83-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 23002,
+   "name": "Vermillion Ring",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVmVybWlsbGlvblJpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/b0570b8efc/VermillionRing.png",
+   "levelRequired": 84,
+   "variant": "Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Ring",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "vermillion-ring-84-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 29865,
+   "name": "Opal Ring",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvT3BhbFJpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8c87f65b28/OpalRing.png",
+   "levelRequired": 83,
+   "variant": "Crusader",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Ring",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "opal-ring-83-crusader",
+   "listingCount": 1
+  },
+  {
+   "id": 36828,
+   "name": "Cloth Belt",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDQiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/fce1729448/Belt4.png",
+   "levelRequired": 86,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Belt",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "cloth-belt-86-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 70046,
+   "name": "Omen Wand",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNiIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/30763e0fe7/Wand6.png",
+   "levelRequired": 85,
+   "variant": "Elder/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Wand",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "omen-wand-85-elder-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 129570,
+   "name": "Kinetic Wand",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kMyIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/6322bd53f5/Wand3.png",
+   "levelRequired": 86,
+   "variant": "Shaper/Elder",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Wand",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "kinetic-wand-86-shaper-elder",
+   "listingCount": 1
+  },
+  {
+   "id": 52209,
+   "name": "Goliath Gauntlets",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyNCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/468f466568/GlovesStr4.png",
+   "levelRequired": 86,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Gloves",
+   "chaosValue": 1697,
+   "exaltedValue": 3263,
+   "divineValue": 14.0,
+   "count": 1,
+   "detailsId": "goliath-gauntlets-86-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 109500,
+   "name": "Helical Ring",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvSGVpc3RSaW5nMURhcmsiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/50914baa93/HeistRing1Dark.png",
+   "levelRequired": 86,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Ring",
+   "chaosValue": 1697,
+   "exaltedValue": 3263,
+   "divineValue": 14.0,
+   "count": 3,
+   "detailsId": "helical-ring-86",
+   "listingCount": 3
+  },
+  {
+   "id": 121010,
+   "name": "Giantslayer Helmet",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0cjExIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/d288bbe11b/HelmetStr11.png",
+   "levelRequired": 85,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Helmet",
+   "chaosValue": 1697,
+   "exaltedValue": 3263,
+   "divineValue": 14.0,
+   "count": 1,
+   "detailsId": "giantslayer-helmet-85-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 60253,
+   "name": "Artillery Quiver",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9DaGlzZWxRdWl2ZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e316e63433/ChiselQuiver.png",
+   "levelRequired": 83,
+   "variant": "Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Quiver",
+   "chaosValue": 1576,
+   "exaltedValue": 3030,
+   "divineValue": 13.0,
+   "count": 1,
+   "detailsId": "artillery-quiver-83-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 109723,
+   "name": "Focused Amulet",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9IZWlzdEFtdWxldDFTaWx2ZXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZHVwbGljYXRlZCI6dHJ1ZX1d/8684be4014/HeistAmulet1Silver.png",
+   "levelRequired": 84,
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Amulet",
+   "chaosValue": 1527,
+   "exaltedValue": 2937,
+   "divineValue": 12.6,
+   "count": 5,
+   "detailsId": "focused-amulet-84",
+   "listingCount": 5
+  },
+  {
+   "id": 11649,
+   "name": "Ancient Spirit Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZEludDQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/2fcc8b522c/ShieldInt4.png",
+   "levelRequired": 82,
+   "variant": "Shaper",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Shield",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "ancient-spirit-shield-82-shaper",
+   "listingCount": 1
+  },
+  {
+   "id": 45807,
+   "name": "Boom Mace",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvSGVpc3RPbmVIYW5kTWFjZSIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/48ff9d9c4c/HeistOneHandMace.png",
+   "levelRequired": 82,
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "One Handed Mace",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "boom-mace-82",
+   "listingCount": 1
+  },
+  {
+   "id": 64748,
+   "name": "Royal Burgonet",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0cjEwIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/b1e95342a8/HelmetStr10.png",
+   "levelRequired": 85,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Helmet",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "royal-burgonet-85-warlord-hunter",
+   "listingCount": 1
+  },
+  {
+   "id": 121455,
+   "name": "Royal Plate",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyM0MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/09903268a5/BodyStr3C.png",
+   "levelRequired": 85,
+   "variant": "Warlord/Hunter",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Body Armour",
+   "chaosValue": 1357,
+   "exaltedValue": 2610,
+   "divineValue": 11.2,
+   "count": 3,
+   "detailsId": "royal-plate-85-warlord-hunter",
+   "listingCount": 3
+  }
+ ]
+}

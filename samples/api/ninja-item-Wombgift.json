@@ -1,0 +1,469 @@
+{
+ "lines": [
+  {
+   "id": 130519,
+   "name": "Ancient Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/498811f501/BreachFruit3.png",
+   "levelRequired": 40,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 440,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     440
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Unique item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 5.4,
+   "exaltedValue": 10.38,
+   "divineValue": 0.04,
+   "count": 81,
+   "detailsId": "ancient-wombgift-40",
+   "listingCount": 81
+  },
+  {
+   "id": 130497,
+   "name": "Ancient Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/498811f501/BreachFruit3.png",
+   "levelRequired": 84,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 100,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     100
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Unique item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 276,
+   "detailsId": "ancient-wombgift-84",
+   "listingCount": 276
+  },
+  {
+   "id": 130498,
+   "name": "Lavish Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/987d6835e4/BreachFruit2.png",
+   "levelRequired": 84,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Currency item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 333,
+   "detailsId": "lavish-wombgift-84",
+   "listingCount": 333
+  },
+  {
+   "id": 130499,
+   "name": "Provisioning Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ce4bc605b5/BreachFruit1.png",
+   "levelRequired": 75,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into an Armour or Jewellery item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "provisioning-wombgift-75",
+   "listingCount": 4078
+  },
+  {
+   "id": 130500,
+   "name": "Lavish Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/987d6835e4/BreachFruit2.png",
+   "levelRequired": 75,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Currency item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "lavish-wombgift-75",
+   "listingCount": 1344
+  },
+  {
+   "id": 130502,
+   "name": "Provisioning Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ce4bc605b5/BreachFruit1.png",
+   "levelRequired": 40,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into an Armour or Jewellery item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 328,
+   "detailsId": "provisioning-wombgift-40",
+   "listingCount": 328
+  },
+  {
+   "id": 130505,
+   "name": "Mysterious Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/cc341e020c/BreachFruit5.png",
+   "levelRequired": 75,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Mysterious item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "mysterious-wombgift-75",
+   "listingCount": 671
+  },
+  {
+   "id": 130510,
+   "name": "Provisioning Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ce4bc605b5/BreachFruit1.png",
+   "levelRequired": 68,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into an Armour or Jewellery item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "provisioning-wombgift-68",
+   "listingCount": 2895
+  },
+  {
+   "id": 130511,
+   "name": "Ancient Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/498811f501/BreachFruit3.png",
+   "levelRequired": 75,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Unique item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "ancient-wombgift-75",
+   "listingCount": 625
+  },
+  {
+   "id": 130512,
+   "name": "Lavish Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/987d6835e4/BreachFruit2.png",
+   "levelRequired": 68,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Currency item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "lavish-wombgift-68",
+   "listingCount": 1065
+  },
+  {
+   "id": 130513,
+   "name": "Provisioning Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ce4bc605b5/BreachFruit1.png",
+   "levelRequired": 84,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into an Armour or Jewellery item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "provisioning-wombgift-84",
+   "listingCount": 1009
+  },
+  {
+   "id": 130514,
+   "name": "Mysterious Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/cc341e020c/BreachFruit5.png",
+   "levelRequired": 84,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Mysterious item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 181,
+   "detailsId": "mysterious-wombgift-84",
+   "listingCount": 181
+  },
+  {
+   "id": 130515,
+   "name": "Mysterious Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/cc341e020c/BreachFruit5.png",
+   "levelRequired": 68,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Mysterious item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "mysterious-wombgift-68",
+   "listingCount": 931
+  },
+  {
+   "id": 130516,
+   "name": "Ancient Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/498811f501/BreachFruit3.png",
+   "levelRequired": 68,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Unique item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 399,
+   "detailsId": "ancient-wombgift-68",
+   "listingCount": 787
+  },
+  {
+   "id": 130517,
+   "name": "Lavish Wombgift",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9CcmVhY2hGcnVpdDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/987d6835e4/BreachFruit2.png",
+   "levelRequired": 40,
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Can grow into a Currency item on the Genesis Tree",
+     "optional": false
+    }
+   ],
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 39,
+   "detailsId": "lavish-wombgift-40",
+   "listingCount": 39
+  }
+ ]
+}

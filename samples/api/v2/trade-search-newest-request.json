@@ -1,0 +1,42 @@
+{
+  "query": {
+    "status": {
+      "option": "online"
+    },
+    "stats": [
+      {
+        "type": "and",
+        "filters": [
+          {
+            "id": "explicit.stat_1589917703",
+            "value": {
+              "min": 30
+            }
+          }
+        ]
+      }
+    ],
+    "filters": {
+      "type_filters": {
+        "filters": {
+          "category": {
+            "option": "weapon.wand"
+          },
+          "rarity": {
+            "option": "rare"
+          }
+        }
+      },
+      "trade_filters": {
+        "filters": {
+          "sale_type": {
+            "option": "priced"
+          }
+        }
+      }
+    }
+  },
+  "sort": {
+    "indexed": "desc"
+  }
+}

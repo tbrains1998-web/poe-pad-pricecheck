@@ -1,0 +1,1122 @@
+{
+ "currency:Currency": {
+  "status": 200,
+  "lines": 43,
+  "bytes": 98104,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "1172",
+  "keys": [
+   "chaosEquivalent",
+   "currencyTypeName",
+   "detailsId",
+   "lowConfidencePaySparkLine",
+   "lowConfidenceReceiveSparkLine",
+   "pay",
+   "paySparkLine",
+   "receive",
+   "receiveSparkLine"
+  ],
+  "top": [
+   "currencyDetails",
+   "lines"
+  ]
+ },
+ "currency:Fragment": {
+  "status": 200,
+  "lines": 13,
+  "bytes": 77379,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "1172",
+  "keys": [
+   "chaosEquivalent",
+   "currencyTypeName",
+   "detailsId",
+   "lowConfidencePaySparkLine",
+   "lowConfidenceReceiveSparkLine",
+   "pay",
+   "paySparkLine",
+   "receive",
+   "receiveSparkLine"
+  ],
+  "top": [
+   "currencyDetails",
+   "lines"
+  ]
+ },
+ "item:UniqueWeapon": {
+  "status": 200,
+  "lines": 539,
+  "bytes": 654312,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "639",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "listingCount",
+   "mutatedModifiers",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueArmour": {
+  "status": 200,
+  "lines": 832,
+  "bytes": 956685,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "640",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "implicitModifiers",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "mutatedModifiers",
+   "name",
+   "sparkLine",
+   "tradeInfo",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueAccessory": {
+  "status": 200,
+  "lines": 352,
+  "bytes": 466962,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "690",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "implicitModifiers",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueFlask": {
+  "status": 200,
+  "lines": 38,
+  "bytes": 36720,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "635",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueJewel": {
+  "status": 200,
+  "lines": 147,
+  "bytes": 202302,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "640",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "listingCount",
+   "mutatedModifiers",
+   "name",
+   "sparkLine",
+   "tradeInfo",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueTincture": {
+  "status": 200,
+  "lines": 5,
+  "bytes": 5029,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "642",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "implicitModifiers",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "statIds"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueRelic": {
+  "status": 200,
+  "lines": 12,
+  "bytes": 11671,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "634",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:UniqueMap": {
+  "status": 200,
+  "lines": 26,
+  "bytes": 25816,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "632",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:SkillGem": {
+  "status": 200,
+  "lines": 5298,
+  "bytes": 2736153,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "724",
+  "keys": [
+   "chaosValue",
+   "corrupted",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "gemLevel",
+   "icon",
+   "id",
+   "itemClass",
+   "levelRequired",
+   "listingCount",
+   "metadata",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Incubator": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Map": {
+  "status": 200,
+  "lines": 32,
+  "bytes": 15889,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "621",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:BlightedMap": {
+  "status": 200,
+  "lines": 16,
+  "bytes": 7881,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "622",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:BlightRavagedMap": {
+  "status": 200,
+  "lines": 1,
+  "bytes": 526,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "622",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Invitation": {
+  "status": 200,
+  "lines": 4,
+  "bytes": 2152,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "623",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Memory": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:ClusterJewel": {
+  "status": 200,
+  "lines": 614,
+  "bytes": 424914,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "456",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "tradeInfo",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:BaseType": {
+  "status": 200,
+  "lines": 11280,
+  "bytes": 5159700,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "592",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "flavourText",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Beast": {
+  "status": 200,
+  "lines": 51,
+  "bytes": 22986,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "691",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Vial": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Coffin": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:KalguuranRune": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Wombgift": {
+  "status": 200,
+  "lines": 15,
+  "bytes": 8127,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "416",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "icon",
+   "id",
+   "itemClass",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:IncursionTemple": {
+  "status": 200,
+  "lines": 84,
+  "bytes": 37770,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "416",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "exchange:Currency": {
+  "status": 200,
+  "lines": 105,
+  "bytes": 48097,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "421",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Fragment": {
+  "status": 200,
+  "lines": 66,
+  "bytes": 30371,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "661",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Scarab": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 545,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "641",
+  "keys": [],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Essence": {
+  "status": 200,
+  "lines": 101,
+  "bytes": 47529,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "408",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Fossil": {
+  "status": 200,
+  "lines": 25,
+  "bytes": 11347,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "616",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:DivinationCard": {
+  "status": 200,
+  "lines": 362,
+  "bytes": 106709,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "643",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Oil": {
+  "status": 200,
+  "lines": 16,
+  "bytes": 7025,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "664",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Runegraft": {
+  "status": 200,
+  "lines": 30,
+  "bytes": 14726,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "621",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:AllflameEmber": {
+  "status": 200,
+  "lines": 11,
+  "bytes": 6032,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "574",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Tattoo": {
+  "status": 200,
+  "lines": 50,
+  "bytes": 26955,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "485",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Omen": {
+  "status": 200,
+  "lines": 12,
+  "bytes": 6111,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "575",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:DjinnCoin": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 545,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "612",
+  "keys": [],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Ducat": {
+  "status": 200,
+  "lines": 1,
+  "bytes": 977,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "487",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:EnshroudingCrystal": {
+  "status": 200,
+  "lines": 6,
+  "bytes": 3664,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "621",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Artifact": {
+  "status": 200,
+  "lines": 4,
+  "bytes": 2357,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "489",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:DeliriumOrb": {
+  "status": 200,
+  "lines": 11,
+  "bytes": 5880,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "489",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Astrolabe": {
+  "status": 200,
+  "lines": 10,
+  "bytes": 5136,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "508",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Thread": {
+  "status": 200,
+  "lines": 10,
+  "bytes": 4932,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "536",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "exchange:Resonator": {
+  "status": 200,
+  "lines": 4,
+  "bytes": 2417,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "581",
+  "keys": [
+   "id",
+   "maxVolumeCurrency",
+   "maxVolumeRate",
+   "primaryValue",
+   "sparkline",
+   "volumePrimaryValue"
+  ],
+  "top": [
+   "core",
+   "items",
+   "lines"
+  ]
+ },
+ "item:ForbiddenJewel": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:ShrineBelt": {
+  "status": 200,
+  "lines": 0,
+  "bytes": 12,
+  "cache": null,
+  "age": null,
+  "keys": [],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:ImbuedGem": {
+  "status": 200,
+  "lines": 766,
+  "bytes": 337106,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "473",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:ValdoMap": {
+  "status": 200,
+  "lines": 346,
+  "bytes": 365802,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "640",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "explicitModifiers",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:ScryingOrb": {
+  "status": 200,
+  "lines": 90,
+  "bytes": 41982,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "1369",
+  "keys": [
+   "baseType",
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "tradeFilter"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Flask": {
+  "status": 200,
+  "lines": 110,
+  "bytes": 49420,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "467",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "itemType",
+   "levelRequired",
+   "listingCount",
+   "name",
+   "sparkLine"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Corpse": {
+  "status": 200,
+  "lines": 102,
+  "bytes": 51923,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "1562",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "icon",
+   "id",
+   "itemClass",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "tradeFilter"
+  ],
+  "top": [
+   "lines"
+  ]
+ },
+ "item:Viscera": {
+  "status": 200,
+  "lines": 654,
+  "bytes": 524505,
+  "cache": "public, max-age=1800, stale-while-revalidate=300, stale-if-error=86400",
+  "age": "385",
+  "keys": [
+   "chaosValue",
+   "count",
+   "detailsId",
+   "divineValue",
+   "exaltedValue",
+   "flavourText",
+   "icon",
+   "id",
+   "implicitModifiers",
+   "itemClass",
+   "itemType",
+   "listingCount",
+   "name",
+   "sparkLine",
+   "variant"
+  ],
+  "top": [
+   "lines"
+  ]
+ }
+}

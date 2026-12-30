@@ -1,0 +1,115 @@
+{
+ "query": {
+  "status": {
+   "option": "online"
+  },
+  "name": "Elegant Hubris",
+  "type": "Timeless Jewel",
+  "stats": [
+   {
+    "type": "count",
+    "value": {
+     "min": 1
+    },
+    "filters": [
+     {
+      "id": "explicit.pseudo_timeless_jewel_cadiro",
+      "value": {
+       "min": 5760,
+       "max": 5760
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_victario",
+      "value": {
+       "min": 5760,
+       "max": 5760
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_chitus",
+      "value": {
+       "min": 5760,
+       "max": 5760
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_caspiro",
+      "value": {
+       "min": 5760,
+       "max": 5760
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_cadiro",
+      "value": {
+       "min": 134460,
+       "max": 134460
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_victario",
+      "value": {
+       "min": 134460,
+       "max": 134460
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_chitus",
+      "value": {
+       "min": 134460,
+       "max": 134460
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_caspiro",
+      "value": {
+       "min": 134460,
+       "max": 134460
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_cadiro",
+      "value": {
+       "min": 85660,
+       "max": 85660
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_victario",
+      "value": {
+       "min": 85660,
+       "max": 85660
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_chitus",
+      "value": {
+       "min": 85660,
+       "max": 85660
+      }
+     },
+     {
+      "id": "explicit.pseudo_timeless_jewel_caspiro",
+      "value": {
+       "min": 85660,
+       "max": 85660
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "trade_filters": {
+    "filters": {
+     "sale_type": {
+      "option": "priced"
+     }
+    }
+   }
+  }
+ },
+ "sort": {
+  "price": "asc"
+ }
+}

@@ -1,0 +1,1114 @@
+{
+ "lines": [
+  {
+   "currencyTypeName": "Voidborn Reliquary Key",
+   "pay": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 232,
+    "get_currency_id": 1,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 1,
+    "value": 0.01976,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 1
+   },
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 232,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 156,
+    "value": 10.0,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 162
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 455.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     455.6
+    ]
+   },
+   "chaosEquivalent": 10.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 455.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     455.6
+    ]
+   },
+   "detailsId": "voidborn-reliquary-key"
+  },
+  {
+   "currencyTypeName": "Offering to the Goddess",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 44,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 14,
+    "value": 4.8,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 17
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 17.07,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     17.07
+    ]
+   },
+   "chaosEquivalent": 4.8,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 17.07,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     17.07
+    ]
+   },
+   "detailsId": "offering-to-the-goddess"
+  },
+  {
+   "currencyTypeName": "Crescent Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 142,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 26,
+    "value": 2.5,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 28
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 16.28,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     16.28
+    ]
+   },
+   "chaosEquivalent": 2.5,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 16.28,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     16.28
+    ]
+   },
+   "detailsId": "crescent-splinter"
+  },
+  {
+   "currencyTypeName": "Timeless Vaal Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 107,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 35,
+    "value": 2.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 35
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -23.08,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -23.08
+    ]
+   },
+   "chaosEquivalent": 2.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -23.08,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -23.08
+    ]
+   },
+   "detailsId": "timeless-vaal-splinter"
+  },
+  {
+   "currencyTypeName": "Zorath's Eye of Authority",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 290,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 99,
+    "value": 2.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 120
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 5.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     5.26
+    ]
+   },
+   "chaosEquivalent": 2.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 5.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     5.26
+    ]
+   },
+   "detailsId": "zoraths-eye-of-authority"
+  },
+  {
+   "currencyTypeName": "Zorath's Eye of the Endless",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 292,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 34,
+    "value": 2.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 66
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -41.18,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -41.18
+    ]
+   },
+   "chaosEquivalent": 2.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -41.18,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -41.18
+    ]
+   },
+   "detailsId": "zoraths-eye-of-the-endless"
+  },
+  {
+   "currencyTypeName": "Divine Vessel",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 72,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 14,
+    "value": 1.3,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 16
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 30,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     30
+    ]
+   },
+   "chaosEquivalent": 1.3,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 30,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     30
+    ]
+   },
+   "detailsId": "divine-vessel"
+  },
+  {
+   "currencyTypeName": "Timeless Karui Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 103,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 40,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 40
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "detailsId": "timeless-karui-splinter"
+  },
+  {
+   "currencyTypeName": "Timeless Maraketh Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 104,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 22,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 22
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -68.75,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -68.75
+    ]
+   },
+   "detailsId": "timeless-maraketh-splinter"
+  },
+  {
+   "currencyTypeName": "Timeless Eternal Empire Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 105,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 36,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 37
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "detailsId": "timeless-eternal-empire-splinter"
+  },
+  {
+   "currencyTypeName": "Timeless Templar Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 106,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 24,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 24
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -71.43,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -71.43
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -71.43,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -71.43
+    ]
+   },
+   "detailsId": "timeless-templar-splinter"
+  },
+  {
+   "currencyTypeName": "Simulacrum Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 129,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 705,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 827
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "detailsId": "simulacrum-splinter"
+  },
+  {
+   "currencyTypeName": "Zorath's Eye of Malevolence",
+   "receive": {
+    "id": 0,
+    "league_id": 1748,
+    "pay_currency_id": 1,
+    "get_currency_id": 289,
+    "sample_time_utc": "2026-11-15T16:50:43.3482053Z",
+    "count": 114,
+    "value": 1.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 141
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "chaosEquivalent": 1.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -28.57,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -28.57
+    ]
+   },
+   "detailsId": "zoraths-eye-of-malevolence"
+  }
+ ],
+ "currencyDetails": [
+  {
+   "id": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/d119a0d734/CurrencyRerollRare.png",
+   "name": "Chaos Orb",
+   "tradeId": "chaos"
+  },
+  {
+   "id": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/b102771c23/CurrencyAddModToRare.png",
+   "name": "Exalted Orb",
+   "tradeId": "exalted"
+  },
+  {
+   "id": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e1a54ff97d/CurrencyModValues.png",
+   "name": "Divine Orb",
+   "tradeId": "divine"
+  },
+  {
+   "id": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f0dc27cd7c/CurrencyUpgradeToRare.png",
+   "name": "Orb of Alchemy",
+   "tradeId": "alch"
+  },
+  {
+   "id": 5,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/f38529edfc/CurrencyRerollSocketLinks.png",
+   "name": "Orb of Fusing",
+   "tradeId": "fusing"
+  },
+  {
+   "id": 6,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/28212545fd/CurrencyRerollMagic.png",
+   "name": "Orb of Alteration",
+   "tradeId": "alt"
+  },
+  {
+   "id": 7,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/898378b439/CurrencyUpgradeMagicToRare.png",
+   "name": "Regal Orb",
+   "tradeId": "regal"
+  },
+  {
+   "id": 8,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lWYWFsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/304f775089/CurrencyVaal.png",
+   "name": "Vaal Orb",
+   "tradeId": "vaal"
+  },
+  {
+   "id": 9,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6b8ab3ff07/CurrencyPassiveSkillRefund.png",
+   "name": "Orb of Regret",
+   "tradeId": "regret"
+  },
+  {
+   "id": 10,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNYXBRdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c83c35bed5/CurrencyMapQuality.png",
+   "name": "Cartographer's Chisel",
+   "tradeId": "chisel"
+  },
+  {
+   "id": 11,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/685633cb14/CurrencyRerollSocketNumbers.png",
+   "name": "Jeweller's Orb",
+   "tradeId": "jewellers"
+  },
+  {
+   "id": 12,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL05hdmFsaUNvaW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/947d9b0b5b/NavaliCoin.png",
+   "name": "Silver Coin"
+  },
+  {
+   "id": 13,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb2luIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/32ca6f562d/CurrencyCoin.png",
+   "name": "Perandus Coin"
+  },
+  {
+   "id": 14,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6953e90545/CurrencyConvertToNormal.png",
+   "name": "Orb of Scouring",
+   "tradeId": "scour"
+  },
+  {
+   "id": 15,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1be1273b91/CurrencyGemQuality.png",
+   "name": "Gemcutter's Prism",
+   "tradeId": "gcp"
+  },
+  {
+   "id": 16,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/eaeece27be/CurrencyUpgradeRandomly.png",
+   "name": "Orb of Chance",
+   "tradeId": "chance"
+  },
+  {
+   "id": 17,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/136314c10a/CurrencyRerollSocketColours.png",
+   "name": "Chromatic Orb",
+   "tradeId": "chrome"
+  },
+  {
+   "id": 18,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c3cbf3e5ab/CurrencyImplicitMod.png",
+   "name": "Blessed Orb",
+   "tradeId": "blessed"
+  },
+  {
+   "id": 19,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8a36dffe11/CurrencyFlaskQuality.png",
+   "name": "Glassblower's Bauble",
+   "tradeId": "bauble"
+  },
+  {
+   "id": 20,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1a6cb2ad17/CurrencyAddModToMagic.png",
+   "name": "Orb of Augmentation",
+   "tradeId": "aug"
+  },
+  {
+   "id": 21,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpYyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/130762c82d/CurrencyUpgradeToMagic.png",
+   "name": "Orb of Transmutation",
+   "tradeId": "transmute"
+  },
+  {
+   "id": 22,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7111e35254/CurrencyDuplicate.png",
+   "name": "Mirror of Kalandra",
+   "tradeId": "mirror"
+  },
+  {
+   "id": 23,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJZGVudGlmaWNhdGlvbiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/3a1e615322/CurrencyIdentification.png",
+   "name": "Scroll of Wisdom",
+   "tradeId": "wisdom"
+  },
+  {
+   "id": 24,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/a55c72f398/CurrencyPortal.png",
+   "name": "Portal Scroll",
+   "tradeId": "portal"
+  },
+  {
+   "id": 25,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lXZWFwb25RdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c874e03eb7/CurrencyWeaponQuality.png",
+   "name": "Blacksmith's Whetstone",
+   "tradeId": "whetstone"
+  },
+  {
+   "id": 26,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0b964e9b9e/CurrencyArmourQuality.png",
+   "name": "Armourer's Scrap",
+   "tradeId": "scrap"
+  },
+  {
+   "id": 27,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXByaW50T3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/44fe6c2710/CurrencyImprintOrb.png",
+   "name": "Eternal Orb",
+   "tradeId": "eternal"
+  },
+  {
+   "id": 28,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6c797c0f93/Vaal04.png",
+   "name": "Sacrifice at Dusk",
+   "tradeId": "dusk"
+  },
+  {
+   "id": 29,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/005d9c56bb/Vaal01.png",
+   "name": "Sacrifice at Midnight",
+   "tradeId": "mid"
+  },
+  {
+   "id": 30,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2e0739455f/Vaal02.png",
+   "name": "Sacrifice at Dawn",
+   "tradeId": "dawn"
+  },
+  {
+   "id": 31,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/85d03a6bbf/Vaal03.png",
+   "name": "Sacrifice at Noon",
+   "tradeId": "noon"
+  },
+  {
+   "id": 32,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDA0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/aa109d2841/UberVaal04.png",
+   "name": "Mortal Grief",
+   "tradeId": "grie"
+  },
+  {
+   "id": 33,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0e9822853c/UberVaal01.png",
+   "name": "Mortal Rage",
+   "tradeId": "rage"
+  },
+  {
+   "id": 34,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e5a689eea8/UberVaal03.png",
+   "name": "Mortal Ignorance",
+   "tradeId": "ign"
+  },
+  {
+   "id": 35,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c2c9f83dcd/UberVaal02.png",
+   "name": "Mortal Hope"
+  },
+  {
+   "id": 36,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QYWxlQ291cnQwMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/daba0781bf/PaleCourt01.png",
+   "name": "Eber's Key"
+  },
+  {
+   "id": 37,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QYWxlQ291cnQwMiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1baf428ff3/PaleCourt02.png",
+   "name": "Yriel's Key"
+  },
+  {
+   "id": 38,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QYWxlQ291cnQwMyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5b6b188262/PaleCourt03.png",
+   "name": "Inya's Key"
+  },
+  {
+   "id": 39,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QYWxlQ291cnQwNCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0454f6d077/PaleCourt04.png",
+   "name": "Volkuur's Key"
+  },
+  {
+   "id": 40,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRIeWRyYSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/16cec8bced/FragmentHydra.png",
+   "name": "Fragment of the Hydra",
+   "tradeId": "hydra"
+  },
+  {
+   "id": 41,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRQaG9lbml4IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/bf64bb03f8/FragmentPhoenix.png",
+   "name": "Fragment of the Phoenix",
+   "tradeId": "phoenix"
+  },
+  {
+   "id": 42,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a6307f6cc9/FragmentMinotaur.png",
+   "name": "Fragment of the Minotaur",
+   "tradeId": "minot"
+  },
+  {
+   "id": 43,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRDaGltZXJhIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/df51d0bd7a/FragmentChimera.png",
+   "name": "Fragment of the Chimera",
+   "tradeId": "chimer"
+  },
+  {
+   "id": 44,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGgiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/fb891dc265/Labyrinth.png",
+   "name": "Offering to the Goddess",
+   "tradeId": "offer"
+  },
+  {
+   "id": 45,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/962aa0e620/Deck.png",
+   "name": "Stacked Deck",
+   "tradeId": "stacked-deck"
+  },
+  {
+   "id": 46,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXNSYWRpdXNUaWVyMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0c00e7167c/AtlasRadiusTier1.png",
+   "name": "Simple Sextant"
+  },
+  {
+   "id": 47,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXNSYWRpdXNUaWVyMiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/cffbaa5a94/AtlasRadiusTier2.png",
+   "name": "Prime Sextant"
+  },
+  {
+   "id": 48,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXNSYWRpdXNUaWVyMyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/07377648d7/AtlasRadiusTier3.png",
+   "name": "Awakened Sextant"
+  },
+  {
+   "id": 49,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VhbFdoaXRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b17568d971/SealWhite.png",
+   "name": "Apprentice Cartographer's Seal"
+  },
+  {
+   "id": 50,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VhbFllbGxvdyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/853dd2f453/SealYellow.png",
+   "name": "Journeyman Cartographer's Seal"
+  },
+  {
+   "id": 51,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VhbFJlZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/19547bcaf5/SealRed.png",
+   "name": "Master Cartographer's Seal"
+  },
+  {
+   "id": 52,
+   "name": "Sacrifice Set",
+   "tradeId": "sacrifice-set"
+  },
+  {
+   "id": 53,
+   "name": "Mortal Set",
+   "tradeId": "mortal-set"
+  },
+  {
+   "id": 54,
+   "name": "Pale Court Set"
+  },
+  {
+   "id": 55,
+   "name": "Shaper Set"
+  },
+  {
+   "id": 56,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFNoYXJkRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c0deb5799d/BreachShardFire.png",
+   "name": "Splinter of Xoph"
+  },
+  {
+   "id": 57,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFNoYXJkQ29sZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ef894cc215/BreachShardCold.png",
+   "name": "Splinter of Tul"
+  },
+  {
+   "id": 58,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFNoYXJkTGlnaHRuaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/de619878b0/BreachShardLightning.png",
+   "name": "Splinter of Esh"
+  },
+  {
+   "id": 59,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFNoYXJkUGh5c2ljYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/310aff1de6/BreachShardPhysical.png",
+   "name": "Splinter of Uul-Netol"
+  },
+  {
+   "id": 60,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFNoYXJkQ2hhb3MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/873da59e9c/BreachShardChaos.png",
+   "name": "Splinter of Chayula"
+  },
+  {
+   "id": 61,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFVwZ3JhZGVyRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/f9d0f29f08/BreachUpgraderFire.png",
+   "name": "Blessing of Xoph",
+   "tradeId": "blessing-xoph"
+  },
+  {
+   "id": 62,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFVwZ3JhZGVyQ29sZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/3f8a9bbe57/BreachUpgraderCold.png",
+   "name": "Blessing of Tul",
+   "tradeId": "blessing-tul"
+  },
+  {
+   "id": 63,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFVwZ3JhZGVyTGlnaHRuaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/d12318c95b/BreachUpgraderLightning.png",
+   "name": "Blessing of Esh",
+   "tradeId": "blessing-esh"
+  },
+  {
+   "id": 64,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFVwZ3JhZGVyUGh5c2ljYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7eab2a8de8/BreachUpgraderPhysical.png",
+   "name": "Blessing of Uul-Netol",
+   "tradeId": "blessing-uul-netol"
+  },
+  {
+   "id": 65,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaFVwZ3JhZGVyQ2hhb3MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/5542f2ce9a/BreachUpgraderChaos.png",
+   "name": "Blessing of Chayula",
+   "tradeId": "blessing-chayula"
+  },
+  {
+   "id": 66,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZyYWdtZW50c0ZpcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/071c4ccc28/BreachFragmentsFire.png",
+   "name": "Xoph's Breachstone"
+  },
+  {
+   "id": 67,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZyYWdtZW50c0NvbGQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/210fc3b508/BreachFragmentsCold.png",
+   "name": "Tul's Breachstone"
+  },
+  {
+   "id": 68,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZyYWdtZW50c0xpZ2h0bmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/e66ff540ed/BreachFragmentsLightning.png",
+   "name": "Esh's Breachstone"
+  },
+  {
+   "id": 69,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZyYWdtZW50c1BoeXNpY2FsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2ab646ae46/BreachFragmentsPhysical.png",
+   "name": "Uul-Netol's Breachstone"
+  },
+  {
+   "id": 70,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZyYWdtZW50c0NoYW9zIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/04b5c032f4/BreachFragmentsChaos.png",
+   "name": "Chayula's Breachstone"
+  },
+  {
+   "id": 71,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYXVsdE1hcCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/035e4327dd/VaultMap.png",
+   "name": "Ancient Reliquary Key",
+   "tradeId": "ancient-reliquary-key"
+  },
+  {
+   "id": 72,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaW5GbGFza0VtcHR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/65ed329fe5/SinFlaskEmpty.png",
+   "name": "Divine Vessel",
+   "tradeId": "divine-vessel"
+  },
+  {
+   "id": 73,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/88cfdbe1e5/AnnullOrb.png",
+   "name": "Orb of Annulment",
+   "tradeId": "annul"
+  },
+  {
+   "id": 74,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmluZGluZ09yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/66ef64410c/BindingOrb.png",
+   "name": "Orb of Binding",
+   "tradeId": "orb-of-binding"
+  },
+  {
+   "id": 75,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSG9yaXpvbk9yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a48e326c68/HorizonOrb.png",
+   "name": "Orb of Horizons",
+   "tradeId": "orb-of-horizons"
+  },
+  {
+   "id": 76,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFyYmluZ2VyT3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3e31090ea7/HarbingerOrb.png",
+   "name": "Harbinger's Orb",
+   "tradeId": "harbingers-orb"
+  },
+  {
+   "id": 77,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRW5naW5lZXJzT3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/56b41a5ee5/EngineersOrb.png",
+   "name": "Engineer's Orb",
+   "tradeId": "engineers"
+  },
+  {
+   "id": 78,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/08feb97abf/AncientOrb.png",
+   "name": "Ancient Orb",
+   "tradeId": "ancient-orb"
+  },
+  {
+   "id": 79,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsU2hhcmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/f7a8a838a6/AnnullShard.png",
+   "name": "Annulment Shard",
+   "tradeId": "annulment-shard"
+  },
+  {
+   "id": 80,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhhbHRlZFNoYXJkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/a919870741/ExaltedShard.png",
+   "name": "Exalted Shard",
+   "tradeId": "exalted-shard"
+  }
+ ]
+}

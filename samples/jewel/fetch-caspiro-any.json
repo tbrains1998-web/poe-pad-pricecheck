@@ -1,0 +1,946 @@
+{
+ "result": [
+  {
+   "id": "7eb938789a6bdfd3a49a5cb20949b5909c1b77151272f4875ef1cac57b0d87dd",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:52:15Z",
+    "price": {
+     "type": "~price",
+     "amount": 250,
+     "currency": "chaos"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "7eb938789a6bdfd3a49a5cb20949b5909c1b77151272f4875ef1cac57b0d87dd",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "note": "~price 250 chaos",
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 5760 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDU3NjAgY29pbnMgdG8gY29tbWVtb3JhdGUgQ2FzcGlybwpQYXNzaXZlcyBpbiByYWRpdXMgYXJlIENvbnF1ZXJlZCBieSB0aGUgRXRlcm5hbCBFbXBpcmUNCkhpc3RvcmljDQotLS0tLS0tLQ0KVGhleSBiZWxpZXZlZCB0aGVtc2VsdmVzIGJldHRlciB0aGFuIHRoZSBwYXN0LCBidXQgdGhhdCBjb25maWRlbmNlIGJyb3VnaHQgYWJvdXQgbmlnaHRtYXJlLg0KLS0tLS0tLS0NClBsYWNlIGludG8gYW4gYWxsb2NhdGVkIEpld2VsIFNvY2tldCBvbiB0aGUgUGFzc2l2ZSBTa2lsbCBUcmVlLiBSaWdodCBjbGljayB0byByZW1vdmUgZnJvbSB0aGUgU29ja2V0Lg0KLS0tLS0tLS0NCk5vdGU6IH5wcmljZSAyNTAgY2hhb3MNCg=="
+    }
+   }
+  },
+  {
+   "id": "6b2a4b5dd10c7e180563fedcfe44176eafcecd34f6aa140f431e5fc99a6cdd94",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:10:28Z",
+    "price": {
+     "type": "~price",
+     "amount": 333,
+     "currency": "chaos"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "6b2a4b5dd10c7e180563fedcfe44176eafcecd34f6aa140f431e5fc99a6cdd94",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "note": "~price 333 chaos",
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 134460 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDEzNDQ2MCBjb2lucyB0byBjb21tZW1vcmF0ZSBDYXNwaXJvClBhc3NpdmVzIGluIHJhZGl1cyBhcmUgQ29ucXVlcmVkIGJ5IHRoZSBFdGVybmFsIEVtcGlyZQ0KSGlzdG9yaWMNCi0tLS0tLS0tDQpUaGV5IGJlbGlldmVkIHRoZW1zZWx2ZXMgYmV0dGVyIHRoYW4gdGhlIHBhc3QsIGJ1dCB0aGF0IGNvbmZpZGVuY2UgYnJvdWdodCBhYm91dCBuaWdodG1hcmUuDQotLS0tLS0tLQ0KUGxhY2UgaW50byBhbiBhbGxvY2F0ZWQgSmV3ZWwgU29ja2V0IG9uIHRoZSBQYXNzaXZlIFNraWxsIFRyZWUuIFJpZ2h0IGNsaWNrIHRvIHJlbW92ZSBmcm9tIHRoZSBTb2NrZXQuDQotLS0tLS0tLQ0KTm90ZTogfnByaWNlIDMzMyBjaGFvcw0K"
+    }
+   }
+  },
+  {
+   "id": "efad8ff4676c1afe2b7112785aab9fc18043704469ebd3a19432c43fb06b9092",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:11:59Z",
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "efad8ff4676c1afe2b7112785aab9fc18043704469ebd3a19432c43fb06b9092",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 146100 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDE0NjEwMCBjb2lucyB0byBjb21tZW1vcmF0ZSBDYXNwaXJvClBhc3NpdmVzIGluIHJhZGl1cyBhcmUgQ29ucXVlcmVkIGJ5IHRoZSBFdGVybmFsIEVtcGlyZQ0KSGlzdG9yaWMNCi0tLS0tLS0tDQpUaGV5IGJlbGlldmVkIHRoZW1zZWx2ZXMgYmV0dGVyIHRoYW4gdGhlIHBhc3QsIGJ1dCB0aGF0IGNvbmZpZGVuY2UgYnJvdWdodCBhYm91dCBuaWdodG1hcmUuDQotLS0tLS0tLQ0KUGxhY2UgaW50byBhbiBhbGxvY2F0ZWQgSmV3ZWwgU29ja2V0IG9uIHRoZSBQYXNzaXZlIFNraWxsIFRyZWUuIFJpZ2h0IGNsaWNrIHRvIHJlbW92ZSBmcm9tIHRoZSBTb2NrZXQuDQo="
+    }
+   }
+  },
+  {
+   "id": "cba89d57f01e6aff26146ba6c0c7e535c7e7139ebba6786af5cdc7d373f340f4",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T01:30:11Z",
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "cba89d57f01e6aff26146ba6c0c7e535c7e7139ebba6786af5cdc7d373f340f4",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 80,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 148400 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDgwDQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDE0ODQwMCBjb2lucyB0byBjb21tZW1vcmF0ZSBDYXNwaXJvClBhc3NpdmVzIGluIHJhZGl1cyBhcmUgQ29ucXVlcmVkIGJ5IHRoZSBFdGVybmFsIEVtcGlyZQ0KSGlzdG9yaWMNCi0tLS0tLS0tDQpUaGV5IGJlbGlldmVkIHRoZW1zZWx2ZXMgYmV0dGVyIHRoYW4gdGhlIHBhc3QsIGJ1dCB0aGF0IGNvbmZpZGVuY2UgYnJvdWdodCBhYm91dCBuaWdodG1hcmUuDQotLS0tLS0tLQ0KUGxhY2UgaW50byBhbiBhbGxvY2F0ZWQgSmV3ZWwgU29ja2V0IG9uIHRoZSBQYXNzaXZlIFNraWxsIFRyZWUuIFJpZ2h0IGNsaWNrIHRvIHJlbW92ZSBmcm9tIHRoZSBTb2NrZXQuDQo="
+    }
+   }
+  },
+  {
+   "id": "e14bc69ef37a834ee7a3fec12f95239dc68ff3eedf30065294d75283bb86d8b3",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T00:19:42Z",
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "e14bc69ef37a834ee7a3fec12f95239dc68ff3eedf30065294d75283bb86d8b3",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 8160 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDgxNjAgY29pbnMgdG8gY29tbWVtb3JhdGUgQ2FzcGlybwpQYXNzaXZlcyBpbiByYWRpdXMgYXJlIENvbnF1ZXJlZCBieSB0aGUgRXRlcm5hbCBFbXBpcmUNCkhpc3RvcmljDQotLS0tLS0tLQ0KVGhleSBiZWxpZXZlZCB0aGVtc2VsdmVzIGJldHRlciB0aGFuIHRoZSBwYXN0LCBidXQgdGhhdCBjb25maWRlbmNlIGJyb3VnaHQgYWJvdXQgbmlnaHRtYXJlLg0KLS0tLS0tLS0NClBsYWNlIGludG8gYW4gYWxsb2NhdGVkIEpld2VsIFNvY2tldCBvbiB0aGUgUGFzc2l2ZSBTa2lsbCBUcmVlLiBSaWdodCBjbGljayB0byByZW1vdmUgZnJvbSB0aGUgU29ja2V0Lg0K"
+    }
+   }
+  },
+  {
+   "id": "844f5ed0be612c46b1a4d071dbbfaac57a84e724c086f2edef54cc166a380130",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T08:49:42Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "844f5ed0be612c46b1a4d071dbbfaac57a84e724c086f2edef54cc166a380130",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 135380 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDEzNTM4MCBjb2lucyB0byBjb21tZW1vcmF0ZSBDYXNwaXJvClBhc3NpdmVzIGluIHJhZGl1cyBhcmUgQ29ucXVlcmVkIGJ5IHRoZSBFdGVybmFsIEVtcGlyZQ0KSGlzdG9yaWMNCi0tLS0tLS0tDQpUaGV5IGJlbGlldmVkIHRoZW1zZWx2ZXMgYmV0dGVyIHRoYW4gdGhlIHBhc3QsIGJ1dCB0aGF0IGNvbmZpZGVuY2UgYnJvdWdodCBhYm91dCBuaWdodG1hcmUuDQotLS0tLS0tLQ0KUGxhY2UgaW50byBhbiBhbGxvY2F0ZWQgSmV3ZWwgU29ja2V0IG9uIHRoZSBQYXNzaXZlIFNraWxsIFRyZWUuIFJpZ2h0IGNsaWNrIHRvIHJlbW92ZSBmcm9tIHRoZSBTb2NrZXQuDQo="
+    }
+   }
+  },
+  {
+   "id": "775049fdbb293777a7f15cac901c827f8ed3b8d02dedf6279891984461e5d70d",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:42:33Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "775049fdbb293777a7f15cac901c827f8ed3b8d02dedf6279891984461e5d70d",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 85660 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDg1NjYwIGNvaW5zIHRvIGNvbW1lbW9yYXRlIENhc3Bpcm8KUGFzc2l2ZXMgaW4gcmFkaXVzIGFyZSBDb25xdWVyZWQgYnkgdGhlIEV0ZXJuYWwgRW1waXJlDQpIaXN0b3JpYw0KLS0tLS0tLS0NClRoZXkgYmVsaWV2ZWQgdGhlbXNlbHZlcyBiZXR0ZXIgdGhhbiB0aGUgcGFzdCwgYnV0IHRoYXQgY29uZmlkZW5jZSBicm91Z2h0IGFib3V0IG5pZ2h0bWFyZS4NCi0tLS0tLS0tDQpQbGFjZSBpbnRvIGFuIGFsbG9jYXRlZCBKZXdlbCBTb2NrZXQgb24gdGhlIFBhc3NpdmUgU2tpbGwgVHJlZS4gUmlnaHQgY2xpY2sgdG8gcmVtb3ZlIGZyb20gdGhlIFNvY2tldC4NCg=="
+    }
+   }
+  },
+  {
+   "id": "a400273f48a3dcc0e1d79904355668a8fc9c1a41a68db9e17d1918c44c09a81d",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:50:13Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "a400273f48a3dcc0e1d79904355668a8fc9c1a41a68db9e17d1918c44c09a81d",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 71600 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDcxNjAwIGNvaW5zIHRvIGNvbW1lbW9yYXRlIENhc3Bpcm8KUGFzc2l2ZXMgaW4gcmFkaXVzIGFyZSBDb25xdWVyZWQgYnkgdGhlIEV0ZXJuYWwgRW1waXJlDQpIaXN0b3JpYw0KLS0tLS0tLS0NClRoZXkgYmVsaWV2ZWQgdGhlbXNlbHZlcyBiZXR0ZXIgdGhhbiB0aGUgcGFzdCwgYnV0IHRoYXQgY29uZmlkZW5jZSBicm91Z2h0IGFib3V0IG5pZ2h0bWFyZS4NCi0tLS0tLS0tDQpQbGFjZSBpbnRvIGFuIGFsbG9jYXRlZCBKZXdlbCBTb2NrZXQgb24gdGhlIFBhc3NpdmUgU2tpbGwgVHJlZS4gUmlnaHQgY2xpY2sgdG8gcmVtb3ZlIGZyb20gdGhlIFNvY2tldC4NCg=="
+    }
+   }
+  },
+  {
+   "id": "faf0b9fd448900ddcf09a4dc2d17dd7a3e3fa05d9b2f283c5c3a0f91e8710070",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:42:33Z",
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "faf0b9fd448900ddcf09a4dc2d17dd7a3e3fa05d9b2f283c5c3a0f91e8710070",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 85660 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDg1NjYwIGNvaW5zIHRvIGNvbW1lbW9yYXRlIENhc3Bpcm8KUGFzc2l2ZXMgaW4gcmFkaXVzIGFyZSBDb25xdWVyZWQgYnkgdGhlIEV0ZXJuYWwgRW1waXJlDQpIaXN0b3JpYw0KLS0tLS0tLS0NClRoZXkgYmVsaWV2ZWQgdGhlbXNlbHZlcyBiZXR0ZXIgdGhhbiB0aGUgcGFzdCwgYnV0IHRoYXQgY29uZmlkZW5jZSBicm91Z2h0IGFib3V0IG5pZ2h0bWFyZS4NCi0tLS0tLS0tDQpQbGFjZSBpbnRvIGFuIGFsbG9jYXRlZCBKZXdlbCBTb2NrZXQgb24gdGhlIFBhc3NpdmUgU2tpbGwgVHJlZS4gUmlnaHQgY2xpY2sgdG8gcmVtb3ZlIGZyb20gdGhlIFNvY2tldC4NCg=="
+    }
+   }
+  },
+  {
+   "id": "e2cec991d949aac6baf4ebefb65966a54ec27717ab95ff74a39714d40d34ba84",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-17T09:20:47Z",
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    }
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png",
+    "league": "Covens",
+    "id": "e2cec991d949aac6baf4ebefb65966a54ec27717ab95ff74a39714d40d34ba84",
+    "name": "Elegant Hubris",
+    "typeLine": "Timeless Jewel",
+    "baseType": "Timeless Jewel",
+    "rarity": "Unique",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Limited to",
+      "values": [
+       [
+        "1 Historic",
+        0
+       ]
+      ],
+      "displayMode": 0
+     },
+     {
+      "name": "Radius",
+      "values": [
+       [
+        "Large",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 24
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Commissioned 83480 coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire",
+      "domain": "explicit",
+      "hash": "stat.explicit.pseudo_timeless_jewel_caspiro",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "2000",
+          "max": "160000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Historic",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3787436548"
+     }
+    ],
+    "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+    "flavourText": [
+     "They believed themselves better than the past, but that confidence brought about nightmare."
+    ],
+    "frameType": 3,
+    "frameTypeId": "Unique",
+    "extended": {
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.pseudo_timeless_jewel_caspiro",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3787436548",
+        null
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogSmV3ZWxzDQpSYXJpdHk6IFVuaXF1ZQ0KRWxlZ2FudCBIdWJyaXMNClRpbWVsZXNzIEpld2VsDQotLS0tLS0tLQ0KTGltaXRlZCB0bzogMSBIaXN0b3JpYw0KUmFkaXVzOiBMYXJnZQ0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KQ29tbWlzc2lvbmVkIDgzNDgwIGNvaW5zIHRvIGNvbW1lbW9yYXRlIENhc3Bpcm8KUGFzc2l2ZXMgaW4gcmFkaXVzIGFyZSBDb25xdWVyZWQgYnkgdGhlIEV0ZXJuYWwgRW1waXJlDQpIaXN0b3JpYw0KLS0tLS0tLS0NClRoZXkgYmVsaWV2ZWQgdGhlbXNlbHZlcyBiZXR0ZXIgdGhhbiB0aGUgcGFzdCwgYnV0IHRoYXQgY29uZmlkZW5jZSBicm91Z2h0IGFib3V0IG5pZ2h0bWFyZS4NCi0tLS0tLS0tDQpQbGFjZSBpbnRvIGFuIGFsbG9jYXRlZCBKZXdlbCBTb2NrZXQgb24gdGhlIFBhc3NpdmUgU2tpbGwgVHJlZS4gUmlnaHQgY2xpY2sgdG8gcmVtb3ZlIGZyb20gdGhlIFNvY2tldC4NCg=="
+    }
+   }
+  }
+ ]
+}

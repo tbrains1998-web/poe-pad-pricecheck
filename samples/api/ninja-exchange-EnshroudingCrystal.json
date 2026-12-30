@@ -1,0 +1,185 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.008005
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "afarud-enshrouding-crystal",
+   "primaryValue": 37.34,
+   "volumePrimaryValue": 199.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02678,
+   "sparkline": {
+    "totalChange": 1767,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     1767
+    ]
+   }
+  },
+  {
+   "id": "imperial-enshrouding-crystal",
+   "primaryValue": 1.7,
+   "volumePrimaryValue": 37.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.5867,
+   "sparkline": {
+    "totalChange": -51.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -51.3
+    ]
+   }
+  },
+  {
+   "id": "karui-enshrouding-crystal",
+   "primaryValue": 1.3,
+   "volumePrimaryValue": 26.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.7692,
+   "sparkline": {
+    "totalChange": -64.89,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -64.89
+    ]
+   }
+  },
+  {
+   "id": "vaal-enshrouding-crystal",
+   "primaryValue": 3.8,
+   "volumePrimaryValue": 368.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2632,
+   "sparkline": {
+    "totalChange": 147.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     147.6
+    ]
+   }
+  },
+  {
+   "id": "maraketh-enshrouding-crystal",
+   "primaryValue": 39.96,
+   "volumePrimaryValue": 7746,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02502,
+   "sparkline": {
+    "totalChange": 699.2,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     305.3,
+     699.2
+    ]
+   }
+  },
+  {
+   "id": "templar-enshrouding-crystal",
+   "primaryValue": 2.56,
+   "volumePrimaryValue": 91.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3905,
+   "sparkline": {
+    "totalChange": -13.5,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -13.5
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "afarud-enshrouding-crystal",
+   "name": "Afarud Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL0FmYXJ1ZEVuc2hyb3VkaW5nQ3J5c3RhbCIsInNjYWxlIjoxfV0/6e040b24a0/AfarudEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "afarud-enshrouding-crystal"
+  },
+  {
+   "id": "imperial-enshrouding-crystal",
+   "name": "Imperial Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL0ltcGVyaWFsRW5zaHJvdWRpbmdDcnlzdGFsIiwic2NhbGUiOjF9XQ/4cff71674a/ImperialEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "imperial-enshrouding-crystal"
+  },
+  {
+   "id": "karui-enshrouding-crystal",
+   "name": "Karui Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL0thcnVpRW5zaHJvdWRpbmdDcnlzdGFsIiwic2NhbGUiOjF9XQ/38f2c4415b/KaruiEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "karui-enshrouding-crystal"
+  },
+  {
+   "id": "vaal-enshrouding-crystal",
+   "name": "Vaal Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL1ZhYWxFbnNocm91ZGluZ0NyeXN0YWwiLCJzY2FsZSI6MX1d/f720c31594/VaalEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "vaal-enshrouding-crystal"
+  },
+  {
+   "id": "maraketh-enshrouding-crystal",
+   "name": "Maraketh Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL01hcmFrZXRoRW5zaHJvdWRpbmdDcnlzdGFsIiwic2NhbGUiOjF9XQ/99a72ff6c4/MarakethEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "maraketh-enshrouding-crystal"
+  },
+  {
+   "id": "templar-enshrouding-crystal",
+   "name": "Templar Enshrouding Crystal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTGVnaW9uL1RlbXBsYXJFbnNocm91ZGluZ0NyeXN0YWwiLCJzY2FsZSI6MX1d/bed89fe6b1/TemplarEnshroudingCrystal.png",
+   "category": "EnshroudingCrystals",
+   "detailsId": "templar-enshrouding-crystal"
+  }
+ ]
+}

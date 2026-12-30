@@ -1,0 +1,2819 @@
+{
+ "result": [
+  {
+   "id": "3b22babf3a8b6b8015951b37846c78b8da9522592e768a2a6ba49f736445223a",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:15:29Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 22,
+     "y": 8
+    },
+    "price": {
+     "type": "~price",
+     "amount": 40,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Gloom Scratch Convoking Wand listed for 40 chaos in Covens (stash tab \"~price 40 chaos\"; position: left 23, top 9)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "3b22babf3a8b6b8015951b37846c78b8da9522592e768a2a6ba49f736445223a",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     }
+    ],
+    "name": "Gloom Scratch",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 76,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Elemental Damage",
+      "values": [
+       [
+        "77-121",
+        4
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "164",
+        1
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 28% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "32% reduced Attribute Requirements",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3639275092",
+      "mods": [
+       {
+        "name": "of the Apt",
+        "tier": "S1",
+        "level": 60,
+        "magnitudes": [
+         {
+          "min": "-32",
+          "max": "-32"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 77 to 121 Fire Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_709508406",
+      "mods": [
+       {
+        "name": "Blasting",
+        "tier": "P3",
+        "level": 62,
+        "magnitudes": [
+         {
+          "min": "59",
+          "max": "81"
+         },
+         {
+          "min": "120",
+          "max": "140"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "55% increased Mana Regeneration Rate",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_789117908",
+      "mods": [
+       {
+        "name": "of Euphoria",
+        "tier": "S2",
+        "level": 55,
+        "magnitudes": [
+         {
+          "min": "50",
+          "max": "59"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 37% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Marchioness's",
+        "tier": "P6",
+        "level": 23,
+        "magnitudes": [
+         {
+          "min": "30",
+          "max": "39"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have 61% increased Critical Strike Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_491450213",
+      "mods": [
+       {
+        "name": "of Serendipity",
+        "tier": "S3",
+        "level": 41,
+        "magnitudes": [
+         {
+          "min": "60",
+          "max": "79"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 220.5,
+     "pdps": 72,
+     "edps": 148.5,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3639275092",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_709508406",
+        [
+         4
+        ]
+       ],
+       [
+        "explicit.stat_789117908",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_491450213",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KR2xvb20gU2NyYXRjaA0KQ29udm9raW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDI4LTUyDQpFbGVtZW50YWwgRGFtYWdlOiA3Ny0xMjEgKGF1Z21lbnRlZCkNCkNyaXRpY2FsIFN0cmlrZSBDaGFuY2U6IDguMDAlDQpBdHRhY2tzIHBlciBTZWNvbmQ6IDEuNTANCi0tLS0tLS0tDQpSZXF1aXJlbWVudHM6DQpMZXZlbDogNzINCkludDogMTY0IChhdWdtZW50ZWQpDQotLS0tLS0tLQ0KU29ja2V0czogVy1XLUIgDQotLS0tLS0tLQ0KSXRlbSBMZXZlbDogNzYNCi0tLS0tLS0tDQpNaW5pb25zIGRlYWwgMjglIGluY3JlYXNlZCBEYW1hZ2UNCi0tLS0tLS0tDQozMiUgcmVkdWNlZCBBdHRyaWJ1dGUgUmVxdWlyZW1lbnRzDQpBZGRzIDc3IHRvIDEyMSBGaXJlIERhbWFnZQ0KNTUlIGluY3JlYXNlZCBNYW5hIFJlZ2VuZXJhdGlvbiBSYXRlDQpNaW5pb25zIGRlYWwgMzclIGluY3JlYXNlZCBEYW1hZ2UNCk1pbmlvbnMgaGF2ZSA2MSUgaW5jcmVhc2VkIENyaXRpY2FsIFN0cmlrZSBDaGFuY2UNCg=="
+    }
+   }
+  },
+  {
+   "id": "c921f27324ef5872cc8f78b232c8de6a66a3cfdf00c09934d5a41389c5772c8d",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:15:29Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 21,
+     "y": 4
+    },
+    "price": {
+     "type": "~price",
+     "amount": 100,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Bramble Scratch Convening Wand listed for 100 chaos in Covens (stash tab \"~price 100 chaos\"; position: left 22, top 5)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "c921f27324ef5872cc8f78b232c8de6a66a3cfdf00c09934d5a41389c5772c8d",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     }
+    ],
+    "name": "Bramble Scratch",
+    "typeLine": "Convening Wand",
+    "baseType": "Convening Wand",
+    "rarity": "Rare",
+    "ilvl": 82,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "25-47",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.59",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "183",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 23% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "24"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 1 to 37 Lightning Damage to Spells",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2831165374",
+      "mods": [
+       {
+        "name": "Snapping",
+        "tier": "P7",
+        "level": 18,
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "2"
+         },
+         {
+          "min": "36",
+          "max": "38"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "6% increased Attack Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_210067635",
+      "mods": [
+       {
+        "name": "of Skill",
+        "tier": "S5",
+        "magnitudes": [
+         {
+          "min": "5",
+          "max": "7"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "16% increased Projectile Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3759663284",
+      "mods": [
+       {
+        "name": "of Darting",
+        "tier": "S5",
+        "level": 14,
+        "magnitudes": [
+         {
+          "min": "10",
+          "max": "17"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 67% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Duchess's",
+        "tier": "P4",
+        "level": 46,
+        "magnitudes": [
+         {
+          "min": "55",
+          "max": "69"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 68.37,
+     "pdps": 68.37,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_2831165374",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_210067635",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_3759663284",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         1
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KQnJhbWJsZSBTY3JhdGNoDQpDb252ZW5pbmcgV2FuZA0KLS0tLS0tLS0NCldhbmQNClBoeXNpY2FsIERhbWFnZTogMjUtNDcNCkNyaXRpY2FsIFN0cmlrZSBDaGFuY2U6IDguMDAlDQpBdHRhY2tzIHBlciBTZWNvbmQ6IDEuNTkgKGF1Z21lbnRlZCkNCi0tLS0tLS0tDQpSZXF1aXJlbWVudHM6DQpMZXZlbDogNTANCkludDogMTgzDQotLS0tLS0tLQ0KU29ja2V0czogQiANCi0tLS0tLS0tDQpJdGVtIExldmVsOiA4Mg0KLS0tLS0tLS0NCk1pbmlvbnMgZGVhbCAyMyUgaW5jcmVhc2VkIERhbWFnZQ0KLS0tLS0tLS0NCkFkZHMgMSB0byAzNyBMaWdodG5pbmcgRGFtYWdlIHRvIFNwZWxscw0KNiUgaW5jcmVhc2VkIEF0dGFjayBTcGVlZA0KMTYlIGluY3JlYXNlZCBQcm9qZWN0aWxlIFNwZWVkDQpNaW5pb25zIGRlYWwgNjclIGluY3JlYXNlZCBEYW1hZ2UNCg=="
+    }
+   }
+  },
+  {
+   "id": "e0332b46a414e29bc3cb4b5590162987222381e46a0d92c75e90b767adc078ad",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:15:29Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 21,
+     "y": 0
+    },
+    "price": {
+     "type": "~price",
+     "amount": 100,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Ghoul Branch Convening Wand listed for 100 chaos in Covens (stash tab \"~price 100 chaos\"; position: left 22, top 1)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "e0332b46a414e29bc3cb4b5590162987222381e46a0d92c75e90b767adc078ad",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     },
+     {
+      "group": 1,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Ghoul Branch",
+    "typeLine": "Convening Wand",
+    "baseType": "Convening Wand",
+    "rarity": "Rare",
+    "ilvl": 82,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "25-47",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Elemental Damage",
+      "values": [
+       [
+        "71-141",
+        5
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "60",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "183",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 21% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "24"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 71 to 141 Cold Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1037193709",
+      "mods": [
+       {
+        "name": "Entombing",
+        "tier": "P2",
+        "level": 75,
+        "magnitudes": [
+         {
+          "min": "68",
+          "max": "92"
+         },
+         {
+          "min": "136",
+          "max": "157"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+104 to maximum Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1050105434",
+      "mods": [
+       {
+        "name": "Gentian",
+        "tier": "P5",
+        "level": 51,
+        "magnitudes": [
+         {
+          "min": "100",
+          "max": "109"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 52% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Countess's",
+        "tier": "P5",
+        "level": 35,
+        "magnitudes": [
+         {
+          "min": "40",
+          "max": "54"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have 96% increased Critical Strike Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_491450213",
+      "mods": [
+       {
+        "name": "of Determinism",
+        "tier": "S2",
+        "level": 59,
+        "magnitudes": [
+         {
+          "min": "80",
+          "max": "99"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 223.5,
+     "pdps": 64.5,
+     "edps": 159,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1037193709",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_1050105434",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_491450213",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KR2hvdWwgQnJhbmNoDQpDb252ZW5pbmcgV2FuZA0KLS0tLS0tLS0NCldhbmQNClBoeXNpY2FsIERhbWFnZTogMjUtNDcNCkVsZW1lbnRhbCBEYW1hZ2U6IDcxLTE0MSAoYXVnbWVudGVkKQ0KQ3JpdGljYWwgU3RyaWtlIENoYW5jZTogOC4wMCUNCkF0dGFja3MgcGVyIFNlY29uZDogMS41MA0KLS0tLS0tLS0NClJlcXVpcmVtZW50czoNCkxldmVsOiA2MA0KSW50OiAxODMNCi0tLS0tLS0tDQpTb2NrZXRzOiBXLUIgVyANCi0tLS0tLS0tDQpJdGVtIExldmVsOiA4Mg0KLS0tLS0tLS0NCk1pbmlvbnMgZGVhbCAyMSUgaW5jcmVhc2VkIERhbWFnZQ0KLS0tLS0tLS0NCkFkZHMgNzEgdG8gMTQxIENvbGQgRGFtYWdlDQorMTA0IHRvIG1heGltdW0gTWFuYQ0KTWluaW9ucyBkZWFsIDUyJSBpbmNyZWFzZWQgRGFtYWdlDQpNaW5pb25zIGhhdmUgOTYlIGluY3JlYXNlZCBDcml0aWNhbCBTdHJpa2UgQ2hhbmNlDQo="
+    }
+   }
+  },
+  {
+   "id": "228c0e0fc1fe9f3020aee8f665b191b4eb9b7ee81184920c32ad973cfe0e4fa7",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:13:48Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 10,
+     "y": 6
+    },
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Wrath Song Convoking Wand listed for 1 chaos in Covens (stash tab \"~price 1 chaos\"; position: left 11, top 7)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "228c0e0fc1fe9f3020aee8f665b191b4eb9b7ee81184920c32ad973cfe0e4fa7",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Wrath Song",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 77,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 29% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "43% increased Fire Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3962278098",
+      "mods": [
+       {
+        "name": "Cauterising",
+        "tier": "P5",
+        "level": 35,
+        "magnitudes": [
+         {
+          "min": "40",
+          "max": "54"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+34 to maximum Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1050105434",
+      "mods": [
+       {
+        "name": "Duke's",
+        "tier": "P3",
+        "level": 46,
+        "magnitudes": [
+         {
+          "min": "34",
+          "max": "37"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 32% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Duke's",
+        "tier": "P3",
+        "level": 46,
+        "magnitudes": [
+         {
+          "min": "31",
+          "max": "36"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have 19% increased Attack and Cast Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3091578504",
+      "mods": [
+       {
+        "name": "of Instigation",
+        "tier": "S3",
+        "level": 55,
+        "magnitudes": [
+         {
+          "min": "17",
+          "max": "19"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have 109% increased Critical Strike Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_491450213",
+      "mods": [
+       {
+        "name": "of Destiny",
+        "tier": "S1",
+        "level": 76,
+        "magnitudes": [
+         {
+          "min": "100",
+          "max": "109"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 72,
+     "pdps": 72,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3962278098",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1050105434",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_3091578504",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_491450213",
+        [
+         1
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KV3JhdGggU29uZw0KQ29udm9raW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDI4LTUyDQpDcml0aWNhbCBTdHJpa2UgQ2hhbmNlOiA4LjAwJQ0KQXR0YWNrcyBwZXIgU2Vjb25kOiAxLjUwDQotLS0tLS0tLQ0KUmVxdWlyZW1lbnRzOg0KTGV2ZWw6IDcyDQpJbnQ6IDI0Mg0KLS0tLS0tLS0NClNvY2tldHM6IEItVy1XIA0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDc3DQotLS0tLS0tLQ0KTWluaW9ucyBkZWFsIDI5JSBpbmNyZWFzZWQgRGFtYWdlDQotLS0tLS0tLQ0KNDMlIGluY3JlYXNlZCBGaXJlIERhbWFnZQ0KKzM0IHRvIG1heGltdW0gTWFuYQ0KTWluaW9ucyBkZWFsIDMyJSBpbmNyZWFzZWQgRGFtYWdlDQpNaW5pb25zIGhhdmUgMTklIGluY3JlYXNlZCBBdHRhY2sgYW5kIENhc3QgU3BlZWQNCk1pbmlvbnMgaGF2ZSAxMDklIGluY3JlYXNlZCBDcml0aWNhbCBTdHJpa2UgQ2hhbmNlDQo="
+    }
+   }
+  },
+  {
+   "id": "cc951bdb4bc21a3f77f3edd6e9c38a6e2a8c4b04399464bc451da324236e07bd",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:13:15Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 21,
+     "y": 13
+    },
+    "price": {
+     "type": "~price",
+     "amount": 4,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Death Weaver Convoking Wand listed for 4 chaos in Covens (stash tab \"~price 4 chaos\"; position: left 22, top 14)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "cc951bdb4bc21a3f77f3edd6e9c38a6e2a8c4b04399464bc451da324236e07bd",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     }
+    ],
+    "name": "Death Weaver",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 86,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 27% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "+22% to Damage over Time Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3988349707",
+      "mods": [
+       {
+        "name": "of Melting",
+        "tier": "S2",
+        "level": 76,
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "23"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 4 to 133 Lightning Damage to Spells",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2831165374",
+      "mods": [
+       {
+        "name": "Shocking",
+        "tier": "P3",
+        "level": 51,
+        "magnitudes": [
+         {
+          "min": "2",
+          "max": "11"
+         },
+         {
+          "min": "132",
+          "max": "139"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+130 to maximum Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1050105434",
+      "mods": [
+       {
+        "name": "Blue",
+        "tier": "P2",
+        "level": 75,
+        "magnitudes": [
+         {
+          "min": "130",
+          "max": "139"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 46% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Countess's",
+        "tier": "P5",
+        "level": 35,
+        "magnitudes": [
+         {
+          "min": "40",
+          "max": "54"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 72,
+     "pdps": 72,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3988349707",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_2831165374",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_1050105434",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         2
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KRGVhdGggV2VhdmVyDQpDb252b2tpbmcgV2FuZA0KLS0tLS0tLS0NCldhbmQNClBoeXNpY2FsIERhbWFnZTogMjgtNTINCkNyaXRpY2FsIFN0cmlrZSBDaGFuY2U6IDguMDAlDQpBdHRhY2tzIHBlciBTZWNvbmQ6IDEuNTANCi0tLS0tLS0tDQpSZXF1aXJlbWVudHM6DQpMZXZlbDogNzINCkludDogMjQyDQotLS0tLS0tLQ0KU29ja2V0czogQi1XLUIgDQotLS0tLS0tLQ0KSXRlbSBMZXZlbDogODYNCi0tLS0tLS0tDQpNaW5pb25zIGRlYWwgMjclIGluY3JlYXNlZCBEYW1hZ2UNCi0tLS0tLS0tDQorMjIlIHRvIERhbWFnZSBvdmVyIFRpbWUgTXVsdGlwbGllcg0KQWRkcyA0IHRvIDEzMyBMaWdodG5pbmcgRGFtYWdlIHRvIFNwZWxscw0KKzEzMCB0byBtYXhpbXVtIE1hbmENCk1pbmlvbnMgZGVhbCA0NiUgaW5jcmVhc2VkIERhbWFnZQ0K"
+    }
+   }
+  },
+  {
+   "id": "9073726379eeb9a6d677c8fae7e1483d8ce91a8971360bc6593fabac1097feaf",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:11:23Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 0,
+     "y": 5
+    },
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Oblivion Goad Convoking Wand listed for 1 chaos in Covens (stash tab \"~price 1 chaos\"; position: left 1, top 6)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "9073726379eeb9a6d677c8fae7e1483d8ce91a8971360bc6593fabac1097feaf",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Oblivion Goad",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 85,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Elemental Damage",
+      "values": [
+       [
+        "60-119",
+        5
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 30% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "+26% to Damage over Time Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3988349707",
+      "mods": [
+       {
+        "name": "of Dissolution",
+        "tier": "S1",
+        "level": 82,
+        "magnitudes": [
+         {
+          "min": "24",
+          "max": "26"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 60 to 119 Cold Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1037193709",
+      "mods": [
+       {
+        "name": "Polar",
+        "tier": "P3",
+        "level": 63,
+        "magnitudes": [
+         {
+          "min": "54",
+          "max": "74"
+         },
+         {
+          "min": "108",
+          "max": "126"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "32% increased Cast Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2891184298",
+      "mods": [
+       {
+        "name": "of Finesse",
+        "tier": "S1",
+        "level": 83,
+        "magnitudes": [
+         {
+          "min": "29",
+          "max": "32"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 37% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Marchioness's",
+        "tier": "P6",
+        "level": 23,
+        "magnitudes": [
+         {
+          "min": "30",
+          "max": "39"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have +36% to Critical Strike Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1854213750",
+      "mods": [
+       {
+        "name": "of the Legion",
+        "tier": "S1",
+        "level": 73,
+        "magnitudes": [
+         {
+          "min": "35",
+          "max": "38"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 206.25,
+     "pdps": 72,
+     "edps": 134.25,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3988349707",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1037193709",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_2891184298",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         4
+        ]
+       ],
+       [
+        "explicit.stat_1854213750",
+        [
+         2
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KT2JsaXZpb24gR29hZA0KQ29udm9raW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDI4LTUyDQpFbGVtZW50YWwgRGFtYWdlOiA2MC0xMTkgKGF1Z21lbnRlZCkNCkNyaXRpY2FsIFN0cmlrZSBDaGFuY2U6IDguMDAlDQpBdHRhY2tzIHBlciBTZWNvbmQ6IDEuNTANCi0tLS0tLS0tDQpSZXF1aXJlbWVudHM6DQpMZXZlbDogNzINCkludDogMjQyDQotLS0tLS0tLQ0KU29ja2V0czogVy1XLVcgDQotLS0tLS0tLQ0KSXRlbSBMZXZlbDogODUNCi0tLS0tLS0tDQpNaW5pb25zIGRlYWwgMzAlIGluY3JlYXNlZCBEYW1hZ2UNCi0tLS0tLS0tDQorMjYlIHRvIERhbWFnZSBvdmVyIFRpbWUgTXVsdGlwbGllcg0KQWRkcyA2MCB0byAxMTkgQ29sZCBEYW1hZ2UNCjMyJSBpbmNyZWFzZWQgQ2FzdCBTcGVlZA0KTWluaW9ucyBkZWFsIDM3JSBpbmNyZWFzZWQgRGFtYWdlDQpNaW5pb25zIGhhdmUgKzM2JSB0byBDcml0aWNhbCBTdHJpa2UgTXVsdGlwbGllcg0K"
+    }
+   }
+  },
+  {
+   "id": "c6eb11a5e110ac8f9620f760f16a82e0a78ded1639592ef5916350fa9bceeb18",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:07:40Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 19,
+     "y": 2
+    },
+    "price": {
+     "type": "~price",
+     "amount": 10,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Rapture Chant Convoking Wand listed for 10 chaos in Covens (stash tab \"~price 10 chaos\"; position: left 20, top 3)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "c6eb11a5e110ac8f9620f760f16a82e0a78ded1639592ef5916350fa9bceeb18",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Rapture Chant",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 84,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "40-74",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 30% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "43% increased Physical Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1509134228",
+      "mods": [
+       {
+        "name": "Mercenary's",
+        "tier": "P5",
+        "level": 35,
+        "magnitudes": [
+         {
+          "min": "35",
+          "max": "44"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "109% increased Spell Critical Strike Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_737908626",
+      "mods": [
+       {
+        "name": "of Unmaking",
+        "tier": "S1",
+        "level": 76,
+        "magnitudes": [
+         {
+          "min": "90",
+          "max": "109"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+35% to Global Critical Strike Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3556824919",
+      "mods": [
+       {
+        "name": "of Destruction",
+        "tier": "S1",
+        "level": 73,
+        "magnitudes": [
+         {
+          "min": "35",
+          "max": "38"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 34% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Marchioness's",
+        "tier": "P6",
+        "level": 23,
+        "magnitudes": [
+         {
+          "min": "30",
+          "max": "39"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+91 to Accuracy Rating",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_691932474",
+      "mods": [
+       {
+        "name": "Mercenary's",
+        "tier": "P5",
+        "level": 35,
+        "magnitudes": [
+         {
+          "min": "73",
+          "max": "97"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 102.75,
+     "pdps": 102.75,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1509134228",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_737908626",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_3556824919",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_691932474",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KUmFwdHVyZSBDaGFudA0KQ29udm9raW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDQwLTc0IChhdWdtZW50ZWQpDQpDcml0aWNhbCBTdHJpa2UgQ2hhbmNlOiA4LjAwJQ0KQXR0YWNrcyBwZXIgU2Vjb25kOiAxLjUwDQotLS0tLS0tLQ0KUmVxdWlyZW1lbnRzOg0KTGV2ZWw6IDcyDQpJbnQ6IDI0Mg0KLS0tLS0tLS0NClNvY2tldHM6IFctVy1XIA0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDg0DQotLS0tLS0tLQ0KTWluaW9ucyBkZWFsIDMwJSBpbmNyZWFzZWQgRGFtYWdlDQotLS0tLS0tLQ0KNDMlIGluY3JlYXNlZCBQaHlzaWNhbCBEYW1hZ2UNCjEwOSUgaW5jcmVhc2VkIFNwZWxsIENyaXRpY2FsIFN0cmlrZSBDaGFuY2UNCiszNSUgdG8gR2xvYmFsIENyaXRpY2FsIFN0cmlrZSBNdWx0aXBsaWVyDQpNaW5pb25zIGRlYWwgMzQlIGluY3JlYXNlZCBEYW1hZ2UNCis5MSB0byBBY2N1cmFjeSBSYXRpbmcNCg=="
+    }
+   }
+  },
+  {
+   "id": "bad6a9de0ad2760007bd8146585e6ba13e33e7cc71bb734abc2a04bd4ed0729b",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:07:10Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 15,
+     "y": 0
+    },
+    "price": {
+     "type": "~price",
+     "amount": 1,
+     "currency": "divine"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Vengeance Spire Convoking Wand listed for 1 divine in Covens (stash tab \"~price 1 divine\"; position: left 16, top 1)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "bad6a9de0ad2760007bd8146585e6ba13e33e7cc71bb734abc2a04bd4ed0729b",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Vengeance Spire",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 77,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 28% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "37% increased Spell Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2974417149",
+      "mods": [
+       {
+        "name": "Archmage's",
+        "tier": "P2",
+        "level": 58,
+        "magnitudes": [
+         {
+          "min": "37",
+          "max": "43"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 2 to 53 Lightning Damage to Spells",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2831165374",
+      "mods": [
+       {
+        "name": "Crackling",
+        "tier": "P6",
+        "level": 26,
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "4"
+         },
+         {
+          "min": "52",
+          "max": "54"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+40 to maximum Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1050105434",
+      "mods": [
+       {
+        "name": "Archmage's",
+        "tier": "P2",
+        "level": 58,
+        "magnitudes": [
+         {
+          "min": "38",
+          "max": "41"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 73% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Princess's",
+        "tier": "P3",
+        "level": 58,
+        "magnitudes": [
+         {
+          "min": "70",
+          "max": "84"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions have +33% to Critical Strike Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1854213750",
+      "mods": [
+       {
+        "name": "of the Invasion",
+        "tier": "S2",
+        "level": 59,
+        "magnitudes": [
+         {
+          "min": "30",
+          "max": "34"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 72,
+     "pdps": 72,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_2974417149",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_2831165374",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_1050105434",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1854213750",
+        [
+         1
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KVmVuZ2VhbmNlIFNwaXJlDQpDb252b2tpbmcgV2FuZA0KLS0tLS0tLS0NCldhbmQNClBoeXNpY2FsIERhbWFnZTogMjgtNTINCkNyaXRpY2FsIFN0cmlrZSBDaGFuY2U6IDguMDAlDQpBdHRhY2tzIHBlciBTZWNvbmQ6IDEuNTANCi0tLS0tLS0tDQpSZXF1aXJlbWVudHM6DQpMZXZlbDogNzINCkludDogMjQyDQotLS0tLS0tLQ0KU29ja2V0czogVy1XIA0KLS0tLS0tLS0NCkl0ZW0gTGV2ZWw6IDc3DQotLS0tLS0tLQ0KTWluaW9ucyBkZWFsIDI4JSBpbmNyZWFzZWQgRGFtYWdlDQotLS0tLS0tLQ0KMzclIGluY3JlYXNlZCBTcGVsbCBEYW1hZ2UNCkFkZHMgMiB0byA1MyBMaWdodG5pbmcgRGFtYWdlIHRvIFNwZWxscw0KKzQwIHRvIG1heGltdW0gTWFuYQ0KTWluaW9ucyBkZWFsIDczJSBpbmNyZWFzZWQgRGFtYWdlDQpNaW5pb25zIGhhdmUgKzMzJSB0byBDcml0aWNhbCBTdHJpa2UgTXVsdGlwbGllcg0K"
+    }
+   }
+  },
+  {
+   "id": "79b3541ccb0511ed9632221f0892024f249ba702407ca58250b1e9a0994edd48",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:06:04Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 23,
+     "y": 12
+    },
+    "price": {
+     "type": "~b/o",
+     "amount": 5,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Sorrow Thirst Convoking Wand listed for 5 chaos in Covens (stash tab \"~b/o 5 chaos\"; position: left 24, top 13)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "79b3541ccb0511ed9632221f0892024f249ba702407ca58250b1e9a0994edd48",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     },
+     {
+      "group": 0,
+      "attr": "G",
+      "sColour": "W"
+     }
+    ],
+    "name": "Sorrow Thirst",
+    "typeLine": "Convoking Wand",
+    "baseType": "Convoking Wand",
+    "rarity": "Rare",
+    "ilvl": 85,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "28-52",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "72",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "242",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 30% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "+22% to Cold Damage over Time Multiplier",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1950806024",
+      "mods": [
+       {
+        "name": "of the Bleak",
+        "tier": "S4",
+        "level": 12,
+        "magnitudes": [
+         {
+          "min": "19",
+          "max": "23"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "25% increased Cold Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3291658075",
+      "mods": [
+       {
+        "name": "Biting",
+        "tier": "P7",
+        "level": 11,
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "29"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 19 to 34 Fire Damage to Spells",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1133016593",
+      "mods": [
+       {
+        "name": "Burning",
+        "tier": "P6",
+        "level": 26,
+        "magnitudes": [
+         {
+          "min": "15",
+          "max": "20"
+         },
+         {
+          "min": "30",
+          "max": "35"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+43 to maximum Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1050105434",
+      "mods": [
+       {
+        "name": "King's",
+        "tier": "P1",
+        "level": 80,
+        "magnitudes": [
+         {
+          "min": "42",
+          "max": "45"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Gain 44 Life per Enemy Killed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3695891184",
+      "mods": [
+       {
+        "name": "of Conquest",
+        "tier": "S3",
+        "level": 52,
+        "magnitudes": [
+         {
+          "min": "35",
+          "max": "44"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "31% increased Projectile Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3759663284",
+      "mods": [
+       {
+        "name": "of Propulsion",
+        "tier": "S3",
+        "level": 41,
+        "magnitudes": [
+         {
+          "min": "26",
+          "max": "33"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 45% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "King's",
+        "tier": "P1",
+        "level": 80,
+        "magnitudes": [
+         {
+          "min": "44",
+          "max": "49"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 72,
+     "pdps": 72,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1950806024",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_3291658075",
+        [
+         4
+        ]
+       ],
+       [
+        "explicit.stat_1133016593",
+        [
+         5
+        ]
+       ],
+       [
+        "explicit.stat_1050105434",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_3695891184",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_3759663284",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         3
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KU29ycm93IFRoaXJzdA0KQ29udm9raW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDI4LTUyDQpDcml0aWNhbCBTdHJpa2UgQ2hhbmNlOiA4LjAwJQ0KQXR0YWNrcyBwZXIgU2Vjb25kOiAxLjUwDQotLS0tLS0tLQ0KUmVxdWlyZW1lbnRzOg0KTGV2ZWw6IDcyDQpJbnQ6IDI0Mg0KLS0tLS0tLS0NClNvY2tldHM6IFctVyANCi0tLS0tLS0tDQpJdGVtIExldmVsOiA4NQ0KLS0tLS0tLS0NCk1pbmlvbnMgZGVhbCAzMCUgaW5jcmVhc2VkIERhbWFnZQ0KLS0tLS0tLS0NCisyMiUgdG8gQ29sZCBEYW1hZ2Ugb3ZlciBUaW1lIE11bHRpcGxpZXINCjI1JSBpbmNyZWFzZWQgQ29sZCBEYW1hZ2UNCkFkZHMgMTkgdG8gMzQgRmlyZSBEYW1hZ2UgdG8gU3BlbGxzDQorNDMgdG8gbWF4aW11bSBNYW5hDQpHYWluIDQ0IExpZmUgcGVyIEVuZW15IEtpbGxlZA0KMzElIGluY3JlYXNlZCBQcm9qZWN0aWxlIFNwZWVkDQpNaW5pb25zIGRlYWwgNDUlIGluY3JlYXNlZCBEYW1hZ2UNCg=="
+    }
+   }
+  },
+  {
+   "id": "dc53a0dbbcedb43b008318f88f4219f84170f73694f5e9ffd40ddd2690908f94",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-11-16T10:05:16Z",
+    "stash": {
+     "name": "~price (redacted)",
+     "x": 6,
+     "y": 4
+    },
+    "price": {
+     "type": "~price",
+     "amount": 40,
+     "currency": "chaos"
+    },
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "whisper": "@SellerChar Hi, I would like to buy your Agony Call Convening Wand listed for 40 chaos in Covens (stash tab \"~price 40 chaos\"; position: left 7, top 5)"
+   },
+   "item": {
+    "verified": true,
+    "w": 1,
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+    "league": "Covens",
+    "id": "dc53a0dbbcedb43b008318f88f4219f84170f73694f5e9ffd40ddd2690908f94",
+    "sockets": [
+     {
+      "group": 0,
+      "attr": "I",
+      "sColour": "B"
+     }
+    ],
+    "name": "Agony Call",
+    "typeLine": "Convening Wand",
+    "baseType": "Convening Wand",
+    "rarity": "Rare",
+    "ilvl": 70,
+    "identified": true,
+    "properties": [
+     {
+      "name": "Wand",
+      "values": [],
+      "displayMode": 0
+     },
+     {
+      "name": "Physical Damage",
+      "values": [
+       [
+        "25-47",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Critical Strike Chance",
+      "values": [
+       [
+        "8.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "Int",
+      "values": [
+       [
+        "124",
+        1
+       ]
+      ],
+      "displayMode": 1,
+      "type": 65
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Minions deal 20% increased Damage",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1589917703",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "24"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "32% reduced Attribute Requirements",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3639275092",
+      "mods": [
+       {
+        "name": "of the Apt",
+        "tier": "S1",
+        "level": 60,
+        "magnitudes": [
+         {
+          "min": "-32",
+          "max": "-32"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 1 to 4 Fire Damage to Spells",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1133016593",
+      "mods": [
+       {
+        "name": "Heated",
+        "tier": "P9",
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "2"
+         },
+         {
+          "min": "3",
+          "max": "4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "2.73% of Physical Attack Damage Leeched as Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_669069897",
+      "mods": [
+       {
+        "name": "of Thirst",
+        "tier": "S1",
+        "level": 50,
+        "magnitudes": [
+         {
+          "min": "2.6",
+          "max": "3.2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Minions deal 32% increased Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1589917703",
+      "mods": [
+       {
+        "name": "Marchioness's",
+        "tier": "P6",
+        "level": 23,
+        "magnitudes": [
+         {
+          "min": "30",
+          "max": "39"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 64.5,
+     "pdps": 64.5,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3639275092",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_1133016593",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_669069897",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1589917703",
+        [
+         0
+        ]
+       ]
+      ]
+     },
+     "text": "SXRlbSBDbGFzczogV2FuZHMNClJhcml0eTogUmFyZQ0KQWdvbnkgQ2FsbA0KQ29udmVuaW5nIFdhbmQNCi0tLS0tLS0tDQpXYW5kDQpQaHlzaWNhbCBEYW1hZ2U6IDI1LTQ3DQpDcml0aWNhbCBTdHJpa2UgQ2hhbmNlOiA4LjAwJQ0KQXR0YWNrcyBwZXIgU2Vjb25kOiAxLjUwDQotLS0tLS0tLQ0KUmVxdWlyZW1lbnRzOg0KTGV2ZWw6IDUwDQpJbnQ6IDEyNCAoYXVnbWVudGVkKQ0KLS0tLS0tLS0NClNvY2tldHM6IEIgDQotLS0tLS0tLQ0KSXRlbSBMZXZlbDogNzANCi0tLS0tLS0tDQpNaW5pb25zIGRlYWwgMjAlIGluY3JlYXNlZCBEYW1hZ2UNCi0tLS0tLS0tDQozMiUgcmVkdWNlZCBBdHRyaWJ1dGUgUmVxdWlyZW1lbnRzDQpBZGRzIDEgdG8gNCBGaXJlIERhbWFnZSB0byBTcGVsbHMNCjIuNzMlIG9mIFBoeXNpY2FsIEF0dGFjayBEYW1hZ2UgTGVlY2hlZCBhcyBNYW5hDQpNaW5pb25zIGRlYWwgMzIlIGluY3JlYXNlZCBEYW1hZ2UNCg=="
+    }
+   }
+  }
+ ]
+}

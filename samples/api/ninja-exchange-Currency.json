@@ -1,0 +1,1539 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.008005
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "accelerating-catalyst",
+   "primaryValue": 0.7084,
+   "volumePrimaryValue": 473.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.41,
+   "sparkline": {
+    "totalChange": -29.16,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     20.76,
+     -29.16
+    ]
+   }
+  },
+  {
+   "id": "chaos",
+   "primaryValue": 1,
+   "volumePrimaryValue": 4796214,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 124.9,
+   "sparkline": {
+    "totalChange": -72.99,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -64.4,
+     -72.99
+    ]
+   }
+  },
+  {
+   "id": "blessed",
+   "primaryValue": 0.2179,
+   "volumePrimaryValue": 1957,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 4.59,
+   "sparkline": {
+    "totalChange": -51.73,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.02,
+     -51.73
+    ]
+   }
+  },
+  {
+   "id": "abrasive-catalyst",
+   "primaryValue": 0.5143,
+   "volumePrimaryValue": 2058,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.94,
+   "sparkline": {
+    "totalChange": -46.12,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -10.48,
+     -46.12
+    ]
+   }
+  },
+  {
+   "id": "alch",
+   "primaryValue": 0.01472,
+   "volumePrimaryValue": 552.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 67.93,
+   "sparkline": {
+    "totalChange": -78.72,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -64.94,
+     -78.72
+    ]
+   }
+  },
+  {
+   "id": "alt",
+   "primaryValue": 0.08486,
+   "volumePrimaryValue": 58350,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 11.78,
+   "sparkline": {
+    "totalChange": 108.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     91.21,
+     108.8
+    ]
+   }
+  },
+  {
+   "id": "ancient-orb",
+   "primaryValue": 3.01,
+   "volumePrimaryValue": 34190,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3318,
+   "sparkline": {
+    "totalChange": 188.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     56.37,
+     188.9
+    ]
+   }
+  },
+  {
+   "id": "annul",
+   "primaryValue": 5.69,
+   "volumePrimaryValue": 61712,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1759,
+   "sparkline": {
+    "totalChange": 236.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     89.36,
+     236.3
+    ]
+   }
+  },
+  {
+   "id": "aug",
+   "primaryValue": 0.042,
+   "volumePrimaryValue": 3407,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 23.81,
+   "sparkline": {
+    "totalChange": -45.69,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -45.14,
+     -45.69
+    ]
+   }
+  },
+  {
+   "id": "awakeners-orb",
+   "primaryValue": 115.1,
+   "volumePrimaryValue": 18577,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.008685,
+   "sparkline": {
+    "totalChange": 10.47,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     10.47
+    ]
+   }
+  },
+  {
+   "id": "bauble",
+   "primaryValue": 2.75,
+   "volumePrimaryValue": 140615,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3643,
+   "sparkline": {
+    "totalChange": 541.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     253.4,
+     541.1
+    ]
+   }
+  },
+  {
+   "id": "chance",
+   "primaryValue": 0.5527,
+   "volumePrimaryValue": 6264,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.81,
+   "sparkline": {
+    "totalChange": -28.71,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -40.24,
+     -28.71
+    ]
+   }
+  },
+  {
+   "id": "divine",
+   "primaryValue": 124.9,
+   "volumePrimaryValue": 4796214,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.008005,
+   "sparkline": {
+    "totalChange": 197.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     126.3,
+     197.8
+    ]
+   }
+  },
+  {
+   "id": "elders-exalted-orb",
+   "primaryValue": 28.74,
+   "volumePrimaryValue": 5682,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03479,
+   "sparkline": {
+    "totalChange": -40.88,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -40.88
+    ]
+   }
+  },
+  {
+   "id": "eldritch-chaos-orb",
+   "primaryValue": 25.55,
+   "volumePrimaryValue": 30085,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03913,
+   "sparkline": {
+    "totalChange": 313.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     112.4,
+     313.4
+    ]
+   }
+  },
+  {
+   "id": "eldritch-exalted-orb",
+   "primaryValue": 2.77,
+   "volumePrimaryValue": 584.7,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3609,
+   "sparkline": {
+    "totalChange": 10.84,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -14.93,
+     10.84
+    ]
+   }
+  },
+  {
+   "id": "eldritch-orb-of-annulment",
+   "primaryValue": 15.85,
+   "volumePrimaryValue": 13951,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.06308,
+   "sparkline": {
+    "totalChange": 159.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     40.62,
+     159.4
+    ]
+   }
+  },
+  {
+   "id": "enkindling-orb",
+   "primaryValue": 0.5592,
+   "volumePrimaryValue": 4902,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.79,
+   "sparkline": {
+    "totalChange": -2.76,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     8.56,
+     -2.76
+    ]
+   }
+  },
+  {
+   "id": "exalted",
+   "primaryValue": 0.5142,
+   "volumePrimaryValue": 34460,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.94,
+   "sparkline": {
+    "totalChange": 10.97,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0.21,
+     10.97
+    ]
+   }
+  },
+  {
+   "id": "exceptional-eldritch-ichor",
+   "primaryValue": 10.37,
+   "volumePrimaryValue": 2836,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.09644,
+   "sparkline": {
+    "totalChange": 101.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     22.76,
+     101.6
+    ]
+   }
+  },
+  {
+   "id": "fertile-catalyst",
+   "primaryValue": 4.46,
+   "volumePrimaryValue": 9683,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2243,
+   "sparkline": {
+    "totalChange": 54.14,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -1.87,
+     54.14
+    ]
+   }
+  },
+  {
+   "id": "fracturing-orb",
+   "primaryValue": 364.6,
+   "volumePrimaryValue": 55483,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.002743,
+   "sparkline": {
+    "totalChange": 678.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     182.6,
+     678.9
+    ]
+   }
+  },
+  {
+   "id": "fracturing-shard",
+   "primaryValue": 16.71,
+   "volumePrimaryValue": 3096,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.05986,
+   "sparkline": {
+    "totalChange": 418.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     75.38,
+     418.4
+    ]
+   }
+  },
+  {
+   "id": "fusing",
+   "primaryValue": 0.2351,
+   "volumePrimaryValue": 180878,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 4.25,
+   "sparkline": {
+    "totalChange": 121.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     113.7,
+     121.3
+    ]
+   }
+  },
+  {
+   "id": "grand-eldritch-ember",
+   "primaryValue": 1.2,
+   "volumePrimaryValue": 12586,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.8302,
+   "sparkline": {
+    "totalChange": 15.53,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -8.27,
+     15.53
+    ]
+   }
+  },
+  {
+   "id": "grand-eldritch-ichor",
+   "primaryValue": 2.27,
+   "volumePrimaryValue": 14297,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4409,
+   "sparkline": {
+    "totalChange": 104.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     90.76,
+     104.1
+    ]
+   }
+  },
+  {
+   "id": "greater-eldritch-ember",
+   "primaryValue": 0.5264,
+   "volumePrimaryValue": 11352,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.9,
+   "sparkline": {
+    "totalChange": -13.52,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -11.23,
+     -13.52
+    ]
+   }
+  },
+  {
+   "id": "greater-eldritch-ichor",
+   "primaryValue": 1.81,
+   "volumePrimaryValue": 24961,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.5533,
+   "sparkline": {
+    "totalChange": 45.22,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     44.7,
+     45.22
+    ]
+   }
+  },
+  {
+   "id": "imbued-catalyst",
+   "primaryValue": 0.5004,
+   "volumePrimaryValue": 2170,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.0,
+   "sparkline": {
+    "totalChange": -77.63,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -46.88,
+     -77.63
+    ]
+   }
+  },
+  {
+   "id": "instilling-orb",
+   "primaryValue": 1.78,
+   "volumePrimaryValue": 87133,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.5611,
+   "sparkline": {
+    "totalChange": 148.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     166.8,
+     148.4
+    ]
+   }
+  },
+  {
+   "id": "intrinsic-catalyst",
+   "primaryValue": 0.7228,
+   "volumePrimaryValue": 8803,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.38,
+   "sparkline": {
+    "totalChange": -45.79,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -17.5,
+     -45.79
+    ]
+   }
+  },
+  {
+   "id": "jewellers",
+   "primaryValue": 0.04972,
+   "volumePrimaryValue": 23687,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 20.11,
+   "sparkline": {
+    "totalChange": -32.55,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -1.51,
+     -32.55
+    ]
+   }
+  },
+  {
+   "id": "lesser-eldritch-ember",
+   "primaryValue": 0.6586,
+   "volumePrimaryValue": 51559,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.52,
+   "sparkline": {
+    "totalChange": -20.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -7.67,
+     -20.33
+    ]
+   }
+  },
+  {
+   "id": "lesser-eldritch-ichor",
+   "primaryValue": 1.58,
+   "volumePrimaryValue": 90348,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.6335,
+   "sparkline": {
+    "totalChange": 52.57,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     58.05,
+     52.57
+    ]
+   }
+  },
+  {
+   "id": "mavens-chisel-of-avarice",
+   "primaryValue": 10.14,
+   "volumePrimaryValue": 4877,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.09859,
+   "sparkline": {
+    "totalChange": 77.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     77.3
+    ]
+   }
+  },
+  {
+   "id": "mavens-chisel-of-threads",
+   "primaryValue": 1.8,
+   "volumePrimaryValue": 226.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.556,
+   "sparkline": {
+    "totalChange": -34.61,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -34.61
+    ]
+   }
+  },
+  {
+   "id": "orb-of-conflict",
+   "primaryValue": 30.76,
+   "volumePrimaryValue": 19074,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03251,
+   "sparkline": {
+    "totalChange": 57.0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     57.0
+    ]
+   }
+  },
+  {
+   "id": "orb-of-intention",
+   "primaryValue": 1,
+   "volumePrimaryValue": 2.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": -22.58,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -22.58
+    ]
+   }
+  },
+  {
+   "id": "orb-of-remembrance",
+   "primaryValue": 22.16,
+   "volumePrimaryValue": 2682,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.04512,
+   "sparkline": {
+    "totalChange": 269.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     133.2,
+     269.4
+    ]
+   }
+  },
+  {
+   "id": "orb-of-unmaking",
+   "primaryValue": 0.3084,
+   "volumePrimaryValue": 14691,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 3.24,
+   "sparkline": {
+    "totalChange": -32.02,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50.99,
+     -32.02
+    ]
+   }
+  },
+  {
+   "id": "orb-of-unravelling",
+   "primaryValue": 12.06,
+   "volumePrimaryValue": 1869,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08292,
+   "sparkline": {
+    "totalChange": -3.53,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     99.29,
+     -3.53
+    ]
+   }
+  },
+  {
+   "id": "primal-lifeforce",
+   "primaryValue": 0.01194,
+   "volumePrimaryValue": 82864,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 83.72,
+   "sparkline": {
+    "totalChange": 33.01,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     2.28,
+     33.01
+    ]
+   }
+  },
+  {
+   "id": "redeemers-exalted-orb",
+   "primaryValue": 30.63,
+   "volumePrimaryValue": 1118,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03264,
+   "sparkline": {
+    "totalChange": -20.94,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -20.94
+    ]
+   }
+  },
+  {
+   "id": "reflecting-mist",
+   "primaryValue": 758.0,
+   "volumePrimaryValue": 14907,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 0.1648,
+   "sparkline": {
+    "totalChange": 108.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     108.3
+    ]
+   }
+  },
+  {
+   "id": "regal",
+   "primaryValue": 0.2931,
+   "volumePrimaryValue": 7497,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 3.41,
+   "sparkline": {
+    "totalChange": -18.06,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     1.89,
+     -18.06
+    ]
+   }
+  },
+  {
+   "id": "regret",
+   "primaryValue": 1.81,
+   "volumePrimaryValue": 164089,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.5529,
+   "sparkline": {
+    "totalChange": 197.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     198.5,
+     197.9
+    ]
+   }
+  },
+  {
+   "id": "sacred-lifeforce",
+   "primaryValue": 5.13,
+   "volumePrimaryValue": 522.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1948,
+   "sparkline": {
+    "totalChange": -32.08,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -32.08
+    ]
+   }
+  },
+  {
+   "id": "sandswept-lifeforce",
+   "primaryValue": 37.6,
+   "volumePrimaryValue": 7370,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02659,
+   "sparkline": {
+    "totalChange": 44.94,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     44.94
+    ]
+   }
+  },
+  {
+   "id": "scour",
+   "primaryValue": 0.7971,
+   "volumePrimaryValue": 107916,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.25,
+   "sparkline": {
+    "totalChange": 131.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     128.5,
+     131.9
+    ]
+   }
+  },
+  {
+   "id": "scrap",
+   "primaryValue": 0.1569,
+   "volumePrimaryValue": 6370,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 6.38,
+   "sparkline": {
+    "totalChange": 76.11,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     76.34,
+     76.11
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "accelerating-catalyst",
+   "name": "Accelerating Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1NwZWVkTW9kaWZpZXJDYXRhbHlzdCIsInNjYWxlIjoxfV0/6493f34e78/SpeedModifierCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "accelerating-catalyst"
+  },
+  {
+   "id": "chaos",
+   "name": "Chaos Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+   "category": "Currency",
+   "detailsId": "chaos-orb"
+  },
+  {
+   "id": "blessed",
+   "name": "Blessed Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInNjYWxlIjoxfV0/48e700cc20/CurrencyImplicitMod.png",
+   "category": "Currency",
+   "detailsId": "blessed-orb"
+  },
+  {
+   "id": "abrasive-catalyst",
+   "name": "Abrasive Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJzY2FsZSI6MX1d/aca49c3cc0/AbrasiveCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "abrasive-catalyst"
+  },
+  {
+   "id": "alch",
+   "name": "Orb of Alchemy",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
+   "category": "Currency",
+   "detailsId": "orb-of-alchemy"
+  },
+  {
+   "id": "alt",
+   "name": "Orb of Alteration",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
+   "category": "Currency",
+   "detailsId": "orb-of-alteration"
+  },
+  {
+   "id": "ancient-orb",
+   "name": "Ancient Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInNjYWxlIjoxfV0/83015d0dc9/AncientOrb.png",
+   "category": "Currency",
+   "detailsId": "ancient-orb"
+  },
+  {
+   "id": "annul",
+   "name": "Orb of Annulment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
+   "category": "Currency",
+   "detailsId": "orb-of-annulment"
+  },
+  {
+   "id": "aug",
+   "name": "Orb of Augmentation",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwic2NhbGUiOjF9XQ/d879c15321/CurrencyAddModToMagic.png",
+   "category": "Currency",
+   "detailsId": "orb-of-augmentation"
+  },
+  {
+   "id": "awakeners-orb",
+   "name": "Awakener's Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJzY2FsZSI6MX1d/f3b1c1566f/TransferOrb.png",
+   "category": "Currency",
+   "detailsId": "awakeners-orb"
+  },
+  {
+   "id": "bauble",
+   "name": "Glassblower's Bauble",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
+   "category": "Currency",
+   "detailsId": "glassblowers-bauble"
+  },
+  {
+   "id": "chance",
+   "name": "Orb of Chance",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
+   "category": "Currency",
+   "detailsId": "orb-of-chance"
+  },
+  {
+   "id": "divine",
+   "name": "Divine Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+   "category": "Currency",
+   "detailsId": "divine-orb"
+  },
+  {
+   "id": "elders-exalted-orb",
+   "name": "Elder's Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvRWxkZXJFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/06f31a048c/ElderExaltedOrb.png",
+   "category": "Currency",
+   "detailsId": "elders-exalted-orb"
+  },
+  {
+   "id": "eldritch-chaos-orb",
+   "name": "Eldritch Chaos Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hDaGFvc09yYiIsInNjYWxlIjoxfV0/98091fc653/EldritchChaosOrb.png",
+   "category": "Currency",
+   "detailsId": "eldritch-chaos-orb"
+  },
+  {
+   "id": "eldritch-exalted-orb",
+   "name": "Eldritch Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/2da131e652/EldritchExaltedOrb.png",
+   "category": "Currency",
+   "detailsId": "eldritch-exalted-orb"
+  },
+  {
+   "id": "eldritch-orb-of-annulment",
+   "name": "Eldritch Orb of Annulment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hBbm51bG1lbnRPcmIiLCJzY2FsZSI6MX1d/b58add03eb/EldritchAnnulmentOrb.png",
+   "category": "Currency",
+   "detailsId": "eldritch-orb-of-annulment"
+  },
+  {
+   "id": "enkindling-orb",
+   "name": "Enkindling Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza1BsYXRlIiwic2NhbGUiOjF9XQ/7c1a584a8d/FlaskPlate.png",
+   "category": "Currency",
+   "detailsId": "enkindling-orb"
+  },
+  {
+   "id": "exalted",
+   "name": "Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
+   "category": "Currency",
+   "detailsId": "exalted-orb"
+  },
+  {
+   "id": "exceptional-eldritch-ichor",
+   "name": "Exceptional Eldritch Ichor",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazQiLCJzY2FsZSI6MX1d/dcf73ecd8e/TangleOrbRank4.png",
+   "category": "Currency",
+   "detailsId": "exceptional-eldritch-ichor"
+  },
+  {
+   "id": "fertile-catalyst",
+   "name": "Fertile Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInNjYWxlIjoxfV0/74603722ac/FertileCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "fertile-catalyst"
+  },
+  {
+   "id": "fracturing-orb",
+   "name": "Fracturing Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYkNvbWJpbmVkIiwic2NhbGUiOjF9XQ/3fb18e8a5b/FracturingOrbCombined.png",
+   "category": "Currency",
+   "detailsId": "fracturing-orb"
+  },
+  {
+   "id": "fracturing-shard",
+   "name": "Fracturing Shard",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYlNoYXJkIiwic2NhbGUiOjF9XQ/34fdc6a813/FracturingOrbShard.png",
+   "category": "Currency",
+   "detailsId": "fracturing-shard"
+  },
+  {
+   "id": "fusing",
+   "name": "Orb of Fusing",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInNjYWxlIjoxfV0/c5e1959880/CurrencyRerollSocketLinks.png",
+   "category": "Currency",
+   "detailsId": "orb-of-fusing"
+  },
+  {
+   "id": "grand-eldritch-ember",
+   "name": "Grand Eldritch Ember",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwic2NhbGUiOjF9XQ/0486f1ac82/CleansingFireOrbRank3.png",
+   "category": "Currency",
+   "detailsId": "grand-eldritch-ember"
+  },
+  {
+   "id": "grand-eldritch-ichor",
+   "name": "Grand Eldritch Ichor",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJzY2FsZSI6MX1d/199f3b36f3/TangleOrbRank3.png",
+   "category": "Currency",
+   "detailsId": "grand-eldritch-ichor"
+  },
+  {
+   "id": "greater-eldritch-ember",
+   "name": "Greater Eldritch Ember",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsyIiwic2NhbGUiOjF9XQ/698817b93d/CleansingFireOrbRank2.png",
+   "category": "Currency",
+   "detailsId": "greater-eldritch-ember"
+  },
+  {
+   "id": "greater-eldritch-ichor",
+   "name": "Greater Eldritch Ichor",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJzY2FsZSI6MX1d/689d1897c7/TangleOrbRank2.png",
+   "category": "Currency",
+   "detailsId": "greater-eldritch-ichor"
+  },
+  {
+   "id": "imbued-catalyst",
+   "name": "Imbued Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ltYnVlZENhdGFseXN0Iiwic2NhbGUiOjF9XQ/cce071aa45/ImbuedCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "imbued-catalyst"
+  },
+  {
+   "id": "instilling-orb",
+   "name": "Instilling Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwic2NhbGUiOjF9XQ/efc518b1be/FlaskInjector.png",
+   "category": "Currency",
+   "detailsId": "instilling-orb"
+  },
+  {
+   "id": "intrinsic-catalyst",
+   "name": "Intrinsic Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/cea67fbce2/IntrinsicCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "intrinsic-catalyst"
+  },
+  {
+   "id": "jewellers",
+   "name": "Jeweller's Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwic2NhbGUiOjF9XQ/ba411ff58a/CurrencyRerollSocketNumbers.png",
+   "category": "Currency",
+   "detailsId": "jewellers-orb"
+  },
+  {
+   "id": "lesser-eldritch-ember",
+   "name": "Lesser Eldritch Ember",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwic2NhbGUiOjF9XQ/c7df0e0316/CleansingFireOrbRank1.png",
+   "category": "Currency",
+   "detailsId": "lesser-eldritch-ember"
+  },
+  {
+   "id": "lesser-eldritch-ichor",
+   "name": "Lesser Eldritch Ichor",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJzY2FsZSI6MX1d/70e5e53590/TangleOrbRank1.png",
+   "category": "Currency",
+   "detailsId": "lesser-eldritch-ichor"
+  },
+  {
+   "id": "mavens-chisel-of-avarice",
+   "name": "Maven's Chisel of Avarice",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw0Iiwic2NhbGUiOjF9XQ/d878502dc7/MavenChisel4.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-avarice"
+  },
+  {
+   "id": "mavens-chisel-of-threads",
+   "name": "Maven's Chisel of Threads",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwzIiwic2NhbGUiOjF9XQ/a7a9ac8f01/MavenChisel3.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-threads"
+  },
+  {
+   "id": "orb-of-conflict",
+   "name": "Orb of Conflict",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29uZmxpY3RPcmJSYW5rMSIsInNjYWxlIjoxfV0/7e02c990fc/ConflictOrbRank1.png",
+   "category": "Currency",
+   "detailsId": "orb-of-conflict"
+  },
+  {
+   "id": "orb-of-intention",
+   "name": "Orb of Intention",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMyIsInNjYWxlIjoxfV0/50ef504807/ZanaPinnacleOrb3.png",
+   "category": "Currency",
+   "detailsId": "orb-of-intention"
+  },
+  {
+   "id": "orb-of-remembrance",
+   "name": "Orb of Remembrance",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMSIsInNjYWxlIjoxfV0/c91033d1be/ZanaPinnacleOrb1.png",
+   "category": "Currency",
+   "detailsId": "orb-of-remembrance"
+  },
+  {
+   "id": "orb-of-unmaking",
+   "name": "Orb of Unmaking",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwic2NhbGUiOjF9XQ/beae1b00c7/RegretOrb.png",
+   "category": "Currency",
+   "detailsId": "orb-of-unmaking"
+  },
+  {
+   "id": "orb-of-unravelling",
+   "name": "Orb of Unravelling",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMiIsInNjYWxlIjoxfV0/68c2c8e04c/ZanaPinnacleOrb2.png",
+   "category": "Currency",
+   "detailsId": "orb-of-unravelling"
+  },
+  {
+   "id": "primal-lifeforce",
+   "name": "Primal Crystallised Lifeforce",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
+   "category": "Currency",
+   "detailsId": "primal-crystallised-lifeforce"
+  },
+  {
+   "id": "redeemers-exalted-orb",
+   "name": "Redeemer's Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9FeXJpZU9yYiIsInNjYWxlIjoxfV0/8ec9b52d65/EyrieOrb.png",
+   "category": "Currency",
+   "detailsId": "redeemers-exalted-orb"
+  },
+  {
+   "id": "reflecting-mist",
+   "name": "Reflecting Mist",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVmbGVjdGl2ZU1pc3QiLCJzY2FsZSI6MX1d/26956f795e/ReflectiveMist.png",
+   "category": "Currency",
+   "detailsId": "reflecting-mist"
+  },
+  {
+   "id": "regal",
+   "name": "Regal Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJzY2FsZSI6MX1d/0ded706f57/CurrencyUpgradeMagicToRare.png",
+   "category": "Currency",
+   "detailsId": "regal-orb"
+  },
+  {
+   "id": "regret",
+   "name": "Orb of Regret",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJzY2FsZSI6MX1d/32d499f562/CurrencyPassiveSkillRefund.png",
+   "category": "Currency",
+   "detailsId": "orb-of-regret"
+  },
+  {
+   "id": "sacred-lifeforce",
+   "name": "Sacred Crystallised Lifeforce",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9TYWNyZWRMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/edfba3c893/SacredLifeforce.png",
+   "category": "Currency",
+   "detailsId": "sacred-crystallised-lifeforce"
+  },
+  {
+   "id": "sandswept-lifeforce",
+   "name": "Crystallised Rancour",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9GYXJpZHVuTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/8852b4c459/FaridunLifeforce.png",
+   "category": "Currency",
+   "detailsId": "crystallised-rancour"
+  },
+  {
+   "id": "scour",
+   "name": "Orb of Scouring",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJzY2FsZSI6MX1d/a0981d67fe/CurrencyConvertToNormal.png",
+   "category": "Currency",
+   "detailsId": "orb-of-scouring"
+  },
+  {
+   "id": "scrap",
+   "name": "Armourer's Scrap",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
+   "category": "Currency",
+   "detailsId": "armourers-scrap"
+  },
+  {
+   "id": "shapers-exalted-orb",
+   "name": "Shaper's Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvU2hhcGVyRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/a8cac8676e/ShaperExaltedOrb.png",
+   "category": "Currency",
+   "detailsId": "shapers-exalted-orb"
+  },
+  {
+   "id": "soul-core-of-finesse",
+   "name": "Soul Core of Finesse",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY0RleHRlcml0eSIsInNjYWxlIjoxfV0/2729235e41/SoulCoreGenericDexterity.png",
+   "category": "Currency",
+   "detailsId": "soul-core-of-finesse"
+  },
+  {
+   "id": "soul-core-of-instability",
+   "name": "Soul Core of Instability",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpYyIsInNjYWxlIjoxfV0/df392887b5/SoulCoreGeneric.png",
+   "category": "Currency",
+   "detailsId": "soul-core-of-instability"
+  },
+  {
+   "id": "soul-core-of-might",
+   "name": "Soul Core of Might",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY1N0cmVuZ3RoIiwic2NhbGUiOjF9XQ/ec0c904c58/SoulCoreGenericStrength.png",
+   "category": "Currency",
+   "detailsId": "soul-core-of-might"
+  },
+  {
+   "id": "tainted-blacksmiths-whetstone",
+   "name": "Tainted Blacksmith's Whetstone",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUJsYWNrc21pdGhXaGV0c3RvbmUiLCJzY2FsZSI6MX1d/0309648ccb/HellscapeBlacksmithWhetstone.png",
+   "category": "Currency",
+   "detailsId": "tainted-blacksmiths-whetstone"
+  },
+  {
+   "id": "tainted-exalted-orb",
+   "name": "Tainted Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/68a0ea3020/HellscapeExaltedOrb.png",
+   "category": "Currency",
+   "detailsId": "tainted-exalted-orb"
+  },
+  {
+   "id": "tainted-orb-of-fusing",
+   "name": "Tainted Orb of Fusing",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
+   "category": "Currency",
+   "detailsId": "tainted-orb-of-fusing"
+  },
+  {
+   "id": "tempering-catalyst",
+   "name": "Tempering Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/6bf69c356e/TemperingCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "tempering-catalyst"
+  },
+  {
+   "id": "turbulent-catalyst",
+   "name": "Turbulent Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "turbulent-catalyst"
+  },
+  {
+   "id": "veiled-exalted-orb",
+   "name": "Veiled Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/976e8acb0b/VeiledExaltedOrb.png",
+   "category": "Currency",
+   "detailsId": "veiled-exalted-orb"
+  },
+  {
+   "id": "vivid-lifeforce",
+   "name": "Vivid Crystallised Lifeforce",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
+   "category": "Currency",
+   "detailsId": "vivid-crystallised-lifeforce"
+  },
+  {
+   "id": "wild-lifeforce",
+   "name": "Wild Crystallised Lifeforce",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
+   "category": "Currency",
+   "detailsId": "wild-crystallised-lifeforce"
+  },
+  {
+   "id": "chrome",
+   "name": "Chromatic Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
+   "category": "Currency",
+   "detailsId": "chromatic-orb"
+  },
+  {
+   "id": "cluster-fog",
+   "name": "Refracting Fog",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0iLCJzY2FsZSI6MX1d/e343b7ca20/Delirium.png",
+   "category": "Currency",
+   "detailsId": "refracting-fog"
+  },
+  {
+   "id": "crusaders-exalted-orb",
+   "name": "Crusader's Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9DcnVzYWRlck9yYiIsInNjYWxlIjoxfV0/8b48230188/CrusaderOrb.png",
+   "category": "Currency",
+   "detailsId": "crusaders-exalted-orb"
+  },
+  {
+   "id": "dextral-catalyst",
+   "name": "Dextral Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlTdWZmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/e38f82e21d/QualitySuffixCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "dextral-catalyst"
+  },
+  {
+   "id": "hinekoras-lock",
+   "name": "Hinekora's Lock",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInNjYWxlIjoxfV0/b188026e7f/HinekorasLock.png",
+   "category": "Currency",
+   "detailsId": "hinekoras-lock"
+  },
+  {
+   "id": "exceptional-eldritch-ember",
+   "name": "Exceptional Eldritch Ember",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbms0Iiwic2NhbGUiOjF9XQ/c2c828fa16/CleansingFireOrbRank4.png",
+   "category": "Currency",
+   "detailsId": "exceptional-eldritch-ember"
+  },
+  {
+   "id": "flesh-of-xesht",
+   "name": "Flesh of Xesht",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Db3JlQnJlYWNoQ3VycmVuY3kiLCJzY2FsZSI6MX1d/32fda5c220/CoreBreachCurrency.png",
+   "category": "Currency",
+   "detailsId": "flesh-of-xesht"
+  },
+  {
+   "id": "foulborn-exalted-orb",
+   "name": "Foulborn Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkV4YWx0ZWQiLCJzY2FsZSI6MX1d/e2146eb9af/FoulbornExalted.png",
+   "category": "Keepers",
+   "detailsId": "foulborn-exalted-orb"
+  },
+  {
+   "id": "foulborn-orb-of-augmentation",
+   "name": "Foulborn Orb of Augmentation",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkF1Z21lbnRhdGlvbiIsInNjYWxlIjoxfV0/44a866f879/FoulbornAugmentation.png",
+   "category": "Keepers",
+   "detailsId": "foulborn-orb-of-augmentation"
+  },
+  {
+   "id": "foulborn-regal-orb",
+   "name": "Foulborn Regal Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9yblJlZ2FsIiwic2NhbGUiOjF9XQ/9226ef718f/FoulbornRegal.png",
+   "category": "Keepers",
+   "detailsId": "foulborn-regal-orb"
+  },
+  {
+   "id": "gcp",
+   "name": "Gemcutter's Prism",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5Iiwic2NhbGUiOjF9XQ/dbe9678a28/CurrencyGemQuality.png",
+   "category": "Currency",
+   "detailsId": "gemcutters-prism"
+  },
+  {
+   "id": "hunters-exalted-orb",
+   "name": "Hunter's Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9CYXNpbGlza09yYiIsInNjYWxlIjoxfV0/cd2131d564/BasiliskOrb.png",
+   "category": "Currency",
+   "detailsId": "hunters-exalted-orb"
+  },
+  {
+   "id": "mavens-chisel-of-divination",
+   "name": "Maven's Chisel of Divination",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw1Iiwic2NhbGUiOjF9XQ/ff3e7f02eb/MavenChisel5.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-divination"
+  },
+  {
+   "id": "mavens-chisel-of-procurement",
+   "name": "Maven's Chisel of Procurement",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwxIiwic2NhbGUiOjF9XQ/a21d7d73da/MavenChisel1.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-procurement"
+  },
+  {
+   "id": "mavens-chisel-of-proliferation",
+   "name": "Maven's Chisel of Proliferation",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwyIiwic2NhbGUiOjF9XQ/bb82bb4150/MavenChisel2.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-proliferation"
+  },
+  {
+   "id": "mavens-orb",
+   "name": "Orb of Dominance",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5PcmIiLCJzY2FsZSI6MX1d/f307d80bfd/MavenOrb.png",
+   "category": "Currency",
+   "detailsId": "orb-of-dominance"
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror of Kalandra",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJzY2FsZSI6MX1d/8d7fea29d1/CurrencyDuplicate.png",
+   "category": "Currency",
+   "detailsId": "mirror-of-kalandra"
+  },
+  {
+   "id": "mirror-shard",
+   "name": "Mirror Shard",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWlycm9yU2hhcmQiLCJzY2FsZSI6MX1d/698183ea2b/MirrorShard.png",
+   "category": "Currency",
+   "detailsId": "mirror-shard"
+  }
+ ]
+}

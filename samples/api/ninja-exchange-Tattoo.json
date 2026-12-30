@@ -1,0 +1,1329 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.008005
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "tattoo-of-the-arohongui-warmonger",
+   "primaryValue": 3.9,
+   "volumePrimaryValue": 13.67,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2561,
+   "sparkline": {
+    "totalChange": 290.5,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     22.22,
+     290.5
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-arohongui-warrior",
+   "primaryValue": 3.24,
+   "volumePrimaryValue": 180.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3083,
+   "sparkline": {
+    "totalChange": 224.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     40.18,
+     224.3
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-hinekora-deathwarden",
+   "primaryValue": 13.22,
+   "volumePrimaryValue": 456.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07563,
+   "sparkline": {
+    "totalChange": 1222,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     182.8,
+     1222
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-hinekora-storyteller",
+   "primaryValue": 43.56,
+   "volumePrimaryValue": 638.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02296,
+   "sparkline": {
+    "totalChange": 2362,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     182.1,
+     2362
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-hinekora-warmonger",
+   "primaryValue": 60.85,
+   "volumePrimaryValue": 791.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01643,
+   "sparkline": {
+    "totalChange": 5985,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     1436,
+     5985
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-kitava-heart-eater",
+   "primaryValue": 4.15,
+   "volumePrimaryValue": 22.83,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2409,
+   "sparkline": {
+    "totalChange": 79.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     79.67
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-kitava-rebel",
+   "primaryValue": 7.2,
+   "volumePrimaryValue": 389.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1388,
+   "sparkline": {
+    "totalChange": 620.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     104.1,
+     620.4
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-kitava-warrior",
+   "primaryValue": 12.45,
+   "volumePrimaryValue": 1023,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08032,
+   "sparkline": {
+    "totalChange": 267.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     267.8
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-shaman",
+   "primaryValue": 13.41,
+   "volumePrimaryValue": 960.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07459,
+   "sparkline": {
+    "totalChange": 1241,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     60.34,
+     1241
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-warmonger",
+   "primaryValue": 130.3,
+   "volumePrimaryValue": 3626,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.007676,
+   "sparkline": {
+    "totalChange": 3611,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     666.2,
+     3611
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-warrior",
+   "primaryValue": 13.92,
+   "volumePrimaryValue": 1176,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07183,
+   "sparkline": {
+    "totalChange": 1988,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     392.6,
+     1988
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ramako-archer",
+   "primaryValue": 12.04,
+   "volumePrimaryValue": 1120,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08305,
+   "sparkline": {
+    "totalChange": 1225,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     360.6,
+     1225
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ramako-fleetfoot",
+   "primaryValue": 31.09,
+   "volumePrimaryValue": 632.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03216,
+   "sparkline": {
+    "totalChange": 777.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     137.9,
+     777.8
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ramako-scout",
+   "primaryValue": 4.8,
+   "volumePrimaryValue": 294.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2084,
+   "sparkline": {
+    "totalChange": 379.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     47.25,
+     379.9
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ramako-sniper",
+   "primaryValue": 18.84,
+   "volumePrimaryValue": 2135,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.05307,
+   "sparkline": {
+    "totalChange": 1784,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     516.4,
+     1784
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-brute",
+   "primaryValue": 2.05,
+   "volumePrimaryValue": 45.83,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4873,
+   "sparkline": {
+    "totalChange": 66.13,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     66.13
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-goliath",
+   "primaryValue": 1.12,
+   "volumePrimaryValue": 20.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.8934,
+   "sparkline": {
+    "totalChange": 11.93,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     11.93
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-guard",
+   "primaryValue": 3,
+   "volumePrimaryValue": 19.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3333,
+   "sparkline": {
+    "totalChange": 200,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     43.48,
+     200
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-turtle",
+   "primaryValue": 34.88,
+   "volumePrimaryValue": 430.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02867,
+   "sparkline": {
+    "totalChange": 2391,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     294.4,
+     2391
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-warrior",
+   "primaryValue": 6.93,
+   "volumePrimaryValue": 426.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1443,
+   "sparkline": {
+    "totalChange": 225.0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     225.0
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tasalio-bladedancer",
+   "primaryValue": 1.63,
+   "volumePrimaryValue": 45.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.6148,
+   "sparkline": {
+    "totalChange": 62.65,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     62.65
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tasalio-scout",
+   "primaryValue": 9.81,
+   "volumePrimaryValue": 192.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.102,
+   "sparkline": {
+    "totalChange": 200.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     200.8
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tasalio-tideshifter",
+   "primaryValue": 20.42,
+   "volumePrimaryValue": 1762,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.04898,
+   "sparkline": {
+    "totalChange": 1942,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     528.8,
+     1942
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tasalio-warrior",
+   "primaryValue": 82.38,
+   "volumePrimaryValue": 1606,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01214,
+   "sparkline": {
+    "totalChange": 3270,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     358.0,
+     3270
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-herbalist",
+   "primaryValue": 12.12,
+   "volumePrimaryValue": 196.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08248,
+   "sparkline": {
+    "totalChange": 1112,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     149.5,
+     1112
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-scout",
+   "primaryValue": 3.41,
+   "volumePrimaryValue": 182.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2932,
+   "sparkline": {
+    "totalChange": 241.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     241.1
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-shaman",
+   "primaryValue": 119.4,
+   "volumePrimaryValue": 1751,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.008376,
+   "sparkline": {
+    "totalChange": 4675,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     788.4,
+     4675
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tukohama-shaman",
+   "primaryValue": 10.64,
+   "volumePrimaryValue": 947.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.09398,
+   "sparkline": {
+    "totalChange": 964.0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     210.4,
+     964.0
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warrior",
+   "primaryValue": 2.81,
+   "volumePrimaryValue": 39.83,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3556,
+   "sparkline": {
+    "totalChange": 181.2,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -0.8,
+     181.2
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-valako-scout",
+   "primaryValue": 4.52,
+   "volumePrimaryValue": 115.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2214,
+   "sparkline": {
+    "totalChange": 351.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     272.7,
+     351.6
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-valako-shaman",
+   "primaryValue": 4.97,
+   "volumePrimaryValue": 31.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2011,
+   "sparkline": {
+    "totalChange": 397.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     35.74,
+     397.4
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-valako-shieldbearer",
+   "primaryValue": 103.3,
+   "volumePrimaryValue": 3597,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.009683,
+   "sparkline": {
+    "totalChange": 1505,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     316.6,
+     1505
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-valako-stormrider",
+   "primaryValue": 43.65,
+   "volumePrimaryValue": 1811,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02291,
+   "sparkline": {
+    "totalChange": 4405,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     330.4,
+     4405
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-valako-warrior",
+   "primaryValue": 5.3,
+   "volumePrimaryValue": 164.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1886,
+   "sparkline": {
+    "totalChange": 430.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     55.17,
+     430.1
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-arohongui-moonwarden",
+   "primaryValue": 5.46,
+   "volumePrimaryValue": 502.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1833,
+   "sparkline": {
+    "totalChange": 445.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     145.6,
+     445.6
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-arohongui-scout",
+   "primaryValue": 2.71,
+   "volumePrimaryValue": 135.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3695,
+   "sparkline": {
+    "totalChange": 170.7,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     28.13,
+     170.7
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-arohongui-shaman",
+   "primaryValue": 138.0,
+   "volumePrimaryValue": 2623,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.007245,
+   "sparkline": {
+    "totalChange": 1437,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     330.0,
+     1437
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-hinekora-shaman",
+   "primaryValue": 11.73,
+   "volumePrimaryValue": 328.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08528,
+   "sparkline": {
+    "totalChange": 1073,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     62.81,
+     1073
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-hinekora-warrior",
+   "primaryValue": 68.54,
+   "volumePrimaryValue": 3827,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01459,
+   "sparkline": {
+    "totalChange": 1589,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     210.7,
+     1589
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-kitava-blood-drinker",
+   "primaryValue": 55.37,
+   "volumePrimaryValue": 6035,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01806,
+   "sparkline": {
+    "totalChange": 1041,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     830.8,
+     1041
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-kitava-shaman",
+   "primaryValue": 34.97,
+   "volumePrimaryValue": 635.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02859,
+   "sparkline": {
+    "totalChange": 3397,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     898.7,
+     3397
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-firewalker",
+   "primaryValue": 106.4,
+   "volumePrimaryValue": 14009,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.009399,
+   "sparkline": {
+    "totalChange": 3742,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     579.9,
+     3742
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-woodcarver",
+   "primaryValue": 13.36,
+   "volumePrimaryValue": 171.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07483,
+   "sparkline": {
+    "totalChange": 274.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     274.9
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-ramako-shaman",
+   "primaryValue": 60.8,
+   "volumePrimaryValue": 1794,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01645,
+   "sparkline": {
+    "totalChange": 727.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     206.5,
+     727.4
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tasalio-shaman",
+   "primaryValue": 1.68,
+   "volumePrimaryValue": 22.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.597,
+   "sparkline": {
+    "totalChange": 67.5,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     8.33,
+     67.5
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-naturalist",
+   "primaryValue": 6.69,
+   "volumePrimaryValue": 559.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1494,
+   "sparkline": {
+    "totalChange": 569.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     180.7,
+     569.1
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-warrior",
+   "primaryValue": 4.58,
+   "volumePrimaryValue": 107.7,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2183,
+   "sparkline": {
+    "totalChange": 358.2,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     42.38,
+     358.2
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tukohama-brawler",
+   "primaryValue": 1.46,
+   "volumePrimaryValue": 13.67,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.6829,
+   "sparkline": {
+    "totalChange": 46.43,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     46.43
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warcaller",
+   "primaryValue": 49.74,
+   "volumePrimaryValue": 1053,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.0201,
+   "sparkline": {
+    "totalChange": 1686,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     325.3,
+     1686
+    ]
+   }
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warmonger",
+   "primaryValue": 7.08,
+   "volumePrimaryValue": 116.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1412,
+   "sparkline": {
+    "totalChange": 608.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     608.1
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "tattoo-of-the-arohongui-warmonger",
+   "name": "Tattoo of the Arohongui Warmonger",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-arohongui-warmonger"
+  },
+  {
+   "id": "tattoo-of-the-arohongui-warrior",
+   "name": "Tattoo of the Arohongui Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-arohongui-warrior"
+  },
+  {
+   "id": "tattoo-of-the-hinekora-deathwarden",
+   "name": "Tattoo of the Hinekora Deathwarden",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-hinekora-deathwarden"
+  },
+  {
+   "id": "tattoo-of-the-hinekora-storyteller",
+   "name": "Tattoo of the Hinekora Storyteller",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-hinekora-storyteller"
+  },
+  {
+   "id": "tattoo-of-the-hinekora-warmonger",
+   "name": "Tattoo of the Hinekora Warmonger",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-hinekora-warmonger"
+  },
+  {
+   "id": "tattoo-of-the-kitava-heart-eater",
+   "name": "Tattoo of the Kitava Heart Eater",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-kitava-heart-eater"
+  },
+  {
+   "id": "tattoo-of-the-kitava-rebel",
+   "name": "Tattoo of the Kitava Rebel",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-kitava-rebel"
+  },
+  {
+   "id": "tattoo-of-the-kitava-warrior",
+   "name": "Tattoo of the Kitava Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-kitava-warrior"
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-shaman",
+   "name": "Tattoo of the Ngamahu Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ngamahu-shaman"
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-warmonger",
+   "name": "Tattoo of the Ngamahu Warmonger",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ngamahu-warmonger"
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-warrior",
+   "name": "Tattoo of the Ngamahu Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ngamahu-warrior"
+  },
+  {
+   "id": "tattoo-of-the-ramako-archer",
+   "name": "Tattoo of the Ramako Archer",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ramako-archer"
+  },
+  {
+   "id": "tattoo-of-the-ramako-fleetfoot",
+   "name": "Tattoo of the Ramako Fleetfoot",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ramako-fleetfoot"
+  },
+  {
+   "id": "tattoo-of-the-ramako-scout",
+   "name": "Tattoo of the Ramako Scout",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ramako-scout"
+  },
+  {
+   "id": "tattoo-of-the-ramako-sniper",
+   "name": "Tattoo of the Ramako Sniper",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ramako-sniper"
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-brute",
+   "name": "Tattoo of the Rongokurai Brute",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-rongokurai-brute"
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-goliath",
+   "name": "Tattoo of the Rongokurai Goliath",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-rongokurai-goliath"
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-guard",
+   "name": "Tattoo of the Rongokurai Guard",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-rongokurai-guard"
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-turtle",
+   "name": "Tattoo of the Rongokurai Turtle",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-rongokurai-turtle"
+  },
+  {
+   "id": "tattoo-of-the-rongokurai-warrior",
+   "name": "Tattoo of the Rongokurai Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-rongokurai-warrior"
+  },
+  {
+   "id": "tattoo-of-the-tasalio-bladedancer",
+   "name": "Tattoo of the Tasalio Bladedancer",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tasalio-bladedancer"
+  },
+  {
+   "id": "tattoo-of-the-tasalio-scout",
+   "name": "Tattoo of the Tasalio Scout",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tasalio-scout"
+  },
+  {
+   "id": "tattoo-of-the-tasalio-tideshifter",
+   "name": "Tattoo of the Tasalio Tideshifter",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tasalio-tideshifter"
+  },
+  {
+   "id": "tattoo-of-the-tasalio-warrior",
+   "name": "Tattoo of the Tasalio Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tasalio-warrior"
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-herbalist",
+   "name": "Tattoo of the Tawhoa Herbalist",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tawhoa-herbalist"
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-scout",
+   "name": "Tattoo of the Tawhoa Scout",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tawhoa-scout"
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-shaman",
+   "name": "Tattoo of the Tawhoa Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tawhoa-shaman"
+  },
+  {
+   "id": "tattoo-of-the-tukohama-shaman",
+   "name": "Tattoo of the Tukohama Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tukohama-shaman"
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warrior",
+   "name": "Tattoo of the Tukohama Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tukohama-warrior"
+  },
+  {
+   "id": "tattoo-of-the-valako-scout",
+   "name": "Tattoo of the Valako Scout",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-valako-scout"
+  },
+  {
+   "id": "tattoo-of-the-valako-shaman",
+   "name": "Tattoo of the Valako Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-valako-shaman"
+  },
+  {
+   "id": "tattoo-of-the-valako-shieldbearer",
+   "name": "Tattoo of the Valako Shieldbearer",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-valako-shieldbearer"
+  },
+  {
+   "id": "tattoo-of-the-valako-stormrider",
+   "name": "Tattoo of the Valako Stormrider",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-valako-stormrider"
+  },
+  {
+   "id": "tattoo-of-the-valako-warrior",
+   "name": "Tattoo of the Valako Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-valako-warrior"
+  },
+  {
+   "id": "tattoo-of-the-arohongui-moonwarden",
+   "name": "Tattoo of the Arohongui Moonwarden",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-arohongui-moonwarden"
+  },
+  {
+   "id": "tattoo-of-the-arohongui-scout",
+   "name": "Tattoo of the Arohongui Scout",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-arohongui-scout"
+  },
+  {
+   "id": "tattoo-of-the-arohongui-shaman",
+   "name": "Tattoo of the Arohongui Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-arohongui-shaman"
+  },
+  {
+   "id": "tattoo-of-the-hinekora-shaman",
+   "name": "Tattoo of the Hinekora Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-hinekora-shaman"
+  },
+  {
+   "id": "tattoo-of-the-hinekora-warrior",
+   "name": "Tattoo of the Hinekora Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-hinekora-warrior"
+  },
+  {
+   "id": "tattoo-of-the-kitava-blood-drinker",
+   "name": "Tattoo of the Kitava Blood Drinker",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-kitava-blood-drinker"
+  },
+  {
+   "id": "tattoo-of-the-kitava-shaman",
+   "name": "Tattoo of the Kitava Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-kitava-shaman"
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-firewalker",
+   "name": "Tattoo of the Ngamahu Firewalker",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ngamahu-firewalker"
+  },
+  {
+   "id": "tattoo-of-the-ngamahu-woodcarver",
+   "name": "Tattoo of the Ngamahu Woodcarver",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ngamahu-woodcarver"
+  },
+  {
+   "id": "tattoo-of-the-ramako-shaman",
+   "name": "Tattoo of the Ramako Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-ramako-shaman"
+  },
+  {
+   "id": "tattoo-of-the-tasalio-shaman",
+   "name": "Tattoo of the Tasalio Shaman",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tasalio-shaman"
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-naturalist",
+   "name": "Tattoo of the Tawhoa Naturalist",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkRleFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/de9fca75ad/CommonDexTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tawhoa-naturalist"
+  },
+  {
+   "id": "tattoo-of-the-tawhoa-warrior",
+   "name": "Tattoo of the Tawhoa Warrior",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vbkludFRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/ccfb032651/CommonIntTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tawhoa-warrior"
+  },
+  {
+   "id": "tattoo-of-the-tukohama-brawler",
+   "name": "Tattoo of the Tukohama Brawler",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tukohama-brawler"
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warcaller",
+   "name": "Tattoo of the Tukohama Warcaller",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tukohama-warcaller"
+  },
+  {
+   "id": "tattoo-of-the-tukohama-warmonger",
+   "name": "Tattoo of the Tukohama Warmonger",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jZXN0b3JzL0NvbW1vblN0clRhdHR0b29FcXVpcG1lbnQiLCJzY2FsZSI6MX1d/5cf69ce758/CommonStrTatttooEquipment.png",
+   "category": "Ancestor",
+   "detailsId": "tattoo-of-the-tukohama-warmonger"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+[
+ {
+  "jewel": "Glorious Vanity",
+  "conqueror": "Xibaqua",
+  "keystone": "Divine Flesh",
+  "plain": "Energy shield does not protect you at all; half of fire, cold and lightning damage you take becomes chaos damage; +5% max chaos resistance.",
+  "stat_id": "explicit.pseudo_timeless_jewel_xibaqua",
+  "legacy": false,
+  "keystone_text": [
+   "All Damage taken bypasses Energy Shield",
+   "50% of Elemental Damage taken as Chaos Damage",
+   "+5% to maximum Chaos Resistance"
+  ],
+  "pob_id": "vaal_keystone_1",
+  "trade_text": "Bathed in the blood of # sacrificed in the name of Xibaqua"
+ },
+ {
+  "jewel": "Glorious Vanity",
+  "conqueror": "Zerphi",
+  "keystone": "Eternal Youth",
+  "plain": "Energy shield recharge heals your life instead; life regeneration and life leech are both halved.",
+  "stat_id": "explicit.pseudo_timeless_jewel_zerphi",
+  "legacy": true,
+  "keystone_text": [
+   "50% less Life Regeneration Rate",
+   "50% less maximum Total Life Recovery per Second from Leech",
+   "Energy Shield Recharge instead applies to Life"
+  ],
+  "pob_id": "vaal_keystone_2",
+  "trade_text": "Bathed in the blood of # sacrificed in the name of Zerphi"
+ },
+ {
+  "jewel": "Glorious Vanity",
+  "conqueror": "Doryani",
+  "keystone": "Corrupted Soul",
+  "plain": "Gain 15% of your max life as extra energy shield, but half of all non-chaos damage skips your energy shield.",
+  "stat_id": "explicit.pseudo_timeless_jewel_doryani",
+  "legacy": false,
+  "keystone_text": [
+   "50% of Non-Chaos Damage taken bypasses Energy Shield",
+   "Gain 15% of Maximum Life as Extra Maximum Energy Shield"
+  ],
+  "pob_id": "vaal_keystone_3",
+  "trade_text": "Bathed in the blood of # sacrificed in the name of Doryani"
+ },
+ {
+  "jewel": "Glorious Vanity",
+  "conqueror": "Ahuana",
+  "keystone": "Immortal Ambition",
+  "plain": "Energy shield starts empty and never recharges; your life leech keeps going when life is full and fills energy shield instead.",
+  "stat_id": "explicit.pseudo_timeless_jewel_ahuana",
+  "legacy": false,
+  "keystone_text": [
+   "Energy Shield starts at zero",
+   "Cannot Recharge or Regenerate Energy Shield",
+   "Lose 5% of Energy Shield per second",
+   "Life Leech effects are not removed when Unreserved Life is Filled",
+   "Life Leech effects Recover Energy Shield instead while on Full Life"
+  ],
+  "pob_id": "vaal_keystone_2_v2",
+  "trade_text": "Bathed in the blood of # sacrificed in the name of Ahuana"
+ },
+ {
+  "jewel": "Lethal Pride",
+  "conqueror": "Kaom",
+  "keystone": "Strength of Blood",
+  "plain": "Leech no longer heals you over time; instead, the more you leech per second, the more physical damage you shrug off.",
+  "stat_id": "explicit.pseudo_timeless_jewel_kaom",
+  "legacy": false,
+  "keystone_text": [
+   "Life Recovery from Non-Instant Leech is not applied",
+   "2% additional Physical Damage Reduction for every 3% Life Recovery per second from Leech"
+  ],
+  "pob_id": "karui_keystone_1",
+  "trade_text": "Commanded leadership over # warriors under Kaom"
+ },
+ {
+  "jewel": "Lethal Pride",
+  "conqueror": "Rakiata",
+  "keystone": "Tempered by War",
+  "plain": "Half of cold and lightning damage you take becomes fire damage, but your cold and lightning resistances are halved.",
+  "stat_id": "explicit.pseudo_timeless_jewel_rakiata",
+  "legacy": false,
+  "keystone_text": [
+   "50% of Cold and Lightning Damage taken as Fire Damage",
+   "50% less Cold Resistance",
+   "50% less Lightning Resistance"
+  ],
+  "pob_id": "karui_keystone_2",
+  "trade_text": "Commanded leadership over # warriors under Rakiata"
+ },
+ {
+  "jewel": "Lethal Pride",
+  "conqueror": "Kiloava",
+  "keystone": "Glancing Blows",
+  "plain": "Your block chance is doubled, but blocked hits still deal 65% of their damage to you.",
+  "stat_id": "explicit.pseudo_timeless_jewel_kiloava",
+  "legacy": true,
+  "keystone_text": [
+   "Chance to Block Attack Damage is doubled",
+   "Chance to Block Spell Damage is doubled",
+   "You take 65% of Damage from Blocked Hits"
+  ],
+  "pob_id": "karui_keystone_3",
+  "trade_text": "Commanded leadership over # warriors under Kiloava"
+ },
+ {
+  "jewel": "Lethal Pride",
+  "conqueror": "Akoya",
+  "keystone": "Chainbreaker",
+  "plain": "Mana regeneration gives you rage instead of mana; skills cost 3 extra rage.",
+  "stat_id": "explicit.pseudo_timeless_jewel_akoya",
+  "legacy": false,
+  "keystone_text": [
+   "Mana Recovery from Regeneration is not applied",
+   "1 Rage Regenerated for every 25 Mana Regeneration per Second",
+   "Does not delay Inherent Loss of Rage",
+   "Skills Cost +3 Rage"
+  ],
+  "pob_id": "karui_keystone_3_v2",
+  "trade_text": "Commanded leadership over # warriors under Akoya"
+ },
+ {
+  "jewel": "Brutal Restraint",
+  "conqueror": "Deshret",
+  "keystone": "Wind Dancer",
+  "plain": "You take less attack damage if no attack hit you recently, but more if one did (and you evade a bit better then).",
+  "stat_id": "explicit.pseudo_timeless_jewel_deshret",
+  "legacy": true,
+  "keystone_text": [
+   "20% less Attack Damage taken if you haven't been Hit by an Attack Recently",
+   "10% more chance to Evade Attacks if you have been Hit by an Attack Recently",
+   "20% more Attack Damage taken if you have been Hit by an Attack Recently"
+  ],
+  "pob_id": "maraketh_keystone_1",
+  "trade_text": "Denoted service of # dekhara in the akhara of Deshret"
+ },
+ {
+  "jewel": "Brutal Restraint",
+  "conqueror": "Asenath",
+  "keystone": "Dance with Death",
+  "plain": "No helmet allowed; your crits and enemy crits against you are lucky (rolled twice, best kept).",
+  "stat_id": "explicit.pseudo_timeless_jewel_asenath",
+  "legacy": false,
+  "keystone_text": [
+   "Can't use Helmets",
+   "Your Critical Strike Chance is Lucky",
+   "Your Damage with Critical Strikes is Lucky",
+   "Enemies' Damage with Critical Strikes against you is Lucky"
+  ],
+  "pob_id": "maraketh_keystone_2",
+  "trade_text": "Denoted service of # dekhara in the akhara of Asenath"
+ },
+ {
+  "jewel": "Brutal Restraint",
+  "conqueror": "Nasima",
+  "keystone": "Second Sight",
+  "plain": "You are always blinded (your light radius stays normal); more melee crit chance while blinded.",
+  "stat_id": "explicit.pseudo_timeless_jewel_nasima",
+  "legacy": false,
+  "keystone_text": [
+   "You are Blind",
+   "Blind does not affect your Light Radius",
+   "25% more Melee Critical Strike Chance while Blinded"
+  ],
+  "pob_id": "maraketh_keystone_3",
+  "trade_text": "Denoted service of # dekhara in the akhara of Nasima"
+ },
+ {
+  "jewel": "Brutal Restraint",
+  "conqueror": "Balbala",
+  "keystone": "The Traitor",
+  "plain": "Every 5 seconds your flasks gain 4 charges for each empty flask slot.",
+  "stat_id": "explicit.pseudo_timeless_jewel_balbala",
+  "legacy": false,
+  "keystone_text": [
+   "Flasks Gain 4 Charges per empty Flask Slot every 5 seconds"
+  ],
+  "pob_id": "maraketh_keystone_1_v2",
+  "trade_text": "Denoted service of # dekhara in the akhara of Balbala"
+ },
+ {
+  "jewel": "Militant Faith",
+  "conqueror": "Venarius",
+  "keystone": "The Agnostic",
+  "plain": "You lose all energy shield; while not at full life you spend 20% of your mana per second to heal that much life.",
+  "stat_id": "explicit.pseudo_timeless_jewel_venarius",
+  "legacy": true,
+  "keystone_text": [
+   "Removes all Energy Shield",
+   "While not on Full Life, Sacrifice 20% of Mana per Second to Recover that much Life"
+  ],
+  "pob_id": "templar_keystone_1",
+  "trade_text": "Carved to glorify # new faithful converted by High Templar Venarius"
+ },
+ {
+  "jewel": "Militant Faith",
+  "conqueror": "Dominus",
+  "keystone": "Inner Conviction",
+  "plain": "You get power charges instead of frenzy charges; 3% more spell damage per power charge.",
+  "stat_id": "explicit.pseudo_timeless_jewel_dominus",
+  "legacy": false,
+  "keystone_text": [
+   "3% more Spell Damage per Power Charge",
+   "Gain Power Charges instead of Frenzy Charges"
+  ],
+  "pob_id": "templar_keystone_2",
+  "trade_text": "Carved to glorify # new faithful converted by High Templar Dominus"
+ },
+ {
+  "jewel": "Militant Faith",
+  "conqueror": "Avarius",
+  "keystone": "Power of Purpose",
+  "plain": "80% of your max mana is turned into armour (twice that amount).",
+  "stat_id": "explicit.pseudo_timeless_jewel_avarius",
+  "legacy": false,
+  "keystone_text": [
+   "80% of Maximum Mana is Converted to twice that much Armour"
+  ],
+  "pob_id": "templar_keystone_3",
+  "trade_text": "Carved to glorify # new faithful converted by High Templar Avarius"
+ },
+ {
+  "jewel": "Militant Faith",
+  "conqueror": "Maxarius",
+  "keystone": "Transcendence",
+  "plain": "Armour protects against fire, cold and lightning hits instead of physical hits; -15% to all max elemental resistances.",
+  "stat_id": "explicit.pseudo_timeless_jewel_maxarius",
+  "legacy": false,
+  "keystone_text": [
+   "Armour applies to Fire, Cold and Lightning Damage taken from Hits instead of Physical Damage",
+   "-15% to all maximum Elemental Resistances"
+  ],
+  "pob_id": "templar_keystone_1_v2",
+  "trade_text": "Carved to glorify # new faithful converted by High Templar Maxarius"
+ },
+ {
+  "jewel": "Elegant Hubris",
+  "conqueror": "Cadiro",
+  "keystone": "Supreme Decadence",
+  "plain": "Life flasks also refill energy shield, but they heal 30% less life.",
+  "stat_id": "explicit.pseudo_timeless_jewel_cadiro",
+  "legacy": false,
+  "keystone_text": [
+   "Life Recovery from Flasks also applies to Energy Shield",
+   "30% less Life Recovery from Flasks"
+  ],
+  "pob_id": "eternal_keystone_1",
+  "trade_text": "Commissioned # coins to commemorate Cadiro"
+ },
+ {
+  "jewel": "Elegant Hubris",
+  "conqueror": "Victario",
+  "keystone": "Supreme Grandstanding",
+  "plain": "You share charges with nearby allies and enemies; enemies that hit you may gain a charge.",
+  "stat_id": "explicit.pseudo_timeless_jewel_victario",
+  "legacy": false,
+  "keystone_text": [
+   "Nearby Allies and Enemies Share Charges with you",
+   "Enemies Hitting you have 10% chance to gain an Endurance, Frenzy or Power Charge"
+  ],
+  "pob_id": "eternal_keystone_2",
+  "trade_text": "Commissioned # coins to commemorate Victario"
+ },
+ {
+  "jewel": "Elegant Hubris",
+  "conqueror": "Chitus",
+  "keystone": "Supreme Ego",
+  "plain": "Your auras only affect you; auras cost more mana to reserve but get stronger the more they reserve.",
+  "stat_id": "explicit.pseudo_timeless_jewel_chitus",
+  "legacy": true,
+  "keystone_text": [
+   "Auras from your Skills can only affect you",
+   "Aura Skills have 1% more Aura Effect per 2% of maximum Mana they Reserve",
+   "40% more Mana Reservation of Aura Skills"
+  ],
+  "pob_id": "eternal_keystone_3",
+  "trade_text": "Commissioned # coins to commemorate Chitus"
+ },
+ {
+  "jewel": "Elegant Hubris",
+  "conqueror": "Caspiro",
+  "keystone": "Supreme Ostentation",
+  "plain": "Ignore attribute requirements (strength, dexterity, intelligence), but attributes give no built-in bonuses.",
+  "stat_id": "explicit.pseudo_timeless_jewel_caspiro",
+  "legacy": false,
+  "keystone_text": [
+   "Ignore Attribute Requirements",
+   "Gain no inherent bonuses from Attributes"
+  ],
+  "pob_id": "eternal_keystone_3_v2",
+  "trade_text": "Commissioned # coins to commemorate Caspiro"
+ },
+ {
+  "jewel": "Heroic Tragedy",
+  "conqueror": "Vorana",
+  "keystone": "Black Scythe Training",
+  "plain": "You lose all energy shield; your ward (doubled) is used for evasion and armour instead.",
+  "stat_id": "explicit.pseudo_timeless_jewel_vorana",
+  "legacy": false,
+  "keystone_text": [
+   "Removes all Energy Shield",
+   "Chance to Evade Hits is based off of 200% of your Ward instead of your Evasion Rating",
+   "Physical Damage Reduction from Hits is based off of 200% of your Ward instead of your Armour"
+  ],
+  "pob_id": "kalguur_keystone_1",
+  "trade_text": "Remembrancing # songworthy deeds by the line of Vorana"
+ },
+ {
+  "jewel": "Heroic Tragedy",
+  "conqueror": "Uhtred",
+  "keystone": "Celestial Mathematics",
+  "plain": "While your ward is unbroken, your next attack breaks it and adds cold damage equal to 15% of your ward.",
+  "stat_id": "explicit.pseudo_timeless_jewel_uhtred",
+  "legacy": false,
+  "keystone_text": [
+   "While you have Unbroken Ward, your next non-channelling Attack you Use yourself breaks your Ward to gain Added Cold Damage equal to 15% of Ward"
+  ],
+  "pob_id": "kalguur_keystone_2",
+  "trade_text": "Remembrancing # songworthy deeds by the line of Uhtred"
+ },
+ {
+  "jewel": "Heroic Tragedy",
+  "conqueror": "Medved",
+  "keystone": "The Unbreaking Circle",
+  "plain": "You have 40% less ward, but ward has a 60% chance not to break.",
+  "stat_id": "explicit.pseudo_timeless_jewel_medved",
+  "legacy": false,
+  "keystone_text": [
+   "40% less Ward",
+   "Ward has a 60% chance to not Break"
+  ],
+  "pob_id": "kalguur_keystone_3",
+  "trade_text": "Remembrancing # songworthy deeds by the line of Medved"
+ }
+]

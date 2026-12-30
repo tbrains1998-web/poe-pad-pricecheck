@@ -1,0 +1,2717 @@
+{
+ "lines": [
+  {
+   "id": 135354,
+   "name": "Foulborn The Surrender",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0xvbmdpbmcyIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/be806b3a0e/Longing2.png",
+   "levelRequired": 64,
+   "baseType": "Ezomyte Tower Shield",
+   "variant": "Block Shield, Max Block",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+34 to maximum Life",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "179% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "+80 to maximum Life",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Gain 417 Energy Shield when you Block",
+     "optional": false
+    },
+    {
+     "text": "+3% to maximum Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Our hearts cry out\nbut are silenced by our flesh\nand so we give up our flesh.",
+   "itemType": "Shield",
+   "chaosValue": 42420,
+   "exaltedValue": 81577,
+   "divineValue": 350.0,
+   "count": 1,
+   "detailsId": "foulborn-the-surrender-block-shield-max-block-ezomyte-tower-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_450695450",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_4124805414",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 136335,
+   "name": "Foulborn The Squire",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0Nhc3Bpcm9zUmVzb25hbmNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/2b056eb33d/CaspirosResonance.png",
+   "levelRequired": 70,
+   "baseType": "Elegant Round Shield",
+   "variant": "Gem Level",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "120% increased Block Recovery",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Has 3 Sockets",
+     "optional": false
+    },
+    {
+     "text": "Socketed Support Gems can also Support Skills from your Main Hand",
+     "optional": false
+    },
+    {
+     "text": "(110-144)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(3-5)% Chance to Block",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "+1 to Level of Socketed Gems",
+     "optional": false
+    }
+   ],
+   "flavourText": "Judge not the weak, for\nthey empower the strong.",
+   "itemType": "Shield",
+   "chaosValue": 7757,
+   "exaltedValue": 14917,
+   "divineValue": 64.0,
+   "count": 3,
+   "detailsId": "foulborn-the-squire-gem-level-elegant-round-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2843100721",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 136675,
+   "name": "Foulborn The Three Dragons",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1RocmVlRHJhZ29ucyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/40dc842d85/ThreeDragons.png",
+   "levelRequired": 35,
+   "baseType": "Golden Mask",
+   "variant": "Chaos Shock, Chaos Ignite",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(27-30)% to all Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "Your Lightning Damage can Freeze but not Shock",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Your Chaos Damage can Shock",
+     "optional": false
+    },
+    {
+     "text": "Your Chaos Damage can Ignite",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_resist_all_elements_%"
+   ],
+   "flavourText": "\"The ice seared his naked feet\nAs the lightning stilled his heart,\nBut it was the flames upon his lover's face\nThat roused him to vengeance.\"\n- From 'The Three Dragons' by Victario of Sarn",
+   "itemType": "Helmet",
+   "chaosValue": 6302,
+   "exaltedValue": 12120,
+   "divineValue": 52.0,
+   "count": 2,
+   "detailsId": "foulborn-the-three-dragons-chaos-shock-chaos-ignite-golden-mask",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2418601510",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_1139878780",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 136634,
+   "name": "Foulborn Belly of the Beast",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9iZWxseW9mdGhlYmVhc3QiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/dfdc05bcec/bellyofthebeast.png",
+   "levelRequired": 46,
+   "baseType": "Full Wyrmscale",
+   "variant": "Max Rage",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "196% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "32% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "50% increased Flask Life Recovery rate",
+     "optional": false
+    },
+    {
+     "text": "Extra gore",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "+12 to Maximum Rage",
+     "optional": false
+    }
+   ],
+   "flavourText": "There is no safer place\nThan the Belly of the Beast",
+   "itemType": "Body Armour",
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "foulborn-belly-of-the-beast-max-rage-full-wyrmscale-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_1181501418",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 7735,
+   "name": "Crown of the Tyrant",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1RoZUltcG9zaW5nIENyb3duIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/e9e915daa7/TheImposing%20Crown.png",
+   "levelRequired": 60,
+   "baseType": "Magistrate Crown",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Has 1 Socket",
+     "optional": false
+    },
+    {
+     "text": "+(50-156) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Enemies within 6 metres have -10% to all Resistances",
+     "optional": false
+    },
+    {
+     "text": "You and Allies within 6 metres have 64 to 96 added Fire Damage per Red Socket",
+     "optional": false
+    },
+    {
+     "text": "You and Allies within 6 metres have 56 to 88 added Cold Damage per Green Socket",
+     "optional": false
+    },
+    {
+     "text": "You and Allies within 6 metres have 16 to 144 added Lightning Damage per Blue Socket",
+     "optional": false
+    },
+    {
+     "text": "You and Allies within 6 metres have 47 to 61 added Chaos Damage per White Socket",
+     "optional": false
+    }
+   ],
+   "flavourText": "You will know if your subjects follow you from fear\nor respect when you have your first moment of weakness.\nIf it's the former, they will tear you into pieces like rabid dogs.",
+   "itemType": "Helmet",
+   "chaosValue": 5939,
+   "exaltedValue": 11421,
+   "divineValue": 49.0,
+   "count": 3,
+   "detailsId": "crown-of-the-tyrant-magistrate-crown",
+   "listingCount": 3
+  },
+  {
+   "id": 44311,
+   "name": "Replica Alberon's Warpath",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9BbGJlcm9uc3dhcnBhdGgiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/be7b089ef3/Alberonswarpath.png",
+   "levelRequired": 49,
+   "baseType": "Soldier Boots",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 189.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     189.1
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(15-18)% increased Strength",
+     "optional": false
+    },
+    {
+     "text": "+(180-220) to Armour",
+     "optional": false
+    },
+    {
+     "text": "+(13-19)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "25% increased Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "Cannot deal non-Chaos Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to 80 Chaos Damage to Attacks per 80 Strength",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"Starving test subject became completely incapable of exerting force.\nHowever, after being fed, he began to poison everything he touched...\"",
+   "itemType": "Boots",
+   "chaosValue": 4242,
+   "exaltedValue": 8158,
+   "divineValue": 35.0,
+   "count": 19,
+   "detailsId": "replica-alberons-warpath-soldier-boots",
+   "listingCount": 19
+  },
+  {
+   "id": 134993,
+   "name": "Foulborn Rathpith Globe",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZEludDZ1bmlxdWUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/3a19af2f9e/ShieldInt6unique.png",
+   "levelRequired": 68,
+   "baseType": "Titanium Spirit Shield",
+   "variant": "DOT per Life",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(10-15)% Chance to Block Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "(120-160)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "10% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Sacrifice 10% of your Life when you Use or Trigger a Spell Skill",
+     "optional": false
+    },
+    {
+     "text": "3% increased Spell Damage per 100 Player Maximum Life",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Deal 3% increased Damage Over Time per 100 Player Maximum Life",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_spell_block_%"
+   ],
+   "flavourText": "The Vaal emptied their slaves of beating hearts,\nand left a mountain of twitching dead.",
+   "itemType": "Shield",
+   "chaosValue": 4121,
+   "exaltedValue": 7925,
+   "divineValue": 34.0,
+   "count": 16,
+   "detailsId": "foulborn-rathpith-globe-dot-per-life-titanium-spirit-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_1855381243",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 16
+  },
+  {
+   "id": 135903,
+   "name": "Foulborn The Covenant",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9FbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/edcf542067/Embrace.png",
+   "levelRequired": 49,
+   "baseType": "Spidersilk Robe",
+   "variant": "Blood Magic",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 82.06,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     82.06
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 29 Added Chaos Damage Support",
+     "optional": false
+    },
+    {
+     "text": "+(20-30) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(211-250)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "10% increased maximum Life",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Blood Magic",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_intelligence"
+   ],
+   "flavourText": "My Soul is your Strength\nMy Price is your Blood",
+   "itemType": "Body Armour",
+   "chaosValue": 3175,
+   "exaltedValue": 6107,
+   "divineValue": 26.2,
+   "count": 5,
+   "detailsId": "foulborn-the-covenant-blood-magic-spidersilk-robe",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2801937280",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 135914,
+   "name": "Foulborn Gruthkul's Pelt",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9XaWxlZmFuZ3NQZWx0IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/c0d90e2720/WilefangsPelt.png",
+   "levelRequired": 38,
+   "baseType": "Wyrmscale Doublet",
+   "variant": "Attack Damage",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(316-393)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(240-300) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 10% of Life per second",
+     "optional": false
+    },
+    {
+     "text": "15% increased Character Size",
+     "optional": false
+    },
+    {
+     "text": "Spell Skills deal no Damage",
+     "optional": false
+    },
+    {
+     "text": "Your Spells are disabled",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "100% increased Attack Damage",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "physical_damage_+%"
+   ],
+   "flavourText": "Simple is the life of the bear.",
+   "itemType": "Body Armour",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "foulborn-gruthkuls-pelt-attack-damage-wyrmscale-doublet",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2843214518",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 118882,
+   "name": "Svalinn",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0xheWVyZWRCYXJyaWVyU2hpZWxkIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/54079c2263/LayeredBarrierShield.png",
+   "levelRequired": 51,
+   "baseType": "Girded Tower Shield",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 85.22,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     85.22
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+(10-20) to maximum Life",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(10-15)% Chance to Block Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "+(100-150) to Ward",
+     "optional": false
+    },
+    {
+     "text": "-10% to maximum Chance to Block Attack Damage",
+     "optional": false
+    },
+    {
+     "text": "-10% to maximum Chance to Block Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "Chance to Block is Lucky",
+     "optional": false
+    },
+    {
+     "text": "Trigger a Socketed Elemental Spell on Block, with a 0.25 second Cooldown",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_spell_block_%"
+   ],
+   "flavourText": "The priests found the Great Shield the night it fell to Middengard,\nbut it was the smiths who delved into the secrets it held.",
+   "itemType": "Shield",
+   "chaosValue": 2909,
+   "exaltedValue": 5594,
+   "divineValue": 24.0,
+   "count": 44,
+   "detailsId": "svalinn-girded-tower-shield",
+   "listingCount": 44
+  },
+  {
+   "id": 45251,
+   "name": "Replica Farrul's Fur",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9UaWdlckJvZHlBcm1vdXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/1cfa248b9b/TigerBodyArmour.png",
+   "levelRequired": 69,
+   "baseType": "Triumphant Lamellar",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(105-150)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(80-99) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+2 seconds to Cat's Agility Duration",
+     "optional": false
+    },
+    {
+     "text": "Aspect of the Cat has no Reservation",
+     "optional": false
+    },
+    {
+     "text": "Gain up to your maximum number of Frenzy and Endurance Charges when you gain Cat's Agility",
+     "optional": false
+    },
+    {
+     "text": "You have Onslaught while you have Cat's Agility",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"Attempt #120: the prototype has finally achieved power similar to the original\nwithout breaking all the bones of the test subject. A rousing success.\"",
+   "itemType": "Body Armour",
+   "chaosValue": 2085,
+   "exaltedValue": 4009,
+   "divineValue": 17.2,
+   "count": 2,
+   "detailsId": "replica-farruls-fur-triumphant-lamellar-6l",
+   "listingCount": 2
+  },
+  {
+   "id": 135020,
+   "name": "Foulborn Emperor's Vigilance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0hpZ2hQcmllc3RTaGllbGQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/30140eda9c/HighPriestShield.png",
+   "levelRequired": 46,
+   "baseType": "Steel Kite Shield",
+   "variant": "Max Quality",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 109.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     109.1
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "1000% increased Armour and Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Damage taken from Blocked Hits cannot bypass Energy Shield\nDamage taken from Unblocked hits always bypasses Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Glancing Blows",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "+20% to Maximum Quality",
+     "optional": false
+    }
+   ],
+   "flavourText": "Chitus' success stemmed from his cunning, taking calculated\nrisks so that greater dangers could be averted.",
+   "itemType": "Shield",
+   "chaosValue": 2060,
+   "exaltedValue": 3962,
+   "divineValue": 17.0,
+   "count": 9,
+   "detailsId": "foulborn-emperors-vigilance-max-quality-steel-kite-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2039822488",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 9
+  },
+  {
+   "id": 168288,
+   "name": "Ralakesh's Impatience",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9SYWxha2VzaHNJbXBhdGllbmNlIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/54540f0f3d/RalakeshsImpatience.png",
+   "levelRequired": 36,
+   "baseType": "Riveted Boots",
+   "variant": "Endurance",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 125.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     125.8
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(15-25)% to Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "+(15-25)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "(15-25)% increased Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "-1 to Maximum Endurance Charges",
+     "optional": false
+    },
+    {
+     "text": "Corrupted Blood cannot be inflicted on you",
+     "optional": false
+    },
+    {
+     "text": "Count as having maximum number of Endurance Charges",
+     "optional": false
+    }
+   ],
+   "flavourText": "The Master of a Million Faces lived by one\nsimple ethos: why make the effort, when\nyou can simply mimic what others have?",
+   "itemType": "Boots",
+   "chaosValue": 2060,
+   "exaltedValue": 3962,
+   "divineValue": 17.0,
+   "count": 20,
+   "detailsId": "ralakeshs-impatience-endurance-riveted-boots",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_1090017486",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 20
+  },
+  {
+   "id": 44890,
+   "name": "Replica Farrul's Fur",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9UaWdlckJvZHlBcm1vdXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVsaWMiOjExfV0/ba0bf88e18/TigerBodyArmour.png",
+   "levelRequired": 69,
+   "baseType": "Triumphant Lamellar",
+   "links": 5,
+   "itemClass": 10,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(106-150)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(82-100) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+2 seconds to Cat's Agility Duration",
+     "optional": false
+    },
+    {
+     "text": "Aspect of the Cat has no Reservation",
+     "optional": false
+    },
+    {
+     "text": "Gain up to your maximum number of Frenzy and Endurance Charges when you gain Cat's Agility",
+     "optional": false
+    },
+    {
+     "text": "You have Onslaught while you have Cat's Agility",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"Attempt #120: the prototype has finally achieved power similar to the original\nwithout breaking all the bones of the test subject. A rousing success.\"",
+   "itemType": "Body Armour",
+   "chaosValue": 1951,
+   "exaltedValue": 3753,
+   "divineValue": 16.1,
+   "count": 2,
+   "detailsId": "replica-farruls-fur-triumphant-lamellar-5l",
+   "listingCount": 2
+  },
+  {
+   "id": 71376,
+   "name": "The Squire",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0Nhc3Bpcm9zUmVzb25hbmNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/94531d2461/CaspirosResonance.png",
+   "levelRequired": 70,
+   "baseType": "Elegant Round Shield",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 137.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     137.1
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "120% increased Block Recovery",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Has 3 Sockets",
+     "optional": false
+    },
+    {
+     "text": "+(5-8)% to Quality of Socketed Support Gems",
+     "optional": false
+    },
+    {
+     "text": "Socketed Support Gems can also Support Skills from your Main Hand",
+     "optional": false
+    },
+    {
+     "text": "(100-150)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(3-5)% Chance to Block",
+     "optional": false
+    }
+   ],
+   "flavourText": "Judge not the weak, for\nthey empower the strong.",
+   "itemType": "Shield",
+   "chaosValue": 1939,
+   "exaltedValue": 3729,
+   "divineValue": 16.0,
+   "count": 16,
+   "detailsId": "the-squire-elegant-round-shield",
+   "listingCount": 16
+  },
+  {
+   "id": 135518,
+   "name": "Foulborn Ghostwrithe",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9HaG9zdHdlYXZlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/cacbc0765b/Ghostweave.png",
+   "levelRequired": 11,
+   "baseType": "Silken Vest",
+   "variant": "Chaos Recoup, Life to Shield",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+126 to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+72 to maximum Life",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "50% of Chaos Damage taken Recouped as Life",
+     "optional": false
+    },
+    {
+     "text": "Your Maximum Energy Shield is Equal to 35% of Your Maximum Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Faith springs abundant at the edge of death.",
+   "itemType": "Body Armour",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "foulborn-ghostwrithe-chaos-recoup-life-to-shield-silken-vest-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2485226576",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_4053338379",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 115435,
+   "name": "The Apostate",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VYmVyQ29ydGV4QXJtb3VyIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/aa4ef867a8/UberCortexArmour.png",
+   "levelRequired": 35,
+   "baseType": "Cabalist Regalia",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(31-50) to Strength",
+     "optional": false
+    },
+    {
+     "text": "+(20-29)% to all Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "Gain Maximum Life instead of Maximum Energy Shield from Equipped Armour Items",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_strength",
+    "base_resist_all_elements_%"
+   ],
+   "flavourText": "When I finally rejected my faith entirely, my stagnant belief\nbecame thick white blood, as choking as it was nourishing.",
+   "itemType": "Body Armour",
+   "chaosValue": 1600,
+   "exaltedValue": 3077,
+   "divineValue": 13.2,
+   "count": 3,
+   "detailsId": "the-apostate-cabalist-regalia-6l",
+   "listingCount": 3
+  },
+  {
+   "id": 113942,
+   "name": "The Celestial Brace",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvVWJlclNlYXJpbmdFeGFyY2hHbG92ZXMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVsaWMiOjB9XQ/f3c13f621e/UberSearingExarchGloves.png",
+   "levelRequired": 53,
+   "baseType": "Goliath Gauntlets",
+   "itemClass": 9,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(100-149)% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "1% increased Attack Speed per Fortification",
+     "optional": false
+    },
+    {
+     "text": "+(1-10) to maximum Fortification",
+     "optional": false
+    },
+    {
+     "text": "Melee Hits from Strike Skills Fortify",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_max_fortification"
+   ],
+   "flavourText": "Forged from the heart of the densest star,\nyour courage will fail long before it does.",
+   "itemType": "Gloves",
+   "chaosValue": 1576,
+   "exaltedValue": 3030,
+   "divineValue": 13.0,
+   "count": 16,
+   "detailsId": "the-celestial-brace-goliath-gauntlets",
+   "listingCount": 16
+  },
+  {
+   "id": 54932,
+   "name": "Doppelgänger Guise",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Db2xsZWN0b3JzR2FyYkRpZmYiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/eb8a6d36ef/CollectorsGarbDiff.png",
+   "levelRequired": 68,
+   "baseType": "Sadist Garb",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Grants Level 20 Unhinge",
+     "optional": false
+    },
+    {
+     "text": "(40-59)% more Critical Strike Chance while Insane",
+     "optional": false
+    },
+    {
+     "text": "Enemies Killed by your Hits are destroyed while Insane",
+     "optional": false
+    },
+    {
+     "text": "(30-40)% less Physical and Chaos Damage Taken while Sane",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 10% Life over one second when Hit while Sane",
+     "optional": false
+    }
+   ],
+   "flavourText": "Within each of us exists a being of pure malice,\nheld back only by the lies we tell ourselves.",
+   "itemType": "Body Armour",
+   "chaosValue": 1491,
+   "exaltedValue": 2867,
+   "divineValue": 12.3,
+   "count": 2,
+   "detailsId": "doppelganger-guise-sadist-garb-6l",
+   "listingCount": 2
+  },
+  {
+   "id": 44624,
+   "name": "Replica Farrul's Fur",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9UaWdlckJvZHlBcm1vdXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/1cfa248b9b/TigerBodyArmour.png",
+   "levelRequired": 69,
+   "baseType": "Triumphant Lamellar",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(100-150)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(80-100) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+2 seconds to Cat's Agility Duration",
+     "optional": false
+    },
+    {
+     "text": "Aspect of the Cat has no Reservation",
+     "optional": false
+    },
+    {
+     "text": "Gain up to your maximum number of Frenzy and Endurance Charges when you gain Cat's Agility",
+     "optional": false
+    },
+    {
+     "text": "You have Onslaught while you have Cat's Agility",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"Attempt #120: the prototype has finally achieved power similar to the original\nwithout breaking all the bones of the test subject. A rousing success.\"",
+   "itemType": "Body Armour",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 17,
+   "detailsId": "replica-farruls-fur-triumphant-lamellar",
+   "listingCount": 17
+  },
+  {
+   "id": 136067,
+   "name": "Foulborn The Brass Dome",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Eb21lT2ZCcmFzcyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/39106ee9a1/DomeOfBrass.png",
+   "levelRequired": 65,
+   "baseType": "Gladiator Plate",
+   "variant": "No Strength Bonus",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(370-400)% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "+(2-5)% to all maximum Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "Take no Extra Damage from Critical Strikes",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Gain no inherent bonuses from Strength",
+     "optional": false
+    }
+   ],
+   "flavourText": "The turtle's shell one day becomes its tomb.",
+   "itemType": "Body Armour",
+   "chaosValue": 1309,
+   "exaltedValue": 2517,
+   "divineValue": 10.8,
+   "count": 3,
+   "detailsId": "foulborn-the-brass-dome-no-strength-bonus-gladiator-plate",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2035199242",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 1988,
+   "name": "Skin of the Loyal",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9NeXJpYWRHcmFzcCIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/03d7746f71/MyriadGrasp.png",
+   "baseType": "Simple Robe",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Sockets cannot be modified",
+     "optional": false
+    },
+    {
+     "text": "+1 to Level of Socketed Gems",
+     "optional": false
+    },
+    {
+     "text": "100% increased Global Defences",
+     "optional": false
+    }
+   ],
+   "flavourText": "We happily give our limbs.\nA net woven to keep safe the bones of the Lords.",
+   "itemType": "Body Armour",
+   "chaosValue": 1285,
+   "exaltedValue": 2471,
+   "divineValue": 10.6,
+   "count": 7,
+   "detailsId": "skin-of-the-loyal-simple-robe-6l",
+   "listingCount": 7
+  },
+  {
+   "id": 1792,
+   "name": "Vis Mortis",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9WaXNNb3J0aXMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/771efa547e/VisMortis.png",
+   "levelRequired": 59,
+   "baseType": "Necromancer Silks",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(201-218)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+(21-28) to maximum Mana",
+     "optional": false
+    },
+    {
+     "text": "Minions have 20% reduced maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Minions deal 15% increased Damage",
+     "optional": false
+    },
+    {
+     "text": "Minions gain (18-20)% of Elemental Damage as Extra Chaos Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Reap what others have sown\nMuster them from their graves\nParade them for your pleasure\nZealots in mortis enslaved",
+   "itemType": "Body Armour",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "vis-mortis-necromancer-silks-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 4974,
+   "name": "Atziri's Reflection",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZERleDVVbmlxdWUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/78fb81c375/ShieldDex5Unique.png",
+   "levelRequired": 68,
+   "baseType": "Golden Buckler",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "6% increased Movement Speed",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(40-55) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(185-197)% increased Evasion Rating",
+     "optional": false
+    },
+    {
+     "text": "+(185-198) to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+(23-29)% to all Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "Hex Reflection",
+     "optional": false
+    },
+    {
+     "text": "Unaffected by Curses",
+     "optional": false
+    },
+    {
+     "text": "(15-20)% increased Effect of your Curses",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"At last, my beauty is beyond reproach.\"\n- Atziri, Queen of the Vaal",
+   "itemType": "Shield",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "atziris-reflection-golden-buckler",
+   "listingCount": 1
+  },
+  {
+   "id": 114516,
+   "name": "The Apostate",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VYmVyQ29ydGV4QXJtb3VyIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/aa4ef867a8/UberCortexArmour.png",
+   "levelRequired": 35,
+   "baseType": "Cabalist Regalia",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(30-50) to Strength",
+     "optional": false
+    },
+    {
+     "text": "+(20-30)% to all Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "Gain Maximum Life instead of Maximum Energy Shield from Equipped Armour Items",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_strength",
+    "base_resist_all_elements_%"
+   ],
+   "flavourText": "When I finally rejected my faith entirely, my stagnant belief\nbecame thick white blood, as choking as it was nourishing.",
+   "itemType": "Body Armour",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 23,
+   "detailsId": "the-apostate-cabalist-regalia",
+   "listingCount": 23
+  },
+  {
+   "id": 135159,
+   "name": "Foulborn Fleshcrafter",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Fc3NlbmNlR2lmdGVyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/561d6160a7/EssenceGifter.png",
+   "levelRequired": 59,
+   "baseType": "Necromancer Silks",
+   "variant": "Minion ES Leech",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(141-143)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Minions Convert 2% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have",
+     "optional": false
+    },
+    {
+     "text": "Chaos Damage taken does not bypass Minions' Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "While Minions have Energy Shield, their Hits Ignore Monster Elemental Resistances",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Minions Leech 5% of Elemental Damage as Energy Shield",
+     "optional": false
+    }
+   ],
+   "flavourText": "Imbue the body with stolen spirit, hold the leash tight.",
+   "itemType": "Body Armour",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "foulborn-fleshcrafter-minion-es-leech-necromancer-silks-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2809815072",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 168286,
+   "name": "Ralakesh's Impatience",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9SYWxha2VzaHNJbXBhdGllbmNlIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/54540f0f3d/RalakeshsImpatience.png",
+   "levelRequired": 36,
+   "baseType": "Riveted Boots",
+   "variant": "Frenzy",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 107.5,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     107.5
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(15-25)% to Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "+(15-25)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "(15-25)% increased Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "-1 to Maximum Frenzy Charges",
+     "optional": false
+    },
+    {
+     "text": "Corrupted Blood cannot be inflicted on you",
+     "optional": false
+    },
+    {
+     "text": "Count as having maximum number of Frenzy Charges",
+     "optional": false
+    }
+   ],
+   "flavourText": "The Master of a Million Faces lived by one\nsimple ethos: why make the effort, when\nyou can simply mimic what others have?",
+   "itemType": "Boots",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 40,
+   "detailsId": "ralakeshs-impatience-frenzy-riveted-boots",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2046300872",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 40
+  },
+  {
+   "id": 167498,
+   "name": "Subsume the Source",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0JvbmVzb2Z0aGVTYWludHNTb2NrZXRlZCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/ef839c075f/BonesoftheSaintsSocketed.png",
+   "levelRequired": 73,
+   "baseType": "Faithful Helmet",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(130-238)% increased Explicit Modifier magnitudes",
+     "optional": false
+    },
+    {
+     "text": "+(2735-3454) to Accuracy Rating",
+     "optional": true
+    },
+    {
+     "text": "Has 4 Abyssal Sockets",
+     "optional": true
+    },
+    {
+     "text": "Socketed Rare Abyssal Jewels will be Consumed\nOne modifier from Consumed Jewels will be retained",
+     "optional": true
+    },
+    {
+     "text": "Cannot have non-Abyssal sockets",
+     "optional": false
+    }
+   ],
+   "flavourText": "A lich may lust for vengeance, power,\ndarkness, or dominion, but it is their\nnature. They can never be satisfied.",
+   "itemType": "Helmet",
+   "chaosValue": 1139,
+   "exaltedValue": 2191,
+   "divineValue": 9.4,
+   "count": 6,
+   "detailsId": "subsume-the-source-faithful-helmet",
+   "listingCount": 6
+  },
+  {
+   "id": 119277,
+   "name": "Admiral's Arrogance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvSG9ybmVkT25lR2xvdmVzIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/0d26e3c415/HornedOneGloves.png",
+   "levelRequired": 39,
+   "baseType": "Antique Gauntlets",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(6-12)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(106-140)% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "(10-20)% chance that if you would gain Rage on Hit, you instead gain up to your maximum Rage",
+     "optional": false
+    },
+    {
+     "text": "+(1-3) to Level of all Melee Skill Gems",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"The long and venerable lineages of the Oriathan nobility tended\nto produce Admirals with, shall we say... quick tempers.\"",
+   "itemType": "Gloves",
+   "chaosValue": 1079,
+   "exaltedValue": 2074,
+   "divineValue": 8.9,
+   "count": 10,
+   "detailsId": "admirals-arrogance-antique-gauntlets",
+   "listingCount": 10
+  },
+  {
+   "id": 1465,
+   "name": "The Covenant",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9FbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/d0110e7660/Embrace.png",
+   "levelRequired": 49,
+   "baseType": "Spidersilk Robe",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 29 Added Chaos Damage Support",
+     "optional": false
+    },
+    {
+     "text": "+(20-30) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(210-249)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "10% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Skills gain a Base Life Cost equal to 100% of Base Mana Cost",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_intelligence"
+   ],
+   "flavourText": "My Soul is your Strength\nMy Price is your Blood",
+   "itemType": "Body Armour",
+   "chaosValue": 1006,
+   "exaltedValue": 1935,
+   "divineValue": 8.3,
+   "count": 4,
+   "detailsId": "the-covenant-spidersilk-robe-6l",
+   "listingCount": 4
+  },
+  {
+   "id": 135152,
+   "name": "Foulborn The Baron",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1RoZUJhcm9uIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/0ce6553605/TheBaron.png",
+   "levelRequired": 26,
+   "baseType": "Close Helmet",
+   "variant": "Zombies per Int, Zombie ES Leech",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+2 to Level of Socketed Minion Gems",
+     "optional": false
+    },
+    {
+     "text": "Minions have (11-17)% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Half of your Strength is added to your Minions",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "+1 to maximum number of Raised Zombies per 500 Intelligence",
+     "optional": false
+    },
+    {
+     "text": "With at least 1000 Intelligence, (1.58-1.83)% of Damage dealt by your Raised Zombies is Leeched to you as Energy Shield",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"The Emperor's trusted surgeons are not the only ones who \npractice the dark arts. Some of us are just more discreet.\"",
+   "itemType": "Helmet",
+   "chaosValue": 993.8,
+   "exaltedValue": 1911,
+   "divineValue": 8.2,
+   "count": 2,
+   "detailsId": "foulborn-the-baron-zombies-per-int-zombie-es-leech-close-helmet",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_900892599",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_1919087214",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 135450,
+   "name": "Foulborn Cloak of Flame",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5SW50MUF1bmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e8ad20800f/BodyInt1Aunique.png",
+   "levelRequired": 18,
+   "baseType": "Scholar's Robe",
+   "variant": "Fire Leech, Ignited Damage",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Reflects 100 Fire Damage to Melee Attackers",
+     "optional": false
+    },
+    {
+     "text": "40% of Physical Damage taken as Fire Damage",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "5.51% of Fire Damage Leeched as Life",
+     "optional": false
+    },
+    {
+     "text": "59% increased Damage while Ignited",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_life_leech_from_fire_damage_permyriad"
+   ],
+   "flavourText": "He who sows an ember shall reap an inferno.",
+   "itemType": "Body Armour",
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 1,
+   "detailsId": "foulborn-cloak-of-flame-fire-leech-ignited-damage-scholars-robe-5l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_3848282610",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_1686122637",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 136320,
+   "name": "Foulborn Cloak of Defiance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9DbG9ha09mRGVmaWFuY2UiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/0d626e1372/CloakOfDefiance.png",
+   "levelRequired": 52,
+   "baseType": "Lacquered Garb",
+   "variant": "Mana Shield",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(104-150) to maximum Mana",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 1% of Mana per second",
+     "optional": false
+    },
+    {
+     "text": "Mind Over Matter",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Gain (15-20)% of Maximum Mana as Extra Maximum Energy Shield",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "keystone_mana_shield"
+   ],
+   "flavourText": "When the throat roars,\nAs eyes weep,\nWhen the hand grips hard\nWith trembling fingers,\nWhen belly twists\nYet legs stand strong,\nThat is the work\nOf the Defiant Heart.",
+   "itemType": "Body Armour",
+   "chaosValue": 896.9,
+   "exaltedValue": 1725,
+   "divineValue": 7.4,
+   "count": 3,
+   "detailsId": "foulborn-cloak-of-defiance-mana-shield-lacquered-garb",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2663376056",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 6991,
+   "name": "Apep's Supremacy",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0FwZXBzU3VwcmVtYWN5IiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/e97426b026/ApepsSupremacy.png",
+   "levelRequired": 62,
+   "baseType": "Vaal Spirit Shield",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(5-9)% increased Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (50-55) to (73-80) Chaos Damage",
+     "optional": false
+    },
+    {
+     "text": "+(130-150) to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "(30-48)% faster start of Energy Shield Recharge",
+     "optional": false
+    },
+    {
+     "text": "You take Chaos Damage instead of Physical Damage from Bleeding",
+     "optional": false
+    },
+    {
+     "text": "+25% chance to be Poisoned",
+     "optional": false
+    },
+    {
+     "text": "+3% to all maximum Resistances while Poisoned",
+     "optional": false
+    },
+    {
+     "text": "Poisons on you expire 50% slower",
+     "optional": false
+    }
+   ],
+   "flavourText": "Give him your body, and your burdens will follow.",
+   "itemType": "Shield",
+   "chaosValue": 884.8,
+   "exaltedValue": 1701,
+   "divineValue": 7.3,
+   "count": 4,
+   "detailsId": "apeps-supremacy-vaal-spirit-shield",
+   "listingCount": 4
+  },
+  {
+   "id": 42546,
+   "name": "Fleshcrafter",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Fc3NlbmNlR2lmdGVyIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/3b3446e019/EssenceGifter.png",
+   "levelRequired": 59,
+   "baseType": "Necromancer Silks",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "(110-150)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Minions Convert 2% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have",
+     "optional": false
+    },
+    {
+     "text": "Chaos Damage taken does not bypass Minions' Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Minions have (52-99)% faster start of Energy Shield Recharge",
+     "optional": false
+    },
+    {
+     "text": "While Minions have Energy Shield, their Hits Ignore Monster Elemental Resistances",
+     "optional": false
+    }
+   ],
+   "flavourText": "Imbue the body with stolen spirit, hold the leash tight.",
+   "itemType": "Body Armour",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 1,
+   "detailsId": "fleshcrafter-necromancer-silks-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 135795,
+   "name": "Foulborn Fleshcrafter",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Fc3NlbmNlR2lmdGVyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/561d6160a7/EssenceGifter.png",
+   "levelRequired": 59,
+   "baseType": "Necromancer Silks",
+   "variant": "Minion ES Leech",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(101-150)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Minions Convert 2% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have",
+     "optional": false
+    },
+    {
+     "text": "Chaos Damage taken does not bypass Minions' Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "While Minions have Energy Shield, their Hits Ignore Monster Elemental Resistances",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Minions Leech 5% of Elemental Damage as Energy Shield",
+     "optional": false
+    }
+   ],
+   "flavourText": "Imbue the body with stolen spirit, hold the leash tight.",
+   "itemType": "Body Armour",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 5,
+   "detailsId": "foulborn-fleshcrafter-minion-es-leech-necromancer-silks",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2809815072",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 138054,
+   "name": "Foulborn Cloak of Defiance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9DbG9ha09mRGVmaWFuY2UiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/0d626e1372/CloakOfDefiance.png",
+   "levelRequired": 52,
+   "baseType": "Lacquered Garb",
+   "variant": "Mana Shield",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(130-133) to maximum Mana",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 1% of Mana per second",
+     "optional": false
+    },
+    {
+     "text": "Mind Over Matter",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Gain (15-18)% of Maximum Mana as Extra Maximum Energy Shield",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "keystone_mana_shield"
+   ],
+   "flavourText": "When the throat roars,\nAs eyes weep,\nWhen the hand grips hard\nWith trembling fingers,\nWhen belly twists\nYet legs stand strong,\nThat is the work\nOf the Defiant Heart.",
+   "itemType": "Body Armour",
+   "chaosValue": 799.9,
+   "exaltedValue": 1538,
+   "divineValue": 6.6,
+   "count": 2,
+   "detailsId": "foulborn-cloak-of-defiance-mana-shield-lacquered-garb-5l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2663376056",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 135333,
+   "name": "Foulborn Esh's Visage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL0VzaHNNaXJyb3JVcGdyYWRlZCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/d8c4ef2369/EshsMirrorUpgraded.png",
+   "levelRequired": 62,
+   "baseType": "Vaal Spirit Shield",
+   "variant": "Chaos Shield, No Reflect",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(5-10)% increased Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(241-255)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+(70-86) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+(17-24)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "Reflect Shocks applied to you to all Enemies within 3 metres",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Chaos Damage taken does not bypass Energy Shield while not on Low Mana",
+     "optional": false
+    },
+    {
+     "text": "Damage cannot be Reflected",
+     "optional": false
+    }
+   ],
+   "flavourText": "She could see what she was not;\na silhouette wreathed in light.\nAnd she was still.",
+   "itemType": "Shield",
+   "chaosValue": 787.8,
+   "exaltedValue": 1515,
+   "divineValue": 6.5,
+   "count": 6,
+   "detailsId": "foulborn-eshs-visage-chaos-shield-no-reflect-vaal-spirit-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_795512669",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_2670993553",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 654,
+   "name": "Hyrri's Ire",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5RGV4M0NVbmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/fb532d6c21/BodyDex3CUnique.png",
+   "levelRequired": 65,
+   "baseType": "Zodiac Leather",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "+30% chance to Suppress Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "+(40-50) to Dexterity",
+     "optional": false
+    },
+    {
+     "text": "(141-220)% increased Evasion Rating",
+     "optional": false
+    },
+    {
+     "text": "25% increased Chill Duration on Enemies",
+     "optional": false
+    },
+    {
+     "text": "(105-145) to (160-200) Added Cold Damage with Bow Attacks",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_dexterity",
+    "base_spell_suppression_chance_%"
+   ],
+   "flavourText": "Hyrri loosed a barrage of arrows,\ntipped with a poisoned hatred\nonly oppression can ferment.",
+   "itemType": "Body Armour",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 13,
+   "detailsId": "hyrris-ire-zodiac-leather-6l",
+   "listingCount": 13
+  },
+  {
+   "id": 2250,
+   "name": "Dialla's Malefaction",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9EaWFsbGFzTWFsZWZhY3Rpb24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/842ace4d64/DiallasMalefaction.png",
+   "levelRequired": 37,
+   "baseType": "Sage's Robe",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Gems Socketed in Red Sockets have +2 to Level",
+     "optional": false
+    },
+    {
+     "text": "Gems Socketed in Green Sockets have +20% to Quality",
+     "optional": false
+    },
+    {
+     "text": "Gems Socketed in Blue Sockets gain 100% increased Experience",
+     "optional": false
+    },
+    {
+     "text": "Gems Socketed always have the Quality bonus from Socket Colour",
+     "optional": false
+    },
+    {
+     "text": "Has no Attribute Requirements",
+     "optional": false
+    }
+   ],
+   "flavourText": "He took me by my hand, promised me power beyond compare.\nBut I did not do it for power.\nI did it for love.\nAnd I'd do it again in an instant.",
+   "itemType": "Body Armour",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 11,
+   "detailsId": "diallas-malefaction-sages-robe-6l",
+   "listingCount": 11
+  },
+  {
+   "id": 70949,
+   "name": "Gravebind",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvRGVhdGhHcmlwIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/371752d95c/DeathGrip.png",
+   "levelRequired": 59,
+   "baseType": "Hydrascale Gauntlets",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 1455,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     290.2,
+     1455
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(100-150)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(19-29)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "Gain (15-25) Life per Enemy Killed",
+     "optional": false
+    },
+    {
+     "text": "Enemies within 4 metres Killed by anyone count as being Killed by you instead",
+     "optional": false
+    }
+   ],
+   "flavourText": "Try as you like to hide the\nblood on your hands.\nYou'll still know the truth.",
+   "itemType": "Gloves",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 25,
+   "detailsId": "gravebind-hydrascale-gauntlets",
+   "listingCount": 25
+  },
+  {
+   "id": 134957,
+   "name": "Foulborn Ghostwrithe",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9HaG9zdHdlYXZlIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/cacbc0765b/Ghostweave.png",
+   "levelRequired": 11,
+   "baseType": "Silken Vest",
+   "variant": "Life to Shield",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(110-200) to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+(52-93) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+50% to Chaos Resistance",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Your Maximum Energy Shield is Equal to 35% of Your Maximum Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Faith springs abundant at the edge of death.",
+   "itemType": "Body Armour",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 3,
+   "detailsId": "foulborn-ghostwrithe-life-to-shield-silken-vest-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_4053338379",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 135555,
+   "name": "Foulborn Aegis Aurora",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckludFVuaXF1ZTd1bmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/4e8444f554/ShieldStrIntUnique7unique.png",
+   "levelRequired": 62,
+   "baseType": "Champion Kite Shield",
+   "variant": "No Reflect",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(305-400)% increased Armour and Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+10% to all Elemental Resistances",
+     "optional": false
+    },
+    {
+     "text": "+5% to maximum Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "+6% Chance to Block",
+     "optional": false
+    },
+    {
+     "text": "Recover Energy Shield equal to 2% of Armour when you Block",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Damage cannot be Reflected",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "base_resist_all_elements_%"
+   ],
+   "flavourText": "Born from the marriage of ice and sky,\nthe aurora evokes both awe and power.",
+   "itemType": "Shield",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 10,
+   "detailsId": "foulborn-aegis-aurora-no-reflect-champion-kite-shield",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2670993553",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 10
+  },
+  {
+   "id": 136114,
+   "name": "Foulborn Queen of the Forest",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9RdWVlbm9mdGhlRm9yZXN0IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/f3a369e792/QueenoftheForest.png",
+   "levelRequired": 59,
+   "baseType": "Destiny Leather",
+   "variant": "Damage Taken",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "206% increased Evasion Rating",
+     "optional": false
+    },
+    {
+     "text": "+70 to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "+10% to Fire Resistance",
+     "optional": false
+    },
+    {
+     "text": "+32% to Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "+13% to Lightning Resistance",
+     "optional": false
+    },
+    {
+     "text": "1% increased Movement Speed per 600 Evasion Rating, up to 75%",
+     "optional": false
+    },
+    {
+     "text": "-43 Physical Damage taken from Hits by Animals",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "25% increased Damage taken",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "movement_velocity_+1%_per_X_evasion_rating"
+   ],
+   "flavourText": "Shedding away her regal past, \nshe forged a new destiny. \nSacrificing the ephemeral joys of man, \nshe embraced the eternal grasp of nature. \nSeizing her one true wish, \nshe found peace at last.",
+   "itemType": "Body Armour",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 1,
+   "detailsId": "foulborn-queen-of-the-forest-damage-taken-destiny-leather-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_3691641145",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 7723,
+   "name": "The Iron Fortress",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Jcm9uSGVhcnQgRmluYWwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/113c4e83b6/IronHeart%20Final.png",
+   "levelRequired": 59,
+   "baseType": "Crusader Plate",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "+1% Chance to Block Attack Damage per 50 Strength",
+     "optional": false
+    },
+    {
+     "text": "Chance to Block Spell Damage is Unlucky",
+     "optional": false
+    },
+    {
+     "text": "+(60-118) to Strength",
+     "optional": false
+    },
+    {
+     "text": "(80-100)% increased Armour",
+     "optional": false
+    },
+    {
+     "text": "10% reduced Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "Strength's Damage Bonus instead grants 3% increased Melee\nPhysical Damage per 10 Strength",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_strength"
+   ],
+   "flavourText": "\"Stand steadfast in the face of destruction.\nThe Council cannot afford to falter.\"\n- Mauritius, the Iron Heart",
+   "itemType": "Body Armour",
+   "chaosValue": 690.8,
+   "exaltedValue": 1329,
+   "divineValue": 5.7,
+   "count": 8,
+   "detailsId": "the-iron-fortress-crusader-plate-6l",
+   "listingCount": 8
+  },
+  {
+   "id": 1464,
+   "name": "The Covenant",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9FbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/d0110e7660/Embrace.png",
+   "levelRequired": 49,
+   "baseType": "Spidersilk Robe",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 29 Added Chaos Damage Support",
+     "optional": false
+    },
+    {
+     "text": "+(20-30) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(210-250)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "10% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Skills gain a Base Life Cost equal to 100% of Base Mana Cost",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_intelligence"
+   ],
+   "flavourText": "My Soul is your Strength\nMy Price is your Blood",
+   "itemType": "Body Armour",
+   "chaosValue": 642.4,
+   "exaltedValue": 1235,
+   "divineValue": 5.3,
+   "count": 4,
+   "detailsId": "the-covenant-spidersilk-robe-5l",
+   "listingCount": 4
+  },
+  {
+   "id": 136140,
+   "name": "Foulborn Gruthkul's Pelt",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9XaWxlZmFuZ3NQZWx0IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/c0d90e2720/WilefangsPelt.png",
+   "levelRequired": 38,
+   "baseType": "Wyrmscale Doublet",
+   "variant": "No Warcries",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "100% increased Global Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(332-399)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(249-300) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 10% of Life per second",
+     "optional": false
+    },
+    {
+     "text": "15% increased Character Size",
+     "optional": false
+    },
+    {
+     "text": "Spell Skills deal no Damage",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Your Warcries are disabled",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "physical_damage_+%"
+   ],
+   "flavourText": "Simple is the life of the bear.",
+   "itemType": "Body Armour",
+   "chaosValue": 642.4,
+   "exaltedValue": 1235,
+   "divineValue": 5.3,
+   "count": 2,
+   "detailsId": "foulborn-gruthkuls-pelt-no-warcries-wyrmscale-doublet",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_345628839",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 1463,
+   "name": "The Covenant",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9FbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/d0110e7660/Embrace.png",
+   "levelRequired": 49,
+   "baseType": "Spidersilk Robe",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 1486,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     345.0,
+     1486
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 29 Added Chaos Damage Support",
+     "optional": false
+    },
+    {
+     "text": "+(20-30) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(210-250)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "10% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Skills gain a Base Life Cost equal to 100% of Base Mana Cost",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_intelligence"
+   ],
+   "flavourText": "My Soul is your Strength\nMy Price is your Blood",
+   "itemType": "Body Armour",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 64,
+   "detailsId": "the-covenant-spidersilk-robe",
+   "listingCount": 64
+  },
+  {
+   "id": 2164,
+   "name": "Gruthkul's Pelt",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9XaWxlZmFuZ3NQZWx0IiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/e393dbd9af/WilefangsPelt.png",
+   "levelRequired": 38,
+   "baseType": "Wyrmscale Doublet",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "100% increased Global Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(305-382)% increased Armour and Evasion",
+     "optional": false
+    },
+    {
+     "text": "+(241-290) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Regenerate 10% of Life per second",
+     "optional": false
+    },
+    {
+     "text": "15% increased Character Size",
+     "optional": false
+    },
+    {
+     "text": "Spell Skills deal no Damage",
+     "optional": false
+    },
+    {
+     "text": "Your Spells are disabled",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "physical_damage_+%"
+   ],
+   "flavourText": "Simple is the life of the bear.",
+   "itemType": "Body Armour",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 1,
+   "detailsId": "gruthkuls-pelt-wyrmscale-doublet-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 19205,
+   "name": "The Queen's Hunger",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9UaGVRdWVlbnNIdW5nZXIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/9dd0ea5e00/TheQueensHunger.png",
+   "levelRequired": 68,
+   "baseType": "Vaal Regalia",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "Trigger Level 20 Bone Offering, Flesh Offering, Spirit Offering every 5 seconds in sequence\nOffering Skills Triggered this way also affect you",
+     "optional": false
+    },
+    {
+     "text": "+34 to Dexterity and Intelligence",
+     "optional": true
+    },
+    {
+     "text": "9% Chance to Block Attack Damage",
+     "optional": true
+    },
+    {
+     "text": "(104-129)% increased Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "1.5% of Evasion Rating is Regenerated as Life per second while Focused",
+     "optional": true
+    },
+    {
+     "text": "(6-10)% increased maximum Life",
+     "optional": false
+    },
+    {
+     "text": "20% increased effect of Offerings",
+     "optional": true
+    },
+    {
+     "text": "Offering Skills have 20% increased Duration",
+     "optional": true
+    },
+    {
+     "text": "Regenerate 200 Energy Shield per second while a Rare or Unique Enemy is within 6 metres",
+     "optional": true
+    },
+    {
+     "text": "+(18-20)% to Cold and Chaos Resistances",
+     "optional": true
+    },
+    {
+     "text": "+20% to Fire and Chaos Resistances",
+     "optional": true
+    }
+   ],
+   "flavourText": "In their crimson nightmare, the Vaal are still sacrificing themselves to her glory and beauty. \nThey stab their own hearts and cry out in ecstasy, only to rise again.",
+   "itemType": "Body Armour",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 4,
+   "detailsId": "the-queens-hunger-vaal-regalia-6l",
+   "listingCount": 4
+  }
+ ]
+}

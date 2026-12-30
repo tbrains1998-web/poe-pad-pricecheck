@@ -1,0 +1,1934 @@
+{
+ "lines": [
+  {
+   "id": 63971,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 1394,
+   "exaltedValue": 2680,
+   "divineValue": 11.5,
+   "count": 6,
+   "detailsId": "minions-deal-10-increased-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 63844,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "11 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 1030,
+   "exaltedValue": 1981,
+   "divineValue": 8.5,
+   "count": 6,
+   "detailsId": "minions-deal-10-increased-damage-11-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 11,
+     "max": 11
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 71084,
+   "name": "6% increased Mana Reservation Efficiency of Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0eb1a9d981/NewGemBase1.png",
+   "levelRequired": 84,
+   "baseType": "Small Cluster Jewel",
+   "variant": "3 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": -27.77,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -27.77
+    ]
+   },
+   "itemType": "Jewel",
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 21,
+   "detailsId": "6-increased-mana-reservation-efficiency-of-skills-3-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "54"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 3,
+     "max": 3
+    }
+   ],
+   "listingCount": 21
+  },
+  {
+   "id": 63897,
+   "name": "Axe Attacks deal 12% increased Damage with Hits and Ailments, Sword Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 1,
+   "detailsId": "axe-attacks-deal-12-increased-damage-with-hits-and-ailments-sword-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "1"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 63805,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "10 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 812.0,
+   "exaltedValue": 1562,
+   "divineValue": 6.7,
+   "count": 2,
+   "detailsId": "minions-deal-10-increased-damage-10-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 63331,
+   "name": "Wand Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 496.9,
+   "exaltedValue": 955.6,
+   "divineValue": 4.1,
+   "count": 2,
+   "detailsId": "wand-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "5"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 64000,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 484.8,
+   "exaltedValue": 932.3,
+   "divineValue": 4.0,
+   "count": 9,
+   "detailsId": "minions-deal-10-increased-damage-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 9
+  },
+  {
+   "id": 63852,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "9 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 448.9,
+   "exaltedValue": 863.3,
+   "divineValue": 3.7,
+   "count": 5,
+   "detailsId": "minions-deal-10-increased-damage-9-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 9,
+     "max": 9
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 63192,
+   "name": "10% increased Attack Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 2,
+   "detailsId": "10-increased-attack-damage-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "9"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 63397,
+   "name": "12% increased Attack Damage while holding a Shield",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 1,
+   "detailsId": "12-increased-attack-damage-while-holding-a-shield-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "8"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 63479,
+   "name": "12% increased Chaos Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 1,
+   "detailsId": "12-increased-chaos-damage-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "16"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 64014,
+   "name": "Claw Attacks deal 12% increased Damage with Hits and Ailments, Dagger Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 9,
+   "detailsId": "claw-attacks-deal-12-increased-damage-with-hits-and-ailments-dagger-attacks-deal-12-increased-damage-with-hits-and-ailments-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "3"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 9
+  },
+  {
+   "id": 63854,
+   "name": "12% increased Lightning Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 327.2,
+   "exaltedValue": 629.3,
+   "divineValue": 2.7,
+   "count": 9,
+   "detailsId": "12-increased-lightning-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "14"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 9
+  },
+  {
+   "id": 63515,
+   "name": "10% increased Spell Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 326.5,
+   "exaltedValue": 627.9,
+   "divineValue": 2.69,
+   "count": 25,
+   "detailsId": "10-increased-spell-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "10"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 25
+  },
+  {
+   "id": 64012,
+   "name": "12% increased Physical Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 326.0,
+   "exaltedValue": 626.9,
+   "divineValue": 2.69,
+   "count": 23,
+   "detailsId": "12-increased-physical-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "12"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 23
+  },
+  {
+   "id": 63883,
+   "name": "12% increased Physical Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "11 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 249.0,
+   "exaltedValue": 478.8,
+   "divineValue": 2.05,
+   "count": 10,
+   "detailsId": "12-increased-physical-damage-11-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "12"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 11,
+     "max": 11
+    }
+   ],
+   "listingCount": 10
+  },
+  {
+   "id": 63595,
+   "name": "12% increased Attack Damage while Dual Wielding",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 246.0,
+   "exaltedValue": 473.1,
+   "divineValue": 2.03,
+   "count": 3,
+   "detailsId": "12-increased-attack-damage-while-dual-wielding-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "7"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 63362,
+   "name": "12% increased Lightning Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 242.4,
+   "exaltedValue": 466.2,
+   "divineValue": 2.0,
+   "count": 6,
+   "detailsId": "12-increased-lightning-damage-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "14"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 63562,
+   "name": "12% increased Totem Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "5 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 242.4,
+   "exaltedValue": 466.2,
+   "divineValue": 2.0,
+   "count": 3,
+   "detailsId": "12-increased-totem-damage-5-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "34"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 5,
+     "max": 5
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 63370,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     null
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 208.5,
+   "exaltedValue": 400.9,
+   "divineValue": 1.72,
+   "count": 3,
+   "detailsId": "minions-deal-10-increased-damage-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 63199,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 75,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 166.7,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     166.7
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 200.0,
+   "exaltedValue": 384.6,
+   "divineValue": 1.65,
+   "count": 318,
+   "detailsId": "minions-deal-10-increased-damage-8-passives-75",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 318
+  },
+  {
+   "id": 63539,
+   "name": "Minions deal 10% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 68,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 170.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     170.3
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 200.0,
+   "exaltedValue": 384.6,
+   "divineValue": 1.65,
+   "count": 79,
+   "detailsId": "minions-deal-10-increased-damage-8-passives-68",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "17"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 79
+  },
+  {
+   "id": 63519,
+   "name": "12% increased Damage with Two Handed Weapons",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 196.5,
+   "exaltedValue": 377.9,
+   "divineValue": 1.62,
+   "count": 24,
+   "detailsId": "12-increased-damage-with-two-handed-weapons-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "6"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 24
+  },
+  {
+   "id": 63998,
+   "name": "Staff Attacks deal 12% increased Damage with Hits and Ailments, Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 179.7,
+   "exaltedValue": 345.6,
+   "divineValue": 1.48,
+   "count": 8,
+   "detailsId": "staff-attacks-deal-12-increased-damage-with-hits-and-ailments-mace-or-sceptre-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "2"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 8
+  },
+  {
+   "id": 63614,
+   "name": "12% increased Lightning Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "9 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 170.0,
+   "exaltedValue": 326.9,
+   "divineValue": 1.4,
+   "count": 1,
+   "detailsId": "12-increased-lightning-damage-9-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "14"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 9,
+     "max": 9
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 64013,
+   "name": "12% increased Cold Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 170.0,
+   "exaltedValue": 326.9,
+   "divineValue": 1.4,
+   "count": 14,
+   "detailsId": "12-increased-cold-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "15"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 14
+  },
+  {
+   "id": 63466,
+   "name": "Staff Attacks deal 12% increased Damage with Hits and Ailments, Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 75,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 271.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     271.8
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 158.0,
+   "exaltedValue": 303.8,
+   "divineValue": 1.3,
+   "count": 334,
+   "detailsId": "staff-attacks-deal-12-increased-damage-with-hits-and-ailments-mace-or-sceptre-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-75",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "2"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 334
+  },
+  {
+   "id": 63961,
+   "name": "12% increased Damage with Bows, 12% increased Damage Over Time with Bow Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "10 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 150.0,
+   "exaltedValue": 288.5,
+   "divineValue": 1.24,
+   "count": 6,
+   "detailsId": "12-increased-damage-with-bows-12-increased-damage-over-time-with-bow-skills-10-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "4"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 63846,
+   "name": "12% increased Chaos Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 137.5,
+   "exaltedValue": 264.4,
+   "divineValue": 1.13,
+   "count": 18,
+   "detailsId": "12-increased-chaos-damage-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "16"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 18
+  },
+  {
+   "id": 63938,
+   "name": "12% increased Attack Damage while Dual Wielding",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 136.0,
+   "exaltedValue": 261.5,
+   "divineValue": 1.12,
+   "count": 16,
+   "detailsId": "12-increased-attack-damage-while-dual-wielding-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "7"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 16
+  },
+  {
+   "id": 67175,
+   "name": "12% increased Chaos Damage over Time",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "4 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 133.3,
+   "exaltedValue": 256.4,
+   "divineValue": 1.1,
+   "count": 2,
+   "detailsId": "12-increased-chaos-damage-over-time-4-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "19"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 63957,
+   "name": "12% increased Chaos Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 124.0,
+   "exaltedValue": 238.5,
+   "divineValue": 1.02,
+   "count": 10,
+   "detailsId": "12-increased-chaos-damage-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "16"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 10
+  },
+  {
+   "id": 63952,
+   "name": "12% increased Physical Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "10 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 122.1,
+   "exaltedValue": 234.8,
+   "divineValue": 1.01,
+   "count": 14,
+   "detailsId": "12-increased-physical-damage-10-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "12"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "listingCount": 14
+  },
+  {
+   "id": 63243,
+   "name": "12% increased Damage with Bows, 12% increased Damage Over Time with Bow Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 11,
+   "detailsId": "12-increased-damage-with-bows-12-increased-damage-over-time-with-bow-skills-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "4"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 11
+  },
+  {
+   "id": 63430,
+   "name": "12% increased Damage with Bows, 12% increased Damage Over Time with Bow Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 1,
+   "detailsId": "12-increased-damage-with-bows-12-increased-damage-over-time-with-bow-skills-12-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "4"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 63673,
+   "name": "12% increased Damage with Two Handed Weapons",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "10 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 1,
+   "detailsId": "12-increased-damage-with-two-handed-weapons-10-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "6"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 10,
+     "max": 10
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 63718,
+   "name": "Staff Attacks deal 12% increased Damage with Hits and Ailments, Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 1,
+   "detailsId": "staff-attacks-deal-12-increased-damage-with-hits-and-ailments-mace-or-sceptre-attacks-deal-12-increased-damage-with-hits-and-ailments-12-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "2"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 63959,
+   "name": "Exerted Attacks deal 20% increased Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 84,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "4 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 22.59,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     22.59
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 6,
+   "detailsId": "exerted-attacks-deal-20-increased-damage-4-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "28"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 63963,
+   "name": "Axe Attacks deal 12% increased Damage with Hits and Ailments, Sword Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 7,
+   "detailsId": "axe-attacks-deal-12-increased-damage-with-hits-and-ailments-sword-attacks-deal-12-increased-damage-with-hits-and-ailments-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "1"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 7
+  },
+  {
+   "id": 64015,
+   "name": "12% increased Damage with Bows, 12% increased Damage Over Time with Bow Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "12 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 9,
+   "detailsId": "12-increased-damage-with-bows-12-increased-damage-over-time-with-bow-skills-12-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "4"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 12,
+     "max": 12
+    }
+   ],
+   "listingCount": 9
+  },
+  {
+   "id": 67181,
+   "name": "12% increased Chaos Damage over Time",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 84,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "4 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 5,
+   "detailsId": "12-increased-chaos-damage-over-time-4-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "19"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 67325,
+   "name": "12% increased Physical Damage over Time",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "4 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     null
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 1,
+   "detailsId": "12-increased-physical-damage-over-time-4-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "20"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 67793,
+   "name": "12% increased Burning Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "5 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     null
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 2,
+   "detailsId": "12-increased-burning-damage-5-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "18"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 5,
+     "max": 5
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 67796,
+   "name": "12% increased Chaos Damage over Time",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "5 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 121.2,
+   "exaltedValue": 233.1,
+   "divineValue": 1.0,
+   "count": 2,
+   "detailsId": "12-increased-chaos-damage-over-time-5-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "19"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 5,
+     "max": 5
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 63156,
+   "name": "Staff Attacks deal 12% increased Damage with Hits and Ailments, Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 68,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 3900,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     3900
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 120.0,
+   "exaltedValue": 230.8,
+   "divineValue": 0.99,
+   "count": 131,
+   "detailsId": "staff-attacks-deal-12-increased-damage-with-hits-and-ailments-mace-or-sceptre-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-68",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "2"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 131
+  },
+  {
+   "id": 63531,
+   "name": "10% increased Spell Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 50,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     null
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 117.4,
+   "exaltedValue": 225.7,
+   "divineValue": 0.97,
+   "count": 3,
+   "detailsId": "10-increased-spell-damage-8-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "10"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 63869,
+   "name": "15% increased Critical Strike Chance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78f6bf8356/NewGemBase2.png",
+   "levelRequired": 50,
+   "baseType": "Medium Cluster Jewel",
+   "variant": "4 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 112.2,
+   "exaltedValue": 215.8,
+   "divineValue": 0.93,
+   "count": 3,
+   "detailsId": "15-increased-critical-strike-chance-4-passives-50",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "29"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 4,
+     "max": 4
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 63537,
+   "name": "12% increased Chaos Damage",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 68,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 124,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     124
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 112.0,
+   "exaltedValue": 215.4,
+   "divineValue": 0.92,
+   "count": 69,
+   "detailsId": "12-increased-chaos-damage-8-passives-68",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "16"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 69
+  },
+  {
+   "id": 63917,
+   "name": "12% increased Damage with Bows, 12% increased Damage Over Time with Bow Skills",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "11 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 110.0,
+   "exaltedValue": 211.5,
+   "divineValue": 0.91,
+   "count": 7,
+   "detailsId": "12-increased-damage-with-bows-12-increased-damage-over-time-with-bow-skills-11-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "4"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 11,
+     "max": 11
+    }
+   ],
+   "listingCount": 7
+  },
+  {
+   "id": 63510,
+   "name": "Claw Attacks deal 12% increased Damage with Hits and Ailments, Dagger Attacks deal 12% increased Damage with Hits and Ailments",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png",
+   "levelRequired": 84,
+   "baseType": "Large Cluster Jewel",
+   "variant": "8 passives",
+   "itemClass": 2,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Cluster Jewel",
+   "chaosValue": 101.0,
+   "exaltedValue": 194.2,
+   "divineValue": 0.83,
+   "count": 15,
+   "detailsId": "claw-attacks-deal-12-increased-damage-with-hits-and-ailments-dagger-attacks-deal-12-increased-damage-with-hits-and-ailments-8-passives-84",
+   "tradeInfo": [
+    {
+     "mod": "enchant.stat_3948993189",
+     "min": 0,
+     "max": 0,
+     "option": "3"
+    },
+    {
+     "mod": "enchant.stat_3086156145",
+     "min": 8,
+     "max": 8
+    }
+   ],
+   "listingCount": 15
+  }
+ ]
+}

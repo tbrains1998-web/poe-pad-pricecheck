@@ -1,0 +1,3429 @@
+{
+ "lines": [
+  {
+   "id": 130147,
+   "name": "Foulborn Reefbane",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9GaXNoaW5nUm9kcy9SZWVmYmFuZSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/7ca32d21f4/Reefbane.png",
+   "baseType": "Fishing Rod",
+   "variant": "Otherworldly Lure",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "32% increased Cast Speed",
+     "optional": false
+    },
+    {
+     "text": "12% increased Quantity of Fish Caught",
+     "optional": false
+    },
+    {
+     "text": "Glows while in an Area containing a Unique Fish",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Otherworldly Lure",
+     "optional": false
+    }
+   ],
+   "flavourText": "He cast far into the ocean\nAnd tore out her heart.",
+   "itemType": "Fishing Rod",
+   "chaosValue": 40360,
+   "exaltedValue": 77615,
+   "divineValue": 333.0,
+   "count": 1,
+   "detailsId": "foulborn-reefbane-otherworldly-lure-fishing-rod",
+   "listingCount": 1
+  },
+  {
+   "id": 129546,
+   "name": "The Golden Charlatan",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0ZhaXRoc3RlYWxlciIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/18f49b0446/Faithstealer.png",
+   "levelRequired": 65,
+   "baseType": "Lion Sword",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+50 to Strength and Dexterity",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+200 Intelligence Requirement",
+     "optional": false
+    },
+    {
+     "text": "(201-299)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(10-16)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(104-200)% increased Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Critical Strikes with this Weapon do not deal extra Damage",
+     "optional": false
+    },
+    {
+     "text": "Gain a random Shrine Buff for 30 seconds when you Kill a Rare or Unique Enemy",
+     "optional": false
+    },
+    {
+     "text": "+1 to maximum Mana per 2 Intelligence",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "\"He speaks, he leads, he stands tall...\nyet, what has he truly done, save\nspill our blood in pursuit of power?\"",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 8,
+   "detailsId": "the-golden-charlatan-lion-sword",
+   "listingCount": 8
+  },
+  {
+   "id": 4937,
+   "name": "Voidforge",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1N0YXJmb3JnZSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/86b81685e1/Starforge.png",
+   "levelRequired": 67,
+   "baseType": "Infernal Sword",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 30.71,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     30.71
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "30% increased Elemental Damage with Attack Skills",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(5-8)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(90-100) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Your Elemental Damage can Shock",
+     "optional": false
+    },
+    {
+     "text": "Gain 700% of Weapon Physical Damage as Extra Damage of a random Element",
+     "optional": false
+    },
+    {
+     "text": "20% increased Area of Effect for Attacks",
+     "optional": false
+    },
+    {
+     "text": "Deal no Non-Elemental Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "A weapon born of nothingness,\ncan only create more nothingness.",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 3394,
+   "exaltedValue": 6526,
+   "divineValue": 28.0,
+   "count": 6,
+   "detailsId": "voidforge-infernal-sword",
+   "listingCount": 6
+  },
+  {
+   "id": 172752,
+   "name": "The Covetous Dark",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9FeWV0aGllZl9UaWVyMDAiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/72bd202fa4/Eyethief_Tier00.png",
+   "levelRequired": 64,
+   "baseType": "Eye Gouger",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "Grants 50 Life per Enemy Hit",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(90-130)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds (32-45) to (55-62) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "Skills fire an additional Projectile",
+     "optional": true
+    },
+    {
+     "text": "Blind Enemies on Hit",
+     "optional": false
+    },
+    {
+     "text": "15% increased Area of Effect",
+     "optional": true
+    },
+    {
+     "text": "Blind you inflict is permanent",
+     "optional": false
+    },
+    {
+     "text": "Poisons you inflict deal Damage 18% Slower",
+     "optional": true
+    },
+    {
+     "text": "Blinding a non-Blinded Pinnacle Atlas Boss with this Weapon will\nsteal a Modifier for this item (2 Modifiers remaining)",
+     "optional": true
+    },
+    {
+     "text": "Gain a random Shrine Buff for 15 seconds when you Blind a\nnon-Blinded Rare or Unique Enemy",
+     "optional": true
+    },
+    {
+     "text": "Inflict an additional Poison on the same Target when\nyou inflict Poison with this weapon",
+     "optional": true
+    },
+    {
+     "text": "Trigger Level 20 Moonfall on Melee Critical Strike",
+     "optional": true
+    },
+    {
+     "text": "Attacks with this Weapon have 30% chance to deal Triple Damage",
+     "optional": true
+    }
+   ],
+   "flavourText": "The Darktongue take trophies from their victims.\nNot to hold, nor to treasure, but to consume.",
+   "itemType": "Claw",
+   "chaosValue": 3054,
+   "exaltedValue": 5874,
+   "divineValue": 25.2,
+   "count": 14,
+   "detailsId": "the-covetous-dark-eye-gouger",
+   "listingCount": 14
+  },
+  {
+   "id": 21664,
+   "name": "Pillar of the Caged God",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvUGlsbGFyb2Z0aGVDYWdlZEdvZCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/0451281624/PillaroftheCagedGod.png",
+   "levelRequired": 13,
+   "baseType": "Iron Staff",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+20% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "1% increased Area of Effect per 20 Intelligence",
+     "optional": false
+    },
+    {
+     "text": "1% increased Attack Speed per 10 Dexterity",
+     "optional": false
+    },
+    {
+     "text": "16% increased Physical Weapon Damage per 10 Strength",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "attack_speed_+%_per_10_dex"
+   ],
+   "flavourText": "Forged to rule the waves and tide\nDestined to serve the monkey's paw\nStrong as a tower of iron\nDeft as the needle doubt",
+   "itemType": "Staff",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "pillar-of-the-caged-god-iron-staff-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 2085,
+   "name": "Essentia Sanguis",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9DbGF3NVVuaXF1ZTIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/8041876a9e/Claw5Unique2.png",
+   "levelRequired": 66,
+   "baseType": "Vaal Claw",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 229.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     229.3
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "2% of Attack Damage Leeched as Life",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds 1 to (650-850) Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "(20-30)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(200-298) to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Energy Shield Leech Effects from Attacks are not removed at Full Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "Maximum Recovery per Energy Shield Leech is Doubled",
+     "optional": false
+    },
+    {
+     "text": "Ghost Reaver",
+     "optional": false
+    }
+   ],
+   "flavourText": "The darkest clouds clashed and coupled,\ngiving birth to four lightning children of hate.",
+   "itemType": "Claw",
+   "chaosValue": 1576,
+   "exaltedValue": 3030,
+   "divineValue": 13.0,
+   "count": 10,
+   "detailsId": "essentia-sanguis-vaal-claw",
+   "listingCount": 10
+  },
+  {
+   "id": 44669,
+   "name": "Replica Iron Commander",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0lyb25Db21tZW5kYW50IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/001ca245e3/IronCommendant.png",
+   "levelRequired": 32,
+   "baseType": "Death Bow",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(31-50)% increased Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (10-12) to (19-24) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(17-20)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(18-20)% increased Totem Life",
+     "optional": false
+    },
+    {
+     "text": "(18-19)% increased Totem Placement speed",
+     "optional": false
+    },
+    {
+     "text": "Shrapnel Ballista has +1 to maximum number of Summoned Totems per 200 Strength",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to 3 Physical Damage to Attacks per 25 Strength",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%"
+   ],
+   "flavourText": "\"Admittedly lacking the finesse of the fabled original,\nPrototype #4 achieved identical results through brute force alone.\"",
+   "itemType": "Bow",
+   "chaosValue": 1224,
+   "exaltedValue": 2354,
+   "divineValue": 10.1,
+   "count": 2,
+   "detailsId": "replica-iron-commander-death-bow-6l",
+   "listingCount": 2
+  },
+  {
+   "id": 120,
+   "name": "Atziri's Disfavour",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9BdHppcmlzRGlzZmF2b3VyIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/1ffab716f8/AtzirisDisfavour.png",
+   "levelRequired": 64,
+   "baseType": "Vaal Axe",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "25% chance to Maim on Hit",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+30% to Quality of Socketed Support Gems",
+     "optional": false
+    },
+    {
+     "text": "Adds (313-329) to (370-390) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(12-16)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "25% chance to cause Bleeding on Hit",
+     "optional": false
+    },
+    {
+     "text": "+1 metres to Weapon Range",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_chance_to_bleed_on_hit_%"
+   ],
+   "flavourText": "\"I do not believe in disguising my disappointment.\"\n- Atziri, Queen of the Vaal",
+   "itemType": "Two Handed Axe",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "atziris-disfavour-vaal-axe",
+   "listingCount": 1
+  },
+  {
+   "id": 714,
+   "name": "Kingmaker",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9BbGV4YXhlYW5kaGVhcnRicmVha2VyIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/fb47351eee/Alexaxeandheartbreaker.png",
+   "levelRequired": 66,
+   "baseType": "Despot Axe",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 134.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     134.3
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(300-360)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(7-12)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(30-40)% increased Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Allies within 3 metres have 30% increased Item Rarity",
+     "optional": false
+    },
+    {
+     "text": "Allies within 3 metres have Culling Strike",
+     "optional": false
+    },
+    {
+     "text": "Insufficient Mana doesn't prevent your Melee Attacks",
+     "optional": false
+    },
+    {
+     "text": "Allies within 3 metres have +50% to Critical Strike Multiplier",
+     "optional": false
+    },
+    {
+     "text": "Allies within 3 metres have +10 Fortification",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "A King and his people are linked together\nlike a soul and a beating heart.\nBoth can be severed by a same edge, \nthen forged anew.",
+   "itemType": "Two Handed Axe",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 10,
+   "detailsId": "kingmaker-despot-axe",
+   "listingCount": 10
+  },
+  {
+   "id": 1360,
+   "name": "Starforge",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1N0YXJmb3JnZSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/86b81685e1/Starforge.png",
+   "levelRequired": 67,
+   "baseType": "Infernal Sword",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "30% increased Global Physical Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(404-450)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(5-8)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(90-100) to maximum Life",
+     "optional": false
+    },
+    {
+     "text": "Your Physical Damage can Shock",
+     "optional": false
+    },
+    {
+     "text": "20% increased Area of Effect for Attacks",
+     "optional": false
+    },
+    {
+     "text": "Deal no Elemental Damage",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_physical_damage_+%",
+    "physical_damage_+%"
+   ],
+   "flavourText": "The end is written into the beginning.",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 8,
+   "detailsId": "starforge-infernal-sword",
+   "listingCount": 8
+  },
+  {
+   "id": 107361,
+   "name": "Rakiata's Dance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1Jha2lhdGFTd29yZCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/ec593eeaa8/RakiataSword.png",
+   "levelRequired": 48,
+   "baseType": "Engraved Greatsword",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "60% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (162-171) to (317-349) Cold Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to (563-597) Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "(15-17)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Treats Enemy Monster Elemental Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "In the shifting reflections of the sea, the truth of the soul can be seen.",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "rakiatas-dance-engraved-greatsword-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 130111,
+   "name": "Foulborn Tulborn",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9UdWxib3JuIiwidyI6MSwiaCI6Mywic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/5656701aa1/Tulborn.png",
+   "levelRequired": 62,
+   "baseType": "Opal Wand",
+   "variant": "Cold Spell Level, Mana Power",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(31-35)% increased Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Cold Exposure you inflict applies an extra -12% to Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "+(20-25) Mana gained on Killing a Frozen Enemy",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "+(2-3) to Level of all Cold Spell Skill Gems",
+     "optional": false
+    },
+    {
+     "text": "Gain a Power Charge after Spending a total of 200 Mana",
+     "optional": false
+    }
+   ],
+   "flavourText": "We remember the stillness.\nThen the great fall.\nThe pain of separation.\nWe return once more.",
+   "itemType": "Wand",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 6,
+   "detailsId": "foulborn-tulborn-cold-spell-level-mana-power-opal-wand",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2254480358",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_3269060224",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 130322,
+   "name": "Foulborn Death's Harp",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0RlYXRoc2hhcnAiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/ca47723a74/Deathsharp.png",
+   "levelRequired": 32,
+   "baseType": "Death Bow",
+   "variant": "Physical as Chaos",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "34% increased Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "10% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+50% to Global Critical Strike Multiplier",
+     "optional": false
+    },
+    {
+     "text": "Bow Attacks fire 2 additional Arrows",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Gain 71% of Physical Damage as Extra Chaos Damage",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%"
+   ],
+   "flavourText": "The mournful music of the strings,\nThe creaking arch, the arrow sings.\nA choking cry, a rattled breath,\nThe Reaper's Song, the Harp of Death.",
+   "itemType": "Bow",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "foulborn-deaths-harp-physical-as-chaos-death-bow-5l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_3319896421",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 128423,
+   "name": "Festering Resentment",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL1ZpcnVsZW5jZSIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/2ac68fe77e/Virulence.png",
+   "levelRequired": 68,
+   "baseType": "Demon Dagger",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(50-55)% increased Global Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Trigger a Socketed Spell when you Block, with a 0.25 second Cooldown",
+     "optional": false
+    },
+    {
+     "text": "+(30-45)% Chance to Block Spell Damage while in Off Hand",
+     "optional": false
+    },
+    {
+     "text": "(100-148)% increased Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "(100-150)% increased Damage with Poison",
+     "optional": false
+    },
+    {
+     "text": "Triggered Spells Poison on Hit",
+     "optional": false
+    },
+    {
+     "text": "All Damage with Triggered Spells can Poison",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "critical_strike_chance_+%"
+   ],
+   "flavourText": "That which we cannot forgive\nharms all those we hold dear.",
+   "itemType": "Dagger",
+   "chaosValue": 1151,
+   "exaltedValue": 2214,
+   "divineValue": 9.5,
+   "count": 8,
+   "detailsId": "festering-resentment-demon-dagger",
+   "listingCount": 8
+  },
+  {
+   "id": 60045,
+   "name": "Atziri's Rule",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvUG9ydGVudE9mQUZhbHNlR29kIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlbGljIjowfV0/242151b462/PortentOfAFalseGod.png",
+   "levelRequired": 68,
+   "baseType": "Judgement Staff",
+   "itemClass": 9,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Grants Level 20 Queen's Demand",
+     "optional": false
+    },
+    {
+     "text": "Queen's Demand can Trigger Level 20 Flames of Judgement",
+     "optional": false
+    },
+    {
+     "text": "Queen's Demand can Trigger Level 20 Storm of Judgement",
+     "optional": false
+    },
+    {
+     "text": "(101-293)% increased Spell Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Cannot be Stunned",
+     "optional": false
+    },
+    {
+     "text": "Damage cannot be Reflected",
+     "optional": false
+    }
+   ],
+   "flavourText": "Bow before her... or suffer the most gruelling death imaginable.",
+   "itemType": "Staff",
+   "chaosValue": 1115,
+   "exaltedValue": 2144,
+   "divineValue": 9.2,
+   "count": 5,
+   "detailsId": "atziris-rule-judgement-staff",
+   "listingCount": 5
+  },
+  {
+   "id": 1335,
+   "name": "Soul Taker",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9BbGV4YXhlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/647bb8bb63/Alexaxe.png",
+   "levelRequired": 59,
+   "baseType": "Siege Axe",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 198.5,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     198.5
+    ]
+   },
+   "explicitModifiers": [
+    {
+     "text": "(141-180)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 30 to 40 Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(25-35)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(20-25)% to Cold Resistance",
+     "optional": false
+    },
+    {
+     "text": "Your Physical Damage can Chill",
+     "optional": false
+    },
+    {
+     "text": "Insufficient Mana doesn't prevent your Melee Attacks",
+     "optional": false
+    },
+    {
+     "text": "Eat (2-4) Souls when you Kill a Rare or Unique Enemy with this Weapon",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "It is too easy for the soul to escape from an open heart.",
+   "itemType": "One Handed Axe",
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 15,
+   "detailsId": "soul-taker-siege-axe",
+   "listingCount": 15
+  },
+  {
+   "id": 19061,
+   "name": "Paradoxica",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9SYXBpZXJzL0Fzc2Fzc2luYXRpb25VbmlxdWUyIiwidyI6MSwiaCI6NCwic2NhbGUiOjF9XQ/b84147fcbd/AssassinationUnique2.png",
+   "levelRequired": 66,
+   "baseType": "Vaal Rapier",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% to Global Critical Strike Multiplier",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(25-28) to Dexterity and Intelligence",
+     "optional": true
+    },
+    {
+     "text": "+(25-28) to Strength and Dexterity",
+     "optional": true
+    },
+    {
+     "text": "+(25-28) to Strength and Intelligence",
+     "optional": true
+    },
+    {
+     "text": "15% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+     "optional": true
+    },
+    {
+     "text": "+28% to Chaos Damage over Time Multiplier",
+     "optional": true
+    },
+    {
+     "text": "(120-139)% increased Physical Damage",
+     "optional": true
+    },
+    {
+     "text": "(18-20)% chance to deal Double Damage while Focused",
+     "optional": true
+    },
+    {
+     "text": "(12-15)% increased Attack Speed while a Rare or Unique Enemy is within 6 metres",
+     "optional": true
+    },
+    {
+     "text": "(18-22)% increased Attack Speed",
+     "optional": true
+    },
+    {
+     "text": "Attacks with this Weapon Penetrate (14-16)% Chaos Resistance",
+     "optional": true
+    },
+    {
+     "text": "+(36-40)% Critical Strike Multiplier while a Rare or Unique Enemy is within 6 metres",
+     "optional": true
+    },
+    {
+     "text": "Attacks with this Weapon Penetrate (14-16)% Elemental Resistances",
+     "optional": true
+    },
+    {
+     "text": "(5-6)% increased Damage per Frenzy Charge",
+     "optional": true
+    },
+    {
+     "text": "(5-6)% increased Damage per Endurance Charge",
+     "optional": true
+    },
+    {
+     "text": "Minions have 20% increased Attack Speed",
+     "optional": true
+    },
+    {
+     "text": "+(314-343) to Accuracy Rating",
+     "optional": true
+    },
+    {
+     "text": "(28-32)% increased Critical Strike Chance",
+     "optional": true
+    },
+    {
+     "text": "(5-6)% increased Damage per Power Charge",
+     "optional": true
+    },
+    {
+     "text": "(21-25)% chance to cause Bleeding on Hit",
+     "optional": true
+    },
+    {
+     "text": "(21-25)% chance to Impale Enemies on Hit with Attacks",
+     "optional": true
+    },
+    {
+     "text": "Minions have 19% increased Cast Speed",
+     "optional": true
+    },
+    {
+     "text": "(21-25)% chance to Blind Enemies on Hit",
+     "optional": true
+    },
+    {
+     "text": "Attacks with this Weapon deal Double Damage",
+     "optional": false
+    },
+    {
+     "text": "(21-25)% chance to Poison on Hit",
+     "optional": true
+    }
+   ],
+   "flavourText": "What has no siblings but is always a twin?",
+   "itemType": "One Handed Sword",
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 50,
+   "detailsId": "paradoxica-vaal-rapier",
+   "listingCount": 50
+  },
+  {
+   "id": 130120,
+   "name": "Foulborn United in Dream",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0V0ZXJuYWxTbGVlcDIiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/1ef923f173/EternalSleep2.png",
+   "levelRequired": 69,
+   "baseType": "Cutlass",
+   "variant": "Minion Unholy, Minion Quality",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "40% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Grants Level 25 Envy",
+     "optional": false
+    },
+    {
+     "text": "Minions have 60% chance to Poison Enemies on Hit",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Minions have 25% chance to gain Unholy Might for 4 seconds on Kill",
+     "optional": false
+    },
+    {
+     "text": "+(26-30)% to Quality of all Minion Skill Gems",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "minion_chance_to_gain_unholy_might_on_kill_for_4_seconds_%"
+   ],
+   "flavourText": "They grow fat and ripe in slumber.\nTo be fed upon when he wakes.",
+   "itemType": "One Handed Sword",
+   "chaosValue": 1079,
+   "exaltedValue": 2074,
+   "divineValue": 8.9,
+   "count": 2,
+   "detailsId": "foulborn-united-in-dream-minion-unholy-minion-quality-cutlass",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_3131367308",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_1723333214",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 160,
+   "name": "Bino's Kitchen Knife",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jpbm9zS2l0Y2hlbktuaWZlIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/499d39d615/BinosKitchenKnife.png",
+   "levelRequired": 65,
+   "baseType": "Slaughter Knife",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 129.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     129.6
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(40-45)% increased Global Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (140-155) to (210-235) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(40-50)% increased Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "+(15-25)% to Global Critical Strike Multiplier",
+     "optional": false
+    },
+    {
+     "text": "+(17-29)% to Chaos Resistance",
+     "optional": false
+    },
+    {
+     "text": "On Killing a Poisoned Enemy, Enemies within 3 metres are Poisoned, and you and\nAllies Regenerate 400 Life per second for the Poison's duration if within 3 metres",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "critical_strike_chance_+%",
+    "local_critical_strike_chance_+%"
+   ],
+   "flavourText": "Calling it poison would imply\nthat it was even edible.",
+   "itemType": "Dagger",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 20,
+   "detailsId": "binos-kitchen-knife-slaughter-knife",
+   "listingCount": 20
+  },
+  {
+   "id": 25769,
+   "name": "The Saviour",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL01pcmFnZUJsYWRlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/c84975781c/MirageBlade.png",
+   "levelRequired": 62,
+   "baseType": "Legion Sword",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "40% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Triggers Level 20 Reflection when Equipped",
+     "optional": false
+    },
+    {
+     "text": "(130-149)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds (16-22) to (40-45) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(8-12)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(8-12)% increased Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "On the mirrored edge of infinity,\none man sinks forever into darkness,\none man rises into light.\nBut which one am I?",
+   "itemType": "One Handed Sword",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 6,
+   "detailsId": "the-saviour-legion-sword",
+   "listingCount": 6
+  },
+  {
+   "id": 107258,
+   "name": "Rakiata's Dance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1Jha2lhdGFTd29yZCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/ec593eeaa8/RakiataSword.png",
+   "levelRequired": 48,
+   "baseType": "Engraved Greatsword",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "60% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (151-190) to (303-348) Cold Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to (550-597) Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "(15-18)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Treats Enemy Monster Elemental Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "In the shifting reflections of the sea, the truth of the soul can be seen.",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 1,
+   "detailsId": "rakiatas-dance-engraved-greatsword-5l",
+   "listingCount": 1
+  },
+  {
+   "id": 130097,
+   "name": "Foulborn Quill Rain",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0JvdzJ1bmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/0962feb029/Bow2unique.png",
+   "levelRequired": 5,
+   "baseType": "Short Bow",
+   "variant": "Area, Mana Bow",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "+(11-18) to Dexterity",
+     "optional": false
+    },
+    {
+     "text": "100% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "100% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(35-41) to Accuracy Rating",
+     "optional": false
+    },
+    {
+     "text": "30% less Damage",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "(42-57)% increased Area of Effect",
+     "optional": false
+    },
+    {
+     "text": "Insufficient Mana doesn't prevent your Bow Attacks",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_dexterity",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "\"The rain of a thousand quills that whittle\npresent into past, life into death.\"\n- Rigwald of the Ezomytes",
+   "itemType": "Bow",
+   "chaosValue": 848.4,
+   "exaltedValue": 1632,
+   "divineValue": 7.0,
+   "count": 3,
+   "detailsId": "foulborn-quill-rain-area-mana-bow-short-bow",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_280731498",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_2564976564",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 45700,
+   "name": "The Fulcrum",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvRWxlbWVudGFsSGFybW9ueSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/912f60acd7/ElementalHarmony.png",
+   "levelRequired": 60,
+   "baseType": "Ezomyte Staff",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(151-165)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(11-43)% of Physical Damage Converted to Fire Damage",
+     "optional": false
+    },
+    {
+     "text": "(39-49)% of Physical Damage Converted to Cold Damage",
+     "optional": false
+    },
+    {
+     "text": "(1-35)% of Physical Damage Converted to Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "Elemental Ailments you inflict are Reflected to you",
+     "optional": false
+    },
+    {
+     "text": "Elemental Damage with Hits is Lucky while you are Shocked",
+     "optional": false
+    },
+    {
+     "text": "Damage Penetrates 9% Elemental Resistances while you are Chilled",
+     "optional": false
+    },
+    {
+     "text": "Gain 35% of Physical Damage as Extra Damage of a random Element while you are Ignited",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "To stand at the confluence of the elements,\nthe master must achieve perfect balance.",
+   "itemType": "Staff",
+   "chaosValue": 775.7,
+   "exaltedValue": 1492,
+   "divineValue": 6.4,
+   "count": 2,
+   "detailsId": "the-fulcrum-ezomyte-staff-6l",
+   "listingCount": 2
+  },
+  {
+   "id": 107035,
+   "name": "Rakiata's Dance",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1Jha2lhdGFTd29yZCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/ec593eeaa8/RakiataSword.png",
+   "levelRequired": 48,
+   "baseType": "Engraved Greatsword",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 209.6,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     209.6
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "60% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (150-200) to (300-350) Cold Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to (550-600) Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "(15-20)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Treats Enemy Monster Elemental Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "In the shifting reflections of the sea, the truth of the soul can be seen.",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 20,
+   "detailsId": "rakiatas-dance-engraved-greatsword",
+   "listingCount": 20
+  },
+  {
+   "id": 130008,
+   "name": "Foulborn Uul-Netol's Kiss",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9VdWxOZXRvbHNLaXNzIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/1b5f279dbd/UulNetolsKiss.png",
+   "levelRequired": 64,
+   "baseType": "Vaal Axe",
+   "variant": "Cooldown",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "25% chance to Maim on Hit",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(233-268)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "15% reduced Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Curse Enemies with Vulnerability on Hit",
+     "optional": false
+    },
+    {
+     "text": "Exerted Attacks Knock Enemies Back on Hit",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "500% increased Warcry Cooldown Recovery Rate",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "curse_on_hit_level_10_vulnerability_%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "We feel the Mother's love\nand beg to return to her womb.",
+   "itemType": "Two Handed Axe",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 5,
+   "detailsId": "foulborn-uul-netols-kiss-cooldown-vaal-axe-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_4159248054",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 130312,
+   "name": "Foulborn Dreamfeather",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0RyZWFtZmVhdGhlciIsInciOjIsImgiOjMsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/aef5224cf8/Dreamfeather.png",
+   "levelRequired": 66,
+   "baseType": "Eternal Sword",
+   "variant": "Accuracy Attack Speed",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 87.54,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     87.54
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+475 to Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(20-25)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "+(180-200) to Evasion Rating",
+     "optional": false
+    },
+    {
+     "text": "3% increased Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "+(280-300) to Accuracy Rating",
+     "optional": false
+    },
+    {
+     "text": "1% increased Attack Damage per 450 Evasion Rating",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "1% increased Attack Speed per 150 Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "flavourText": "She dances a dance beneath the shade,\nThe twilight shroud her only blade,\nWho now hears her feathersteps flowing?\nBeneath the stars, the moondrops glowing.",
+   "itemType": "One Handed Sword",
+   "chaosValue": 727.2,
+   "exaltedValue": 1398,
+   "divineValue": 6.0,
+   "count": 21,
+   "detailsId": "foulborn-dreamfeather-accuracy-attack-speed-eternal-sword",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_2937694716",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 21
+  },
+  {
+   "id": 130086,
+   "name": "Foulborn Hand of Thought and Motion",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9UaG91Z2h0TW90aW9uMSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/8bc9acabb1/ThoughtMotion1.png",
+   "levelRequired": 68,
+   "baseType": "Imperial Claw",
+   "variant": "Strength, Int Accuracy",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Grants 46 Life per Enemy Hit",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(9-12)% increased Dexterity",
+     "optional": false
+    },
+    {
+     "text": "(10-12)% increased Intelligence",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to 12 Lightning Damage to Attacks with this Weapon per 10 Dexterity",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "(9-11)% increased Strength",
+     "optional": false
+    },
+    {
+     "text": "3% increased Accuracy Rating per 25 Intelligence",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "recover_%_maximum_life_on_kill"
+   ],
+   "flavourText": "She carries us and nurtures us\nuntil we must feed upon each other.",
+   "itemType": "Claw",
+   "chaosValue": 678.7,
+   "exaltedValue": 1305,
+   "divineValue": 5.6,
+   "count": 3,
+   "detailsId": "foulborn-hand-of-thought-and-motion-strength-int-accuracy-imperial-claw",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_734614379",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_4106889136",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 120845,
+   "name": "The Living Blade",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0dyZWVuZXllc1N3b3JkIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/f9c9d0d265/GreeneyesSword.png",
+   "levelRequired": 61,
+   "baseType": "Ezomyte Blade",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% to Global Critical Strike Multiplier",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(114-137)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(26-34)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Cannot be Poisoned",
+     "optional": false
+    },
+    {
+     "text": "You can have 2 additional Tinctures active",
+     "optional": false
+    },
+    {
+     "text": "10% chance to remove 1 Mana Burn on Kill",
+     "optional": false
+    }
+   ],
+   "flavourText": "Green-cloaked travelers emerged from the mists, planted a tree,\nand named it Lorrata. Its strongest root became a weapon...",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 654.5,
+   "exaltedValue": 1259,
+   "divineValue": 5.4,
+   "count": 6,
+   "detailsId": "the-living-blade-ezomyte-blade",
+   "listingCount": 6
+  },
+  {
+   "id": 172789,
+   "name": "The Sword of Ages",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL1N1cHBvcnRlcjJIV2VhcG9uIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/0269b2f817/Supporter2HWeapon.png",
+   "levelRequired": 70,
+   "baseType": "Exquisite Blade",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+50% to Global Critical Strike Multiplier",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Trigger level 20 Temporal Mirage on using a Movement Attack",
+     "optional": false
+    },
+    {
+     "text": "+(2-4) to Level of all Movement Skill Gems",
+     "optional": false
+    },
+    {
+     "text": "(269-300)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(12-23)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "(112-180)% increased Damage with Movement Skills",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "\"Be this a Maraketh blade, or a Faridun one?\nI contend it is both and neither. It is the wielder\nwho stirs its bloodlust, who imbues it with a hatred\nfor that which they call 'other'.\"",
+   "itemType": "Two Handed Sword",
+   "chaosValue": 630.2,
+   "exaltedValue": 1212,
+   "divineValue": 5.2,
+   "count": 2,
+   "detailsId": "the-sword-of-ages-exquisite-blade-6l",
+   "listingCount": 2
+  },
+  {
+   "id": 433,
+   "name": "Doomfletch",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Rvb21GbGV0Y2giLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/a284f1cdab/DoomFletch.png",
+   "levelRequired": 28,
+   "baseType": "Royal Bow",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(20-23)% increased Elemental Damage with Attack Skills",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Adds (12-15) to (23-24) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(12-14)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "60% increased Mana Regeneration Rate",
+     "optional": false
+    },
+    {
+     "text": "Gain 100% of Weapon Physical Damage as Extra Damage of each Element",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"Toasted or frozen\nOr twitching in the light\nI'm not fussy\nAnd neither is Death.\"\n- Koralus Doomfletch",
+   "itemType": "Bow",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 1,
+   "detailsId": "doomfletch-royal-bow-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 60333,
+   "name": "Cane of Kulemak",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQ2F0YXJpbmFTdGFmZiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWxpYyI6Nn1d/12736798d9/CatarinaStaff.png",
+   "levelRequired": 68,
+   "baseType": "Serpentine Staff",
+   "links": 6,
+   "itemClass": 10,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+22% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "61% increased Unveiled Modifier magnitudes",
+     "optional": false
+    },
+    {
+     "text": "+3 to Level of Socketed Support Gems",
+     "optional": false
+    },
+    {
+     "text": "+12% to Quality of Socketed Support Gems",
+     "optional": false
+    },
+    {
+     "text": "178% increased Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "+75% to Chaos Damage over Time Multiplier",
+     "optional": false
+    },
+    {
+     "text": "Gain 16% of Non-Chaos Damage as extra Chaos Damage",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "local_attacks_impale_on_hit_%_chance",
+    "local_chance_to_bleed_on_hit_%",
+    "local_chance_to_blind_on_hit_%",
+    "local_critical_strike_chance_+%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "Stolen power is still power.",
+   "itemType": "Staff",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 1,
+   "detailsId": "cane-of-kulemak-serpentine-staff-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 103927,
+   "name": "Relic of the Pact",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9JcG9jaG90bFdhbmQiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MX1d/015c140e10/IpochotlWand.png",
+   "levelRequired": 30,
+   "baseType": "Sage Wand",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(17-21)% increased Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Grants Level 1 Blood Sacrament",
+     "optional": false
+    },
+    {
+     "text": "Your Critical Strike Chance is Lucky while on Low Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Crush your enemies with your essence, so that you may drink of theirs.",
+   "itemType": "Wand",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 13,
+   "detailsId": "relic-of-the-pact-sage-wand",
+   "listingCount": 13
+  },
+  {
+   "id": 128879,
+   "name": "Jiquani's Potential",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmF0dGVyeW9mWWl4YXZpbSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/fe2ff82537/BatteryofYixavim.png",
+   "levelRequired": 66,
+   "baseType": "Imperial Staff",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(2-7)% increased Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(5-13)% increased maximum Life",
+     "optional": true
+    },
+    {
+     "text": "16% reduced maximum Life",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Spell Skill Gems",
+     "optional": true
+    },
+    {
+     "text": "31% increased Cost of Skills",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to (24-27) Lightning Damage to Spells per 10 Intelligence",
+     "optional": false
+    },
+    {
+     "text": "Blood Magic",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_spell_block_%"
+   ],
+   "flavourText": "\"I have risked everything. My position, my ambition, my\nvery life. There has to be a way to save our people. If we\nmust, let us tear apart the very foundations of reality!\"",
+   "itemType": "Staff",
+   "chaosValue": 606.0,
+   "exaltedValue": 1165,
+   "divineValue": 5.0,
+   "count": 1,
+   "detailsId": "jiquanis-potential-imperial-staff-5l",
+   "listingCount": 1
+  },
+  {
+   "id": 42726,
+   "name": "The Yielding Mortality",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvSGFyYmluZ2VyU3RhZmZVcGdyYWRlZCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/76cf7c8cb7/HarbingerStaffUpgraded.png",
+   "levelRequired": 66,
+   "baseType": "Imperial Staff",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 1 Chance to Bleed Support",
+     "optional": false
+    },
+    {
+     "text": "Grants Summon Greater Harbinger of Brutality",
+     "optional": false
+    },
+    {
+     "text": "+5% Chance to Block Attack Damage while wielding a Staff",
+     "optional": false
+    },
+    {
+     "text": "+(60-80)% to Damage over Time Multiplier for Bleeding from Critical Strikes",
+     "optional": false
+    },
+    {
+     "text": "Adds (225-265) to (315-385) Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(30-40)% increased Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_spell_block_%",
+    "local_critical_strike_chance_+%",
+    "staff_block_%"
+   ],
+   "flavourText": "<<HBGAa>><<HBG01>><<HBGC04>><<HBG02>><<HBGC06>>\n<<HBGAa>><<HBG01>><<HBGAs>><<HBG02>><<HBGC06>>\n<<HBGC011>><<HBGAa>><<HBG04>><<HBGC08>><<HBGAa>>",
+   "itemType": "Staff",
+   "chaosValue": 486.0,
+   "exaltedValue": 934.6,
+   "divineValue": 4.01,
+   "count": 10,
+   "detailsId": "the-yielding-mortality-imperial-staff-6l",
+   "listingCount": 10
+  },
+  {
+   "id": 955,
+   "name": "Pledge of Hands",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvUGxlZGdlb2ZIYW5kcyIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/1da7239060/PledgeofHands.png",
+   "levelRequired": 68,
+   "baseType": "Judgement Staff",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": -42.12,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -42.12
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Socketed Gems are Supported by Level 1 Greater Spell Echo Support",
+     "optional": false
+    },
+    {
+     "text": "(120-160)% increased Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "(53-100)% increased maximum Mana",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%"
+   ],
+   "flavourText": "\"To shake a hand is to double your power.\"\n- Jaetai, Queen's Advisor",
+   "itemType": "Staff",
+   "chaosValue": 484.8,
+   "exaltedValue": 932.3,
+   "divineValue": 4.0,
+   "count": 23,
+   "detailsId": "pledge-of-hands-judgement-staff",
+   "listingCount": 23
+  },
+  {
+   "id": 1999,
+   "name": "Ngamahu's Flame",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvUmlyaVRlTmdhbWFodSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/55c2a170af/RiriTeNgamahu.png",
+   "levelRequired": 55,
+   "baseType": "Abyssal Axe",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "explicitModifiers": [
+    {
+     "text": "20% chance to Trigger Level 16 Molten Burst on Melee Hit",
+     "optional": false
+    },
+    {
+     "text": "(181-185)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(10-11)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "60% of Physical Damage Converted to Fire Damage",
+     "optional": false
+    },
+    {
+     "text": "Damage Penetrates 20% Fire Resistance",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "\"The Karui savages claim the weapon was forged by their fire god.\nI'm rather inclined to believe them.\"\n- Fairgraves, Renowned Explorer",
+   "itemType": "Two Handed Axe",
+   "chaosValue": 484.8,
+   "exaltedValue": 932.3,
+   "divineValue": 4.0,
+   "count": 1,
+   "detailsId": "ngamahus-flame-abyssal-axe-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 101756,
+   "name": "The Winds of Fate",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQW53ZW5zU3RhZmYiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/e26a5d3c65/AnwensStaff.png",
+   "levelRequired": 55,
+   "baseType": "Foul Staff",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+22% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "768% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "+126% to Global Critical Strike Multiplier",
+     "optional": false
+    },
+    {
+     "text": "75% of Physical Damage converted to a random Element",
+     "optional": false
+    },
+    {
+     "text": "25% of Physical Damage Converted to Chaos Damage",
+     "optional": false
+    },
+    {
+     "text": "Maximum Critical Strike Chance is 50%",
+     "optional": false
+    },
+    {
+     "text": "Non-Critical Strikes deal no Damage",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "Life... Death...\nThe whim of the cosmos.",
+   "itemType": "Staff",
+   "chaosValue": 484.8,
+   "exaltedValue": 932.3,
+   "divineValue": 4.0,
+   "count": 1,
+   "detailsId": "the-winds-of-fate-foul-staff-5l",
+   "listingCount": 1
+  },
+  {
+   "id": 45363,
+   "name": "Replica Duskdawn",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU29sYXJpc0x1bmFyaXNTdGFmZiIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/e5e9df18a4/SolarisLunarisStaff.png",
+   "levelRequired": 64,
+   "baseType": "Maelström Staff",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(20-30)% Chance to Block Attack Damage while wielding a Staff",
+     "optional": false
+    },
+    {
+     "text": "(40-50)% increased Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Gain (10-20)% of Elemental Damage as Extra Chaos Damage",
+     "optional": false
+    },
+    {
+     "text": "+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage",
+     "optional": false
+    },
+    {
+     "text": "+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently",
+     "optional": false
+    },
+    {
+     "text": "(121-150)% increased Elemental Damage if you've dealt a Critical Strike Recently",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "local_critical_strike_chance_+%",
+    "staff_block_%"
+   ],
+   "flavourText": "\"Lab Two suffered significant structural damage in the process of creating\nPrototype #77. It is, however, the closest we've come to perfection.\"",
+   "itemType": "Staff",
+   "chaosValue": 472.7,
+   "exaltedValue": 909.0,
+   "divineValue": 3.9,
+   "count": 2,
+   "detailsId": "replica-duskdawn-maelstrom-staff",
+   "listingCount": 2
+  },
+  {
+   "id": 167537,
+   "name": "Spinesnatch",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9TcGluZXNuYXRjaCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/4f555f0c1b/Spinesnatch.png",
+   "levelRequired": 70,
+   "baseType": "Fleshripper",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "50% increased Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Has 6 Abyssal Sockets",
+     "optional": false
+    },
+    {
+     "text": "(25-50)% increased Physical Damage per socketed Murderous Eye Jewel",
+     "optional": false
+    },
+    {
+     "text": "(8-16)% increased Attack Speed per socketed Searching Eye Jewel",
+     "optional": false
+    },
+    {
+     "text": "(21-39)% increased Critical Strike Chance per socketed Hypnotic Eye Jewel",
+     "optional": false
+    },
+    {
+     "text": "Minions have (23-40)% chance to Impale on Attack Hit per socketed Ghastly Eye Jewel",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%"
+   ],
+   "flavourText": "\"Not all the Abyssals serve the Lich Lords.\nSome serve themselves, living off stolen\nflesh and bone from those they... eat.\"",
+   "itemType": "Two Handed Axe",
+   "chaosValue": 400.0,
+   "exaltedValue": 769.2,
+   "divineValue": 3.3,
+   "count": 6,
+   "detailsId": "spinesnatch-fleshripper",
+   "listingCount": 6
+  },
+  {
+   "id": 45760,
+   "name": "The Fulcrum",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvRWxlbWVudGFsSGFybW9ueSIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/912f60acd7/ElementalHarmony.png",
+   "levelRequired": 60,
+   "baseType": "Ezomyte Staff",
+   "links": 5,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(146-169)% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "(3-21)% of Physical Damage Converted to Fire Damage",
+     "optional": false
+    },
+    {
+     "text": "(2-46)% of Physical Damage Converted to Cold Damage",
+     "optional": false
+    },
+    {
+     "text": "(21-43)% of Physical Damage Converted to Lightning Damage",
+     "optional": false
+    },
+    {
+     "text": "Elemental Ailments you inflict are Reflected to you",
+     "optional": false
+    },
+    {
+     "text": "Elemental Damage with Hits is Lucky while you are Shocked",
+     "optional": false
+    },
+    {
+     "text": "Damage Penetrates (8-10)% Elemental Resistances while you are Chilled",
+     "optional": false
+    },
+    {
+     "text": "Gain (31-37)% of Physical Damage as Extra Damage of a random Element while you are Ignited",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "To stand at the confluence of the elements,\nthe master must achieve perfect balance.",
+   "itemType": "Staff",
+   "chaosValue": 375.7,
+   "exaltedValue": 722.5,
+   "divineValue": 3.1,
+   "count": 2,
+   "detailsId": "the-fulcrum-ezomyte-staff-5l",
+   "listingCount": 2
+  },
+  {
+   "id": 423,
+   "name": "Divinarius",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0RhZ2dlcjd1bmlxdWUiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MX1d/3deec3773b/Dagger7unique.png",
+   "levelRequired": 66,
+   "baseType": "Imperial Skean",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 132.2,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     132.2
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(40-45)% increased Global Critical Strike Chance",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(150-200)% increased Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "Gain (100-200) Life per Enemy Killed",
+     "optional": false
+    },
+    {
+     "text": "Gain (50-100) Mana per Enemy Killed",
+     "optional": false
+    },
+    {
+     "text": "30% increased Area of Effect",
+     "optional": false
+    },
+    {
+     "text": "(200-250)% increased Critical Strike Chance for Spells if you've Killed Recently",
+     "optional": false
+    },
+    {
+     "text": "+(60-100)% to Critical Strike Multiplier for Spells if you haven't Killed Recently",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "critical_strike_chance_+%"
+   ],
+   "flavourText": "Divine intervention feels better\nwhen you do it yourself.",
+   "itemType": "Dagger",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 18,
+   "detailsId": "divinarius-imperial-skean",
+   "listingCount": 18
+  },
+  {
+   "id": 1899,
+   "name": "Xirgil's Crank",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU3RhZmY3dW5pcXVlIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/2437d7498a/Staff7unique.png",
+   "levelRequired": 28,
+   "baseType": "Coiled Staff",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+20% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+15% Chance to Block Attack Damage while wielding a Staff",
+     "optional": false
+    },
+    {
+     "text": "(60-75)% increased Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "+(88-150) to maximum Energy Shield",
+     "optional": false
+    },
+    {
+     "text": "+1 to Level of all Spell Skill Gems",
+     "optional": false
+    },
+    {
+     "text": "Reflects 1 to 150 Lightning Damage to Melee Attackers",
+     "optional": false
+    },
+    {
+     "text": "(27-34)% chance for Energy Shield Recharge to start when you Block",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "staff_block_%"
+   ],
+   "flavourText": "\"Since one with knowledge of machines\nmight be able to bring the labyrinth to a standstill, \nIzaro had us place many boobytrapped decoys.\nBut I know which switch brings the monster down.\"\n- Xirgil, Trapbuilder's final words.",
+   "itemType": "Staff",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 1,
+   "detailsId": "xirgils-crank-coiled-staff-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 130071,
+   "name": "Foulborn Hand of Wisdom and Action",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9DbGF3cy9UaG91Z2h0TW90aW9uMiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/00b9639bca/ThoughtMotion2.png",
+   "levelRequired": 68,
+   "baseType": "Imperial Claw",
+   "variant": "Strength, Dex Multi",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "Grants 46 Life per Enemy Hit",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(8-11)% increased Dexterity",
+     "optional": false
+    },
+    {
+     "text": "(8-11)% increased Intelligence",
+     "optional": false
+    },
+    {
+     "text": "Adds 1 to 12 Lightning Damage to Attacks with this Weapon per 10 Intelligence",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "(8-12)% increased Strength",
+     "optional": false
+    },
+    {
+     "text": "+3% to Critical Strike Multiplier per 25 Dexterity",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "attack_speed_+%_per_25_dex"
+   ],
+   "flavourText": "She thinks and we act.\nShe acts and we think.\nFragments of the whole that washes clean the skies.",
+   "itemType": "Claw",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 5,
+   "detailsId": "foulborn-hand-of-wisdom-and-action-strength-dex-multi-imperial-claw",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_734614379",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_2846122155",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 130136,
+   "name": "Foulborn Jorrhast's Blacksteel",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvSm9ycmhhc3RzQmxhY2tzdGVlbCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/4c1dbe7235/JorrhastsBlacksteel.png",
+   "levelRequired": 44,
+   "baseType": "Steelhead",
+   "variant": "Double Weapons, Minion Hit",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "45% increased Stun Duration on Enemies",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "25% chance to Trigger Level 20 Animate Weapon on Kill",
+     "optional": false
+    },
+    {
+     "text": "171% increased Physical Damage",
+     "optional": false
+    },
+    {
+     "text": "12% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "30% less Animate Weapon Duration",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "Maximum number of Animated Weapons is Doubled",
+     "optional": false
+    },
+    {
+     "text": "Minions deal 57% increased Damage if you've Hit Recently",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_physical_damage_+%"
+   ],
+   "flavourText": "His flesh had long turned to dust,\nbut his vengeance lived on\nin every scrap of iron he touched.",
+   "itemType": "Two Handed Mace",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 1,
+   "detailsId": "foulborn-jorrhasts-blacksteel-double-weapons-minion-hit-steelhead-6l",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_737980235",
+     "min": 0,
+     "max": 0
+    },
+    {
+     "mod": "explicit.stat_2337295272",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 130321,
+   "name": "Foulborn Void Battery",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Wb2lkQmF0dGVyeSIsInciOjEsImgiOjMsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/2e8e4502f5/VoidBattery.png",
+   "levelRequired": 68,
+   "baseType": "Prophecy Wand",
+   "variant": "Power AoE",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(36-40)% increased Spell Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "50% reduced Spell Damage",
+     "optional": false
+    },
+    {
+     "text": "(10-20)% increased Cast Speed",
+     "optional": false
+    },
+    {
+     "text": "+(100-120) to maximum Mana",
+     "optional": false
+    },
+    {
+     "text": "+1 to Maximum Power Charges",
+     "optional": false
+    },
+    {
+     "text": "(10-15)% increased Spell Damage per Power Charge",
+     "optional": false
+    }
+   ],
+   "mutatedModifiers": [
+    {
+     "text": "3% increased Area of Effect per Power Charge",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"The trick is to give nothingness,\nand to receive everything in return.\"\n- Inquisitor Maligaro",
+   "itemType": "Wand",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 10,
+   "detailsId": "foulborn-void-battery-power-aoe-prophecy-wand",
+   "tradeInfo": [
+    {
+     "mod": "explicit.stat_3094501804",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 10
+  },
+  {
+   "id": 140197,
+   "name": "The Flame of Hope",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL1Jlc2VudG1lbnQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/54933b3794/Resentment.png",
+   "levelRequired": 71,
+   "baseType": "Maraketh Bow",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "10% increased Movement Speed",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "107% increased Fire Damage",
+     "optional": false
+    },
+    {
+     "text": "Adds 191 to 339 Fire Damage",
+     "optional": false
+    },
+    {
+     "text": "16% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Inflict Fire Exposure on Hit against Enemies with\n5 Cinderflame, applying -25% to Fire Resistance",
+     "optional": false
+    },
+    {
+     "text": "Trigger Level 20 Cinders when Equipped",
+     "optional": false
+    }
+   ],
+   "flavourText": "\"So long as a single flame flickers, our akhara lives.\nAnd when there is nothing left to give to the fire,\nwe shall burn the enemy for warmth!\"\n- Varashta, the Winter Sekhema",
+   "itemType": "Bow",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 1,
+   "detailsId": "the-flame-of-hope-maraketh-bow-6l",
+   "listingCount": 1
+  },
+  {
+   "id": 167514,
+   "name": "Replica Maata's Teaching",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9NYWF0YVNjZXB0cmUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/27dd9da5a6/MaataSceptre.png",
+   "levelRequired": 56,
+   "baseType": "Karui Sceptre",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 37.96,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     37.96
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "26% increased Elemental Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(30-40) to Intelligence",
+     "optional": false
+    },
+    {
+     "text": "(8-16)% increased Attack Speed",
+     "optional": false
+    },
+    {
+     "text": "Minions have (15-30)% increased Movement Speed",
+     "optional": false
+    },
+    {
+     "text": "Non-Spectre Minions' Base Attack time is equal to\nthe Attack time of your Main Hand Weapon",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_intelligence"
+   ],
+   "flavourText": "\"And so it begins. Someone,\nsomewhere, is trying again...\nseems mankind never learns.\"",
+   "itemType": "One Handed Mace",
+   "chaosValue": 363.6,
+   "exaltedValue": 699.2,
+   "divineValue": 3.0,
+   "count": 15,
+   "detailsId": "replica-maatas-teaching-karui-sceptre",
+   "listingCount": 15
+  },
+  {
+   "id": 23105,
+   "name": "Nebulis",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9TY2VwdHJlT2ZNZW1vcmllcyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJzeW50aGVzaXNlZCI6dHJ1ZX1d/42c37f31d6/SceptreOfMemories.png",
+   "levelRequired": 68,
+   "baseType": "Void Sceptre",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": -26.13,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -26.13
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+(3-11)% to Quality of Socketed Fire Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-12)% to Quality of Socketed Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-11)% to Quality of Socketed Chaos Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-11)% to Quality of Socketed Lightning Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-12)% to Quality of Socketed Intelligence Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-11)% to Quality of Socketed Support Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-12)% to Quality of Socketed Cold Gems",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of Socketed Support Gems",
+     "optional": true
+    },
+    {
+     "text": "+(9-42) to Strength",
+     "optional": true
+    },
+    {
+     "text": "+(10-37) to Intelligence",
+     "optional": true
+    },
+    {
+     "text": "+(9-44) to Dexterity",
+     "optional": true
+    },
+    {
+     "text": "+(3-12)% to Quality of Socketed Melee Gems",
+     "optional": true
+    },
+    {
+     "text": "(27-53)% increased Damage",
+     "optional": true
+    },
+    {
+     "text": "+(11-24) to all Attributes",
+     "optional": true
+    },
+    {
+     "text": "+(3-11)% to Quality of Socketed Strength Gems",
+     "optional": true
+    },
+    {
+     "text": "+(3-11)% to Quality of Socketed Dexterity Gems",
+     "optional": true
+    },
+    {
+     "text": "18% increased Freeze Duration on Enemies",
+     "optional": true
+    },
+    {
+     "text": "(8-16)% chance to gain a Frenzy Charge on Kill",
+     "optional": true
+    },
+    {
+     "text": "(27-54)% increased Damage with Bleeding",
+     "optional": true
+    },
+    {
+     "text": "15% increased Shock Duration on Enemies",
+     "optional": true
+    },
+    {
+     "text": "(12-19)% chance to gain a Power Charge on Kill",
+     "optional": true
+    },
+    {
+     "text": "(23-27)% increased Frenzy Charge Duration",
+     "optional": true
+    },
+    {
+     "text": "(30-63)% increased Fire Damage",
+     "optional": true
+    },
+    {
+     "text": "(49-92)% increased Spell Critical Strike Chance",
+     "optional": true
+    },
+    {
+     "text": "(38-74)% increased Attack Damage",
+     "optional": true
+    },
+    {
+     "text": "(28-75)% increased Spell Damage",
+     "optional": true
+    },
+    {
+     "text": "(28-50)% increased Elemental Damage",
+     "optional": true
+    },
+    {
+     "text": "Adds (1-9) to (20-128) Lightning Damage to Spells",
+     "optional": true
+    },
+    {
+     "text": "(45-67)% increased Damage with Vaal Skills",
+     "optional": true
+    },
+    {
+     "text": "(18-74)% increased Global Accuracy Rating",
+     "optional": true
+    },
+    {
+     "text": "+(0.1-0.4) metres to Weapon Range",
+     "optional": true
+    },
+    {
+     "text": "Grants (6-56) Life per Enemy Hit",
+     "optional": true
+    },
+    {
+     "text": "(10-14)% chance to Freeze",
+     "optional": true
+    },
+    {
+     "text": "(8-19)% reduced Enemy Stun Threshold",
+     "optional": true
+    },
+    {
+     "text": "(31-60)% increased Cold Damage",
+     "optional": true
+    },
+    {
+     "text": "(13-30)% increased Armour",
+     "optional": true
+    },
+    {
+     "text": "Adds 1 to (9-11) Lightning Damage to Attacks with this Weapon per 10 Intelligence",
+     "optional": true
+    },
+    {
+     "text": "Adds (1-12) to (3-17) Physical Damage",
+     "optional": true
+    },
+    {
+     "text": "Attacks with this Weapon Penetrate (3-10)% Elemental Resistances",
+     "optional": true
+    },
+    {
+     "text": "(36-55)% increased Global Physical Damage",
+     "optional": true
+    },
+    {
+     "text": "(25-55)% increased Chaos Damage",
+     "optional": true
+    },
+    {
+     "text": "You and Allies within 6 metres deal (11-29)% increased Damage",
+     "optional": true
+    },
+    {
+     "text": "Adds (8-60) to (19-111) Fire Damage",
+     "optional": true
+    },
+    {
+     "text": "(21-52)% increased Physical Damage",
+     "optional": true
+    },
+    {
+     "text": "Adds (5-37) to (9-61) Cold Damage to Spells",
+     "optional": true
+    },
+    {
+     "text": "+(25-63)% to Global Critical Strike Multiplier",
+     "optional": true
+    },
+    {
+     "text": "+(17-64) to maximum Mana",
+     "optional": true
+    },
+    {
+     "text": "Adds (1-3) to (5-7) Fire Damage to Attacks with this Weapon per 10 Strength",
+     "optional": true
+    },
+    {
+     "text": "(13-20)% increased Ignite Duration on Enemies",
+     "optional": true
+    },
+    {
+     "text": "(14-30)% increased Evasion Rating",
+     "optional": true
+    },
+    {
+     "text": "(7-19)% increased maximum Energy Shield",
+     "optional": true
+    },
+    {
+     "text": "(8-32)% increased Critical Strike Chance",
+     "optional": true
+    },
+    {
+     "text": "Adds (6-40) to (12-69) Fire Damage to Spells",
+     "optional": true
+    },
+    {
+     "text": "Minions deal (18-57)% increased Damage",
+     "optional": true
+    },
+    {
+     "text": "Adds (1-10) to (31-145) Lightning Damage",
+     "optional": true
+    },
+    {
+     "text": "(29-61)% increased Mana Regeneration Rate",
+     "optional": true
+    },
+    {
+     "text": "(3-7)% increased Damage per Frenzy Charge",
+     "optional": true
+    },
+    {
+     "text": "(8-24)% increased Cast Speed",
+     "optional": true
+    },
+    {
+     "text": "(0.16-1.03)% of Physical Attack Damage Leeched as Mana",
+     "optional": true
+    },
+    {
+     "text": "(28-49)% increased Damage with Hits and Ailments against Abyssal Monsters",
+     "optional": true
+    },
+    {
+     "text": "Adds (7-54) to (23-101) Chaos Damage",
+     "optional": true
+    },
+    {
+     "text": "Gain (7-8)% of Cold Damage as Extra Chaos Damage",
+     "optional": true
+    },
+    {
+     "text": "(13-16)% increased Power Charge Duration",
+     "optional": true
+    },
+    {
+     "text": "Recover 1% of Mana on Kill",
+     "optional": true
+    },
+    {
+     "text": "(32-65)% increased Lightning Damage",
+     "optional": true
+    },
+    {
+     "text": "(24-47)% increased Burning Damage",
+     "optional": true
+    },
+    {
+     "text": "(19-24)% increased Conductivity Curse Effect",
+     "optional": true
+    },
+    {
+     "text": "Triggered Spells deal (34-56)% increased Spell Damage",
+     "optional": true
+    },
+    {
+     "text": "(18-30)% increased Light Radius",
+     "optional": true
+    },
+    {
+     "text": "Gain 10% of Physical Damage as Extra Chaos Damage",
+     "optional": true
+    },
+    {
+     "text": "Gain (11-28) Life per Enemy Killed",
+     "optional": true
+    },
+    {
+     "text": "+(14-28)% to Cold Damage over Time Multiplier",
+     "optional": true
+    },
+    {
+     "text": "(21-26)% increased Endurance Charge Duration",
+     "optional": true
+    },
+    {
+     "text": "(25-64)% increased Stun Duration on Enemies",
+     "optional": true
+    },
+    {
+     "text": "Regenerate (0.3-0.6)% of Mana per second",
+     "optional": true
+    },
+    {
+     "text": "(6-21)% chance to Intimidate Enemies for 4 seconds on Hit",
+     "optional": true
+    },
+    {
+     "text": "(3-8)% increased Damage per Power Charge",
+     "optional": true
+    },
+    {
+     "text": "(4-16)% increased Attack Speed",
+     "optional": true
+    },
+    {
+     "text": "(0.32-3.3)% of Physical Attack Damage Leeched as Life",
+     "optional": true
+    },
+    {
+     "text": "Adds (5-38) to (12-69) Cold Damage",
+     "optional": true
+    },
+    {
+     "text": "(3-6)% chance to deal Double Damage",
+     "optional": true
+    },
+    {
+     "text": "Spells have a (13-21)% chance to deal Double Damage",
+     "optional": true
+    },
+    {
+     "text": "Gain (8-11)% of Fire Damage as Extra Chaos Damage",
+     "optional": true
+    },
+    {
+     "text": "(25-59)% increased Damage with Poison",
+     "optional": true
+    },
+    {
+     "text": "Gain (5-10) Mana per Enemy Killed",
+     "optional": true
+    },
+    {
+     "text": "(22-28)% increased Flammability Curse Effect",
+     "optional": true
+    },
+    {
+     "text": "13% chance to gain an Endurance Charge on Kill",
+     "optional": true
+    },
+    {
+     "text": "1% increased Spell Damage per 16 Intelligence",
+     "optional": true
+    },
+    {
+     "text": "(10-14)% chance to Shock",
+     "optional": true
+    },
+    {
+     "text": "(3-8)% increased Damage per Endurance Charge",
+     "optional": true
+    },
+    {
+     "text": "(74-90)% increased Attack Damage if Corrupted",
+     "optional": true
+    },
+    {
+     "text": "Enemies you Kill have a (24-32)% chance to Explode, dealing a tenth of their maximum Life as Physical Damage",
+     "optional": true
+    },
+    {
+     "text": "Poisons you inflict deal Damage 36% Faster",
+     "optional": true
+    },
+    {
+     "text": "(20-26)% increased Frostbite Curse Effect",
+     "optional": true
+    },
+    {
+     "text": "Ignites you inflict deal Damage (27-43)% Faster",
+     "optional": true
+    },
+    {
+     "text": "Damage Penetrates (6-8)% Elemental Resistances",
+     "optional": true
+    },
+    {
+     "text": "1% increased Spell Damage per 16 Strength",
+     "optional": true
+    },
+    {
+     "text": "(10-15)% chance to Ignite",
+     "optional": true
+    },
+    {
+     "text": "1% increased Spell Damage per 16 Dexterity",
+     "optional": true
+    },
+    {
+     "text": "Recover 3% of Life on Kill",
+     "optional": true
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(60-120)% increased Implicit Modifier magnitudes",
+     "optional": false
+    },
+    {
+     "text": "(15-20)% increased Cast Speed",
+     "optional": false
+    },
+    {
+     "text": "(6-8)% increased Elemental Damage per 1% Fire, Cold, or Lightning Resistance above 75%",
+     "optional": false
+    }
+   ],
+   "flavourText": "The vastness of the cosmos holds energies beyond comprehension,\nshould one have the fortitude to grasp them.",
+   "itemType": "One Handed Mace",
+   "chaosValue": 360.0,
+   "exaltedValue": 692.3,
+   "divineValue": 2.97,
+   "count": 327,
+   "detailsId": "nebulis-void-sceptre",
+   "listingCount": 327
+  },
+  {
+   "id": 2594,
+   "name": "Oni-Goroshi",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL1RoZUdvZGRlc3NVbmxlYXNoZWQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/37ecd7541b/TheGoddessUnleashed.png",
+   "baseType": "Charan's Sword",
+   "links": 6,
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "40% increased Global Accuracy Rating",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Uses both hand slots",
+     "optional": false
+    },
+    {
+     "text": "(71-89)% increased Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Adds 2 to 3 Physical Damage to Attacks per Level",
+     "optional": false
+    },
+    {
+     "text": "Gain Her Embrace for 3 seconds when you Ignite an Enemy",
+     "optional": false
+    },
+    {
+     "text": "While in Her Embrace, take 0.5% of your total Maximum Life and Energy Shield as Fire Damage per second per Level",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "local_critical_strike_chance_+%"
+   ],
+   "flavourText": "\"Your name is Demon Slayer? Really? Good name for rotgut, that.\"\nShe said: I prefer \"The Goddess Of Swords\". Much more dignified. And accurate.\n\"Demon Slayer The Cheap And Nasty it is then. Burns going down, burns coming up?\"\nShe said: Every single time, Charan. And still...you'll bathe me, and you'll drink my love. Until you can't.",
+   "itemType": "One Handed Sword",
+   "chaosValue": 350.2,
+   "exaltedValue": 673.4,
+   "divineValue": 2.89,
+   "count": 7,
+   "detailsId": "oni-goroshi-charans-sword-6l",
+   "listingCount": 7
+  },
+  {
+   "id": 1997,
+   "name": "Duskdawn",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU29sYXJpc0x1bmFyaXNTdGFmZiIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/e5e9df18a4/SolarisLunarisStaff.png",
+   "levelRequired": 64,
+   "baseType": "Maelström Staff",
+   "itemClass": 3,
+   "sparkLine": {
+    "totalChange": 311.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     311.1
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+25% Chance to Block Attack Damage",
+     "optional": false
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(20-30)% Chance to Block Attack Damage while wielding a Staff",
+     "optional": false
+    },
+    {
+     "text": "(60-80)% increased Spell Critical Strike Chance",
+     "optional": false
+    },
+    {
+     "text": "Gain (10-20)% of Elemental Damage as Extra Chaos Damage",
+     "optional": false
+    },
+    {
+     "text": "+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage",
+     "optional": false
+    },
+    {
+     "text": "+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently",
+     "optional": false
+    },
+    {
+     "text": "(120-150)% increased Spell Damage if you've dealt a Critical Strike Recently",
+     "optional": false
+    }
+   ],
+   "statIds": [
+    "additional_block_%",
+    "staff_block_%"
+   ],
+   "flavourText": "\"The world is not simply black and white,\nit is not divided into good and evil.\nBut black and white, good and evil, do exist,\nand we must know how to recognize them.\"\n- Archbishop Geofri",
+   "itemType": "Staff",
+   "chaosValue": 349.4,
+   "exaltedValue": 672.0,
+   "divineValue": 2.88,
+   "count": 27,
+   "detailsId": "duskdawn-maelstrom-staff",
+   "listingCount": 27
+  }
+ ]
+}

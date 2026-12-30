@@ -1,0 +1,1927 @@
+{
+ "lines": [
+  {
+   "id": 142121,
+   "name": "Awakened Enlighten Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N1cHBvcnRQbHVzL0VubGlnaHRlbnBsdXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7ec7d0544d/Enlightenplus.png",
+   "levelRequired": 80,
+   "variant": "5c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 5,
+   "chaosValue": 203990,
+   "exaltedValue": 392288,
+   "divineValue": 1683,
+   "count": 1,
+   "detailsId": "awakened-enlighten-support-5c",
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 3897,
+   "name": "Kinetic Blast",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DbHVzdGVyQnVyc3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8c14610c8e/ClusterBurst.png",
+   "levelRequired": 70,
+   "variant": "20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "chaosValue": 28482,
+   "exaltedValue": 54773,
+   "divineValue": 235.0,
+   "count": 1,
+   "detailsId": "kinetic-blast-20c",
+   "listingCount": 1
+  },
+  {
+   "id": 110567,
+   "name": "Eye of Winter of Transience",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Gcm96ZW5TcGhlcmVTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTR9XQ/0da0a5b41b/FrozenSphereSkillGem.png",
+   "levelRequired": 70,
+   "variant": "20/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 20,
+   "chaosValue": 20399,
+   "exaltedValue": 39229,
+   "divineValue": 168.3,
+   "count": 1,
+   "detailsId": "eye-of-winter-of-transience-20-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Eye of Winter",
+      "discriminator": "alt_y"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 20
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 136668,
+   "name": "Greater Ancestral Call Support",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L01pcmFnZVN0cmlrZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZSI6dHJ1ZX1d/4cf1f9ebc3/MirageStrike.png",
+   "levelRequired": 72,
+   "variant": "1/20",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 1,
+   "gemQuality": 20,
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "greater-ancestral-call-support-1-20",
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 136305,
+   "name": "Greater Ancestral Call Support",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L01pcmFnZVN0cmlrZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZSI6dHJ1ZX1d/4cf1f9ebc3/MirageStrike.png",
+   "levelRequired": 72,
+   "variant": "1",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 1,
+   "chaosValue": 7272,
+   "exaltedValue": 13985,
+   "divineValue": 60.0,
+   "count": 1,
+   "detailsId": "greater-ancestral-call-support-1",
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 135720,
+   "name": "Greater Spell Echo Support",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0VjaG8iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2UiOnRydWV9XQ/d8b62c81bc/Echo.png",
+   "levelRequired": 76,
+   "variant": "1",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 1,
+   "chaosValue": 6775,
+   "exaltedValue": 13029,
+   "divineValue": 55.9,
+   "count": 2,
+   "detailsId": "greater-spell-echo-support-1",
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 95714,
+   "name": "Awakened Enlighten Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N1cHBvcnRQbHVzL0VubGlnaHRlbnBsdXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7ec7d0544d/Enlightenplus.png",
+   "levelRequired": 74,
+   "variant": "1",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "gemLevel": 1,
+   "chaosValue": 3515,
+   "exaltedValue": 6759,
+   "divineValue": 29.0,
+   "count": 5,
+   "detailsId": "awakened-enlighten-support-1",
+   "listingCount": 5,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 4411,
+   "name": "Controlled Destruction Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0NvbnRyb2xsZWREZXN0cnVjdGlvbkdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0fca4292bb/ControlledDestructionGem.png",
+   "levelRequired": 70,
+   "variant": "20/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 23,
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "controlled-destruction-support-20-23c",
+   "listingCount": 1
+  },
+  {
+   "id": 7064,
+   "name": "Vaal Blade Vortex",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WYWFsR2Vtcy9WYWFsU3Bpbm5pbmdFdGhlcmVhbEJsYWRlc0dlbSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/f922713a8d/VaalSpinningEtherealBladesGem.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 3,
+   "detailsId": "vaal-blade-vortex-21-20c",
+   "listingCount": 3
+  },
+  {
+   "id": 111947,
+   "name": "Scorching Ray of Immolation",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlQmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/57e949a46a/FireBeam.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "scorching-ray-of-immolation-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Scorching Ray",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 167802,
+   "name": "Vaal Reap (Reap of Butchery)",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WYWFsR2Vtcy9WYWFsQmxvb2RyZWFwR2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo1fV0/8bef3038c0/VaalBloodreapGem.png",
+   "levelRequired": 72,
+   "baseType": "Vaal Reap",
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 2315,
+   "exaltedValue": 4452,
+   "divineValue": 19.1,
+   "count": 2,
+   "detailsId": "vaal-reap-reap-of-butchery-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Vaal Reap",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 104602,
+   "name": "Vaal Absolution",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WYWFsR2Vtcy9WYWFsQWJzb2x1dGlvbkJsYXN0R2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/78d6158d9a/VaalAbsolutionBlastGem.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 2060,
+   "exaltedValue": 3962,
+   "divineValue": 17.0,
+   "count": 1,
+   "detailsId": "vaal-absolution-21-20c",
+   "listingCount": 1
+  },
+  {
+   "id": 7356,
+   "name": "Vaal Ice Nova",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WYWFsR2Vtcy9WYWFsSWNlTm92YSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5a5edc499a/VaalIceNova.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "vaal-ice-nova-21-20c",
+   "listingCount": 1
+  },
+  {
+   "id": 110490,
+   "name": "Scorching Ray of Immolation",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlQmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/57e949a46a/FireBeam.png",
+   "levelRequired": 72,
+   "variant": "21c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "scorching-ray-of-immolation-21c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Scorching Ray",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 110517,
+   "name": "Summon Carrion Golem of Hordes",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdW1tb25DYXJyaW9uR29sZW1HZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/07d6da0052/SummonCarrionGolemGem.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "summon-carrion-golem-of-hordes-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Summon Carrion Golem",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 114737,
+   "name": "Kinetic Blast of Clustering",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DbHVzdGVyQnVyc3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/4fcc032863/ClusterBurst.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "kinetic-blast-of-clustering-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Kinetic Blast",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 95709,
+   "name": "Awakened Empower Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N1cHBvcnRQbHVzL0VtcG93ZXJQbHVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/eb0e6f91ed/EmpowerPlus.png",
+   "levelRequired": 72,
+   "variant": "1",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 1,
+   "chaosValue": 1709,
+   "exaltedValue": 3286,
+   "divineValue": 14.1,
+   "count": 3,
+   "detailsId": "awakened-empower-support-1",
+   "listingCount": 3,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 114644,
+   "name": "Summon Holy Relic of Conviction",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Ib2x5UmVsaWMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/e1765b396e/HolyRelic.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1600,
+   "exaltedValue": 3077,
+   "divineValue": 13.2,
+   "count": 2,
+   "detailsId": "summon-holy-relic-of-conviction-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Summon Holy Relic",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 110385,
+   "name": "Ball Lightning of Static",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9CYWxsTGlnaHRuaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjoxNH1d/dacaea8e33/BallLightning.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "ball-lightning-of-static-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Ball Lightning",
+      "discriminator": "alt_y"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 110520,
+   "name": "Icicle Mine of Fanning",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Db2xkUHJvamVjdGlsZU1pbmVTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/1a0b277e6f/ColdProjectileMineSkillGem.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1333,
+   "exaltedValue": 2564,
+   "divineValue": 11.0,
+   "count": 3,
+   "detailsId": "icicle-mine-of-fanning-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Icicle Mine",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 3,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111009,
+   "name": "Glacial Cascade of the Fissure",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9VcGhlYXZhbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/84a7302fa4/Upheaval.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1333,
+   "exaltedValue": 2564,
+   "divineValue": 11.0,
+   "count": 1,
+   "detailsId": "glacial-cascade-of-the-fissure-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Glacial Cascade",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111537,
+   "name": "Lightning Tendrils of Eccentricity",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodGVuaW5nVG91Y2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/03796ed741/LighteningTouch.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1333,
+   "exaltedValue": 2564,
+   "divineValue": 11.0,
+   "count": 2,
+   "detailsId": "lightning-tendrils-of-eccentricity-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Lightning Tendrils",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 174009,
+   "name": "Fireball of Radiation",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlYmFsbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/be1e86bd58/Fireball.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1273,
+   "exaltedValue": 2447,
+   "divineValue": 10.5,
+   "count": 2,
+   "detailsId": "fireball-of-radiation-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Fireball",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 7187,
+   "name": "Void Manipulation Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1ZvaWRNYW5pcHVsYXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d43a79f597/VoidManipulation.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1236,
+   "exaltedValue": 2377,
+   "divineValue": 10.2,
+   "count": 2,
+   "detailsId": "void-manipulation-support-21-23c",
+   "listingCount": 2
+  },
+  {
+   "id": 7262,
+   "name": "Trap and Mine Damage Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1RyYXBBbmRNaW5lRGFtYWdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/83b5eac9be/TrapAndMineDamage.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "trap-and-mine-damage-support-21-23c",
+   "listingCount": 1
+  },
+  {
+   "id": 110659,
+   "name": "Explosive Trap of Shrapnel",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TaHJhcG5lbFRyYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjl9XQ/013168ae27/ShrapnelTrap.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "explosive-trap-of-shrapnel-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Explosive Trap",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111087,
+   "name": "Summon Skeletons of Mages",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdW1tb25Ta2VsZXRvbnMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjE0fV0/9be85a0cf8/SummonSkeletons.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "summon-skeletons-of-mages-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Summon Skeletons",
+      "discriminator": "alt_y"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111386,
+   "name": "Cold Snap of Power",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Db2xkU25hcCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/1dab8db034/ColdSnap.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "cold-snap-of-power-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Cold Snap",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111392,
+   "name": "Icicle Mine of Fanning",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Db2xkUHJvamVjdGlsZU1pbmVTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/1a0b277e6f/ColdProjectileMineSkillGem.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "icicle-mine-of-fanning-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Icicle Mine",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111643,
+   "name": "Flame Dash of Return",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GbGFtZURhc2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjE0fV0/e6b9e5df02/FlameDash.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "flame-dash-of-return-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Flame Dash",
+      "discriminator": "alt_y"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111766,
+   "name": "Flame Surge of Combusting",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GbGFtZXdoaXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/2d4a7d80c5/Flamewhip.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "flame-surge-of-combusting-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Flame Surge",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111987,
+   "name": "Cyclone of Tumult",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DeWNsb25lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo5fV0/c2e959cfba/Cyclone.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "cyclone-of-tumult-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Cyclone",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 112224,
+   "name": "Bladestorm of Uncertainty",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9CbGFkZXN0b3JtR2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo1fV0/3305a19567/BladestormGem.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "bladestorm-of-uncertainty-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Bladestorm",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 112890,
+   "name": "Spectral Throw of Materialising",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9HaG9zdGx5VGhyb3ciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjl9XQ/26dfa91607/GhostlyThrow.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "spectral-throw-of-materialising-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Spectral Throw",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 113502,
+   "name": "Earthquake of Amplification",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9RdWFrZVNsYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjV9XQ/fd9da35922/QuakeSlam.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "earthquake-of-amplification-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Earthquake",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 137763,
+   "name": "Charged Dash of Projection",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DaGFyZ2VkRGFzaEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6OX1d/d679673399/ChargedDashGem.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "charged-dash-of-projection-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Charged Dash",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 138572,
+   "name": "Storm Burst of Repulsion",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdG9ybUJ1cnN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjoxM31d/30bffc41f5/StormBurst.png",
+   "levelRequired": 70,
+   "variant": "20/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 23,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "storm-burst-of-repulsion-20-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Storm Burst",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 20
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 166987,
+   "name": "Vaal Ice Shot (Ice Shot of Penetration)",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WYWFsR2Vtcy9WYWFsSWNlU2hvdCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6OX1d/e7f31dd1c1/VaalIceShot.png",
+   "levelRequired": 72,
+   "baseType": "Vaal Ice Shot",
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "vaal-ice-shot-ice-shot-of-penetration-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Vaal Ice Shot",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 3179,
+   "name": "Increased Critical Strikes Support",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0luY3JlYXNlZENyaXRpY2FsU3RyaWtlcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/afc7a604cf/IncreasedCriticalStrikes.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1176,
+   "exaltedValue": 2262,
+   "divineValue": 9.71,
+   "count": 2,
+   "detailsId": "increased-critical-strikes-support-21-20c",
+   "listingCount": 2
+  },
+  {
+   "id": 167830,
+   "name": "Pact of K'Tash",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9QYWN0b2ZLdGFzaCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a66435c0b5/PactofKtash.png",
+   "levelRequired": 70,
+   "variant": "20/20",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 20,
+   "gemQuality": 20,
+   "chaosValue": 1111,
+   "exaltedValue": 2137,
+   "divineValue": 9.17,
+   "count": 2,
+   "detailsId": "pact-of-ktash-20-20",
+   "listingCount": 2
+  },
+  {
+   "id": 110777,
+   "name": "Dual Strike of Ambidexterity",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9EdWFsU3RyaWtlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo5fV0/789379cc39/DualStrike.png",
+   "levelRequired": 70,
+   "variant": "20/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 20,
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 1,
+   "detailsId": "dual-strike-of-ambidexterity-20-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Dual Strike",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 20
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 110852,
+   "name": "Cold Snap of Power",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Db2xkU25hcCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6MTN9XQ/1dab8db034/ColdSnap.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 1,
+   "detailsId": "cold-snap-of-power-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Cold Snap",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111248,
+   "name": "Viper Strike of the Mamba",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9WaXBlclN0cmlrZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJnZCI6OX1d/8b37a8f02e/ViperStrike.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 1,
+   "detailsId": "viper-strike-of-the-mamba-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Viper Strike",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 137436,
+   "name": "Storm Burst of Repulsion",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdG9ybUJ1cnN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjoxM31d/30bffc41f5/StormBurst.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 1091,
+   "exaltedValue": 2098,
+   "divineValue": 9.0,
+   "count": 3,
+   "detailsId": "storm-burst-of-repulsion-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Storm Burst",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 3,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 135203,
+   "name": "Eclipse Support",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0VjbGlwc2UiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2UiOnRydWV9XQ/01d4f8b241/Eclipse.png",
+   "levelRequired": 72,
+   "variant": "1",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 1,
+   "chaosValue": 1067,
+   "exaltedValue": 2051,
+   "divineValue": 8.8,
+   "count": 2,
+   "detailsId": "eclipse-support-1",
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 110962,
+   "name": "Cyclone of Tumult",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DeWNsb25lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo5fV0/c2e959cfba/Cyclone.png",
+   "levelRequired": 70,
+   "variant": "20/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 20,
+   "chaosValue": 1042,
+   "exaltedValue": 2004,
+   "divineValue": 8.6,
+   "count": 2,
+   "detailsId": "cyclone-of-tumult-20-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Cyclone",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 20
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 111150,
+   "name": "Summon Flame Golem of Hordes",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlRWxlbWVudGFsU3VtbW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo1fV0/2dd4c82e82/FireElementalSummon.png",
+   "levelRequired": 72,
+   "variant": "21/23c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 23,
+   "chaosValue": 1030,
+   "exaltedValue": 1981,
+   "divineValue": 8.5,
+   "count": 2,
+   "detailsId": "summon-flame-golem-of-hordes-21-23c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Summon Flame Golem",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 23
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 137462,
+   "name": "Cooldown Recovery Support",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0Nvb2xkb3duUmVjb3ZlcnkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2UiOnRydWV9XQ/21c017b506/CooldownRecovery.png",
+   "levelRequired": 76,
+   "variant": "3/20",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "gemLevel": 3,
+   "gemQuality": 20,
+   "chaosValue": 993.8,
+   "exaltedValue": 1911,
+   "divineValue": 8.2,
+   "count": 2,
+   "detailsId": "cooldown-recovery-support-3-20",
+   "listingCount": 2,
+   "metadata": {
+    "gemKind": "exceptional"
+   }
+  },
+  {
+   "id": 110720,
+   "name": "Lancing Steel of Spraying",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MYW5jaW5nU3RlZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjl9XQ/f755bdcf2c/LancingSteel.png",
+   "levelRequired": 70,
+   "variant": "20/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 20,
+   "gemQuality": 20,
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 1,
+   "detailsId": "lancing-steel-of-spraying-20-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Lancing Steel",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 20
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  },
+  {
+   "id": 110779,
+   "name": "Cyclone of Tumult",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DeWNsb25lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo5fV0/c2e959cfba/Cyclone.png",
+   "levelRequired": 72,
+   "variant": "21/20c",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "corrupted": true,
+   "gemLevel": 21,
+   "gemQuality": 20,
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 1,
+   "detailsId": "cyclone-of-tumult-21-20c",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Cyclone",
+      "discriminator": "alt_x"
+     },
+     "filters": {
+      "misc_filters": {
+       "filters": {
+        "gem_level": {
+         "min": 21
+        },
+        "quality": {
+         "min": 20
+        },
+        "corrupted": {
+         "option": true
+        }
+       }
+      }
+     }
+    }
+   },
+   "listingCount": 1,
+   "metadata": {
+    "gemKind": "transfigured"
+   }
+  }
+ ]
+}

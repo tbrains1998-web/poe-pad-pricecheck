@@ -1,0 +1,133 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.008005
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "burial-medallion",
+   "primaryValue": 4.56,
+   "volumePrimaryValue": 3997,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2194,
+   "sparkline": {
+    "totalChange": 366.2,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     249.7,
+     366.2
+    ]
+   }
+  },
+  {
+   "id": "astragali",
+   "primaryValue": 0.1529,
+   "volumePrimaryValue": 60.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 6.54,
+   "sparkline": {
+    "totalChange": -51.08,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     -59.34,
+     -51.08
+    ]
+   }
+  },
+  {
+   "id": "exotic-coinage",
+   "primaryValue": 5.9,
+   "volumePrimaryValue": 16136,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1694,
+   "sparkline": {
+    "totalChange": 131.9,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     92.05,
+     131.9
+    ]
+   }
+  },
+  {
+   "id": "scrap-metal",
+   "primaryValue": 1.22,
+   "volumePrimaryValue": 2354,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.8166,
+   "sparkline": {
+    "totalChange": 41.98,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     31.04,
+     41.98
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "burial-medallion",
+   "name": "Burial Medallion",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9EYW5uaWdSZXJvbGxDdXJyZW5jeSIsInNjYWxlIjoxfV0/58eed604a2/DannigRerollCurrency.png",
+   "category": "Expedition",
+   "detailsId": "burial-medallion"
+  },
+  {
+   "id": "astragali",
+   "name": "Astragali",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9HYW1ibGVyUmVmcmVzaEN1cnJlbmN5Iiwic2NhbGUiOjF9XQ/ff5640db4c/GamblerRefreshCurrency.png",
+   "category": "Expedition",
+   "detailsId": "astragali"
+  },
+  {
+   "id": "exotic-coinage",
+   "name": "Exotic Coinage",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9CYXJ0ZXJSZWZyZXNoQ3VycmVuY3kiLCJzY2FsZSI6MX1d/0542d74d3c/BarterRefreshCurrency.png",
+   "category": "Expedition",
+   "detailsId": "exotic-coinage"
+  },
+  {
+   "id": "scrap-metal",
+   "name": "Scrap Metal",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9EZWFsZXJSZWZyZXNoQ3VycmVuY3kiLCJzY2FsZSI6MX1d/7c2be64768/DealerRefreshCurrency.png",
+   "category": "Expedition",
+   "detailsId": "scrap-metal"
+  }
+ ]
+}

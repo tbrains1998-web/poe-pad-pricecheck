@@ -1,0 +1,904 @@
+{
+ "lines": [
+  {
+   "id": 159136,
+   "name": "Lightning Arrow",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodG5pbmdBcnJvdyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/00de1fb6c7/LightningArrow.png",
+   "levelRequired": 70,
+   "variant": "Brutality",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1366733,
+   "exaltedValue": 2628333,
+   "divineValue": 11277,
+   "count": 1,
+   "detailsId": "lightning-arrow-brutality",
+   "listingCount": 1
+  },
+  {
+   "id": 142942,
+   "name": "Kinetic Blast",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DbHVzdGVyQnVyc3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/dcb5c7003c/ClusterBurst.png",
+   "levelRequired": 70,
+   "variant": "Returning Projectiles",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 28482,
+   "exaltedValue": 54773,
+   "divineValue": 235.0,
+   "count": 1,
+   "detailsId": "kinetic-blast-returning-projectiles",
+   "listingCount": 1
+  },
+  {
+   "id": 155284,
+   "name": "Arc",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9BcmMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/1ec87ba432/Arc.png",
+   "levelRequired": 12,
+   "variant": "Increased Critical Strikes",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 8484,
+   "exaltedValue": 16315,
+   "divineValue": 70.0,
+   "count": 1,
+   "detailsId": "arc-increased-critical-strikes",
+   "listingCount": 1
+  },
+  {
+   "id": 148395,
+   "name": "Malevolence",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9EZWxpcml1bUdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/627c44e4dc/DeliriumGem.png",
+   "levelRequired": 70,
+   "variant": "Guardian's Blessing",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 7878,
+   "exaltedValue": 15150,
+   "divineValue": 65.0,
+   "count": 1,
+   "detailsId": "malevolence-guardians-blessing",
+   "listingCount": 1
+  },
+  {
+   "id": 161342,
+   "name": "Power Siphon",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Qb3dlclNpcGhvbiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/a5ef204952/PowerSiphon.png",
+   "levelRequired": 12,
+   "variant": "Vicious Projectiles",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 7272,
+   "exaltedValue": 13985,
+   "divineValue": 60.0,
+   "count": 1,
+   "detailsId": "power-siphon-vicious-projectiles",
+   "listingCount": 1
+  },
+  {
+   "id": 146613,
+   "name": "Cyclone",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DeWNsb25lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/d8ece0bb35/Cyclone.png",
+   "levelRequired": 70,
+   "variant": "Cast On Critical Strike",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "cyclone-cast-on-critical-strike",
+   "listingCount": 1
+  },
+  {
+   "id": 148905,
+   "name": "Kinetic Fusillade",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9LaW5ldGljRnVsbGlzYWRlU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/7df82f3e6d/KineticFullisadeSkillGem.png",
+   "levelRequired": 70,
+   "variant": "Barrage",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "kinetic-fusillade-barrage",
+   "listingCount": 1
+  },
+  {
+   "id": 152147,
+   "name": "Cyclone of Tumult",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DeWNsb25lIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjo5fV0/c2e959cfba/Cyclone.png",
+   "levelRequired": 70,
+   "variant": "Energy Leech",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "cyclone-of-tumult-energy-leech",
+   "listingCount": 1
+  },
+  {
+   "id": 173972,
+   "name": "Ice Shot",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9JY2VTaG90IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/c438b70319/IceShot.png",
+   "levelRequired": 1,
+   "variant": "Destitution",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 6060,
+   "exaltedValue": 11654,
+   "divineValue": 50.0,
+   "count": 1,
+   "detailsId": "ice-shot-destitution",
+   "listingCount": 1
+  },
+  {
+   "id": 154846,
+   "name": "Tornado Shot",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Ub3JuYWRvU2hvdCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/34e9477780/TornadoShot.png",
+   "levelRequired": 70,
+   "variant": "Item Rarity",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 5454,
+   "exaltedValue": 10488,
+   "divineValue": 45.0,
+   "count": 1,
+   "detailsId": "tornado-shot-item-rarity",
+   "listingCount": 1
+  },
+  {
+   "id": 143115,
+   "name": "Toxic Rain",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9SYWlub2ZTcG9yZXNHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/48e9df129f/RainofSporesGem.png",
+   "levelRequired": 12,
+   "variant": "More Duration",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 4242,
+   "exaltedValue": 8158,
+   "divineValue": 35.0,
+   "count": 1,
+   "detailsId": "toxic-rain-more-duration",
+   "listingCount": 1
+  },
+  {
+   "id": 151775,
+   "name": "Scorching Ray",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlQmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/c12cea5478/FireBeam.png",
+   "levelRequired": 12,
+   "variant": "Iron Will",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 4242,
+   "exaltedValue": 8158,
+   "divineValue": 35.0,
+   "count": 1,
+   "detailsId": "scorching-ray-iron-will",
+   "listingCount": 1
+  },
+  {
+   "id": 147426,
+   "name": "Frostblink",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Gcm9zdGJsaW5rU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/1113977ef4/FrostblinkSkillGem.png",
+   "levelRequired": 70,
+   "variant": "Lifetap",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "frostblink-lifetap",
+   "listingCount": 1
+  },
+  {
+   "id": 148578,
+   "name": "Fireball",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJlYmFsbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/b7a0b4dc01/Fireball.png",
+   "levelRequired": 70,
+   "variant": "Faster Casting",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "fireball-faster-casting",
+   "listingCount": 1
+  },
+  {
+   "id": 157724,
+   "name": "Barrage",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9CYXJyYWdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/29331d606b/Barrage.png",
+   "levelRequired": 70,
+   "variant": "Cast On Critical Strike",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "barrage-cast-on-critical-strike",
+   "listingCount": 1
+  },
+  {
+   "id": 172846,
+   "name": "Kinetic Blast of Clustering",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9DbHVzdGVyQnVyc3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjEzfV0/4fcc032863/ClusterBurst.png",
+   "levelRequired": 70,
+   "variant": "Lethargy",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "kinetic-blast-of-clustering-lethargy",
+   "listingCount": 1
+  },
+  {
+   "id": 173974,
+   "name": "Spark",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TcGFyayIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/c8d746813e/Spark.png",
+   "levelRequired": 1,
+   "variant": "Encumbrance",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "spark-encumbrance",
+   "listingCount": 1
+  },
+  {
+   "id": 146039,
+   "name": "Infernal Cry",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9JbmZlcm5hbENyeSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/8638947154/InfernalCry.png",
+   "levelRequired": 70,
+   "variant": "Life Leech",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "infernal-cry-life-leech",
+   "listingCount": 1
+  },
+  {
+   "id": 154095,
+   "name": "Ethereal Knives",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9FdGhlcmVhbEtuaXZlcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/aea77c760d/EtherealKnives.png",
+   "levelRequired": 70,
+   "variant": "Greater Volley",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "ethereal-knives-greater-volley",
+   "listingCount": 1
+  },
+  {
+   "id": 173883,
+   "name": "Intuitive Link",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9UcmlnZ2VyTGlua0dlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/82e61d0834/TriggerLinkGem.png",
+   "levelRequired": 34,
+   "variant": "Encumbrance",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "intuitive-link-encumbrance",
+   "listingCount": 1
+  },
+  {
+   "id": 144150,
+   "name": "Raise Spectre",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9SYWlzZVNwZWN0cmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/36cc88b3eb/RaiseSpectre.png",
+   "levelRequired": 70,
+   "variant": "Added Chaos Damage",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2545,
+   "exaltedValue": 4895,
+   "divineValue": 21.0,
+   "count": 1,
+   "detailsId": "raise-spectre-added-chaos-damage",
+   "listingCount": 1
+  },
+  {
+   "id": 146866,
+   "name": "General's Cry",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9HZW5lcmFsc0NyeSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/485ebf4a54/GeneralsCry.png",
+   "levelRequired": 24,
+   "variant": "Corrupting Cry",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "generals-cry-corrupting-cry",
+   "listingCount": 1
+  },
+  {
+   "id": 150229,
+   "name": "Anger",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9BbmdlciIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/cf07492cda/Anger.png",
+   "levelRequired": 70,
+   "variant": "Eternal Blessing",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "anger-eternal-blessing",
+   "listingCount": 1
+  },
+  {
+   "id": 151044,
+   "name": "Elemental Hit of the Spectrum",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9FbGVtZW50YWxoaXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiZ2QiOjl9XQ/00d78f19d4/Elementalhit.png",
+   "levelRequired": 70,
+   "variant": "Hypothermia",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "elemental-hit-of-the-spectrum-hypothermia",
+   "listingCount": 1
+  },
+  {
+   "id": 158915,
+   "name": "Summon Raging Spirit",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdW1tb25FbGVtZW50YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/789c7869e7/SummonElemental.png",
+   "levelRequired": 70,
+   "variant": "Faster Casting",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "summon-raging-spirit-faster-casting",
+   "listingCount": 1
+  },
+  {
+   "id": 173971,
+   "name": "Animate Weapon",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9BbmltYXRlV2VhcG9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/29f8a4550e/AnimateWeapon.png",
+   "levelRequired": 4,
+   "variant": "Encumbrance",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "animate-weapon-encumbrance",
+   "listingCount": 1
+  },
+  {
+   "id": 174013,
+   "name": "Splitting Steel",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9JbXBhY3RpbmdTdGVlbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/cabf62fa5c/ImpactingSteelGem.png",
+   "levelRequired": 1,
+   "variant": "Cruelty",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "splitting-steel-cruelty",
+   "listingCount": 1
+  },
+  {
+   "id": 142418,
+   "name": "Lightning Arrow",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodG5pbmdBcnJvdyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/00de1fb6c7/LightningArrow.png",
+   "levelRequired": 70,
+   "variant": "Mirage Archer",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "lightning-arrow-mirage-archer",
+   "listingCount": 1
+  },
+  {
+   "id": 143745,
+   "name": "Raise Spectre",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9SYWlzZVNwZWN0cmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/36cc88b3eb/RaiseSpectre.png",
+   "levelRequired": 70,
+   "variant": "Concentrated Effect",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "raise-spectre-concentrated-effect",
+   "listingCount": 1
+  },
+  {
+   "id": 147799,
+   "name": "Storm Burst of Repulsion",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdG9ybUJ1cnN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImdkIjoxM31d/30bffc41f5/StormBurst.png",
+   "levelRequired": 70,
+   "variant": "Physical to Lightning",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "storm-burst-of-repulsion-physical-to-lightning",
+   "listingCount": 1
+  },
+  {
+   "id": 148916,
+   "name": "Spark",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TcGFyayIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/c8d746813e/Spark.png",
+   "levelRequired": 1,
+   "variant": "Vile Toxins",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "spark-vile-toxins",
+   "listingCount": 1
+  },
+  {
+   "id": 151031,
+   "name": "Spectral Helix",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TcGVjdHJhbFNwaXJhbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/cf1f4c8feb/SpectralSpiralGem.png",
+   "levelRequired": 12,
+   "variant": "Greater Multiple Projectiles",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "spectral-helix-greater-multiple-projectiles",
+   "listingCount": 1
+  },
+  {
+   "id": 151570,
+   "name": "Sunder",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TaG9ja3dhdmVTbGFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/26d2c02876/ShockwaveSlam.png",
+   "levelRequired": 12,
+   "variant": "Volatility",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "sunder-volatility",
+   "listingCount": 1
+  },
+  {
+   "id": 156077,
+   "name": "Lightning Tendrils",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodGVuaW5nVG91Y2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/9399dbbeff/LighteningTouch.png",
+   "levelRequired": 70,
+   "variant": "Elemental Focus",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "lightning-tendrils-elemental-focus",
+   "listingCount": 1
+  },
+  {
+   "id": 166477,
+   "name": "Swordstorm",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9XZWFwb25TdG9ybVNraWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/c35dc8acbe/WeaponStormSkill.png",
+   "levelRequired": 16,
+   "variant": "Close Combat",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "swordstorm-close-combat",
+   "listingCount": 1
+  },
+  {
+   "id": 166721,
+   "name": "Lightning Trap",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodG5pbmdUcmFwIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/c7dee73825/LightningTrap.png",
+   "levelRequired": 12,
+   "variant": "Increased Critical Strikes",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "lightning-trap-increased-critical-strikes",
+   "listingCount": 1
+  },
+  {
+   "id": 172760,
+   "name": "Lightning Tendrils",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9MaWdodGVuaW5nVG91Y2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/9399dbbeff/LighteningTouch.png",
+   "levelRequired": 1,
+   "variant": "Encumbrance",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "lightning-tendrils-encumbrance",
+   "listingCount": 1
+  },
+  {
+   "id": 173941,
+   "name": "Snipe",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TbmlwZXJTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/084b6c7f8f/SniperSkillGem.png",
+   "levelRequired": 34,
+   "variant": "Lifetap",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "snipe-lifetap",
+   "listingCount": 1
+  },
+  {
+   "id": 143061,
+   "name": "Raise Spectre",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9SYWlzZVNwZWN0cmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/36cc88b3eb/RaiseSpectre.png",
+   "levelRequired": 70,
+   "variant": "Increased Critical Strikes",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1576,
+   "exaltedValue": 3030,
+   "divineValue": 13.0,
+   "count": 1,
+   "detailsId": "raise-spectre-increased-critical-strikes",
+   "listingCount": 1
+  },
+  {
+   "id": 156473,
+   "name": "Frostbolt",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Gcm9zdEJvbHQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/c2f7d5358c/FrostBolt.png",
+   "levelRequired": 1,
+   "variant": "Power Charge On Critical",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1576,
+   "exaltedValue": 3030,
+   "divineValue": 13.0,
+   "count": 1,
+   "detailsId": "frostbolt-power-charge-on-critical",
+   "listingCount": 1
+  },
+  {
+   "id": 149768,
+   "name": "Wintertide Brand",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9XaW50ZXJ0aWRlQnJhbmRHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/14b7155284/WintertideBrandGem.png",
+   "levelRequired": 70,
+   "variant": "Swift Affliction",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "wintertide-brand-swift-affliction",
+   "listingCount": 1
+  },
+  {
+   "id": 158180,
+   "name": "Eviscerate",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy8xSGFuZFNoaWVsZENvdW50ZXJhdHRhY2tTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/8bcf2d49c8/1HandShieldCounterattackSkillGem.png",
+   "levelRequired": 16,
+   "variant": "Sadism",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "eviscerate-sadism",
+   "listingCount": 1
+  },
+  {
+   "id": 158968,
+   "name": "Holy Strike",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Ib2x5U3RyaWtlR2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/dec0358e2b/HolyStrikeGem.png",
+   "levelRequired": 1,
+   "variant": "Increased Critical Strikes",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "holy-strike-increased-critical-strikes",
+   "listingCount": 1
+  },
+  {
+   "id": 142585,
+   "name": "Sniper's Mark",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Qcm9qZWN0aWxlV2Vha25lc3MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/b34703bad0/ProjectileWeakness.png",
+   "levelRequired": 70,
+   "variant": "Lifetap",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1224,
+   "exaltedValue": 2354,
+   "divineValue": 10.1,
+   "count": 2,
+   "detailsId": "snipers-mark-lifetap",
+   "listingCount": 2
+  },
+  {
+   "id": 142367,
+   "name": "Elemental Hit",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9FbGVtZW50YWxoaXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/de3b894b50/Elementalhit.png",
+   "levelRequired": 70,
+   "variant": "Life Leech",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "elemental-hit-life-leech",
+   "listingCount": 1
+  },
+  {
+   "id": 142383,
+   "name": "Assassin's Mark",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Bc3Nhc3NpbnNNYXJrIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsImltYnVlZCI6dHJ1ZX1d/00c030c853/AssassinsMark.png",
+   "levelRequired": 70,
+   "variant": "Mark On Hit",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 2,
+   "detailsId": "assassins-mark-mark-on-hit",
+   "listingCount": 2
+  },
+  {
+   "id": 142420,
+   "name": "Tornado Shot",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Ub3JuYWRvU2hvdCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/34e9477780/TornadoShot.png",
+   "levelRequired": 70,
+   "variant": "Faster Attacks",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "tornado-shot-faster-attacks",
+   "listingCount": 1
+  },
+  {
+   "id": 142508,
+   "name": "Wave of Conviction",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9QdXJnZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/6b996d3956/Purge.png",
+   "levelRequired": 16,
+   "variant": "Deadly Ailments",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "wave-of-conviction-deadly-ailments",
+   "listingCount": 1
+  },
+  {
+   "id": 142812,
+   "name": "Summon Raging Spirit",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdW1tb25FbGVtZW50YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwiaW1idWVkIjp0cnVlfV0/789c7869e7/SummonElemental.png",
+   "levelRequired": 70,
+   "variant": "Multistrike",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "summon-raging-spirit-multistrike",
+   "listingCount": 1
+  },
+  {
+   "id": 143744,
+   "name": "Molten Shell",
+   "icon": "https://web.poecdn.com/gen/image/WzMwLDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9Nb2x0ZW5TaGVsbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJpbWJ1ZWQiOnRydWV9XQ/64d10a349e/MoltenShell.png",
+   "levelRequired": 70,
+   "variant": "Cast when Stunned",
+   "itemClass": 4,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 1,
+   "detailsId": "molten-shell-cast-when-stunned",
+   "listingCount": 1
+  }
+ ]
+}

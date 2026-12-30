@@ -1,0 +1,1546 @@
+{
+ "lines": [
+  {
+   "id": 169169,
+   "name": "Perfect Forest Tiger",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1RpZ2VyQmVzdGlhcnlTcGlyaXRCb3NzQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/6a46a7dc19/TigerBestiarySpiritBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     null
+    ]
+   },
+   "chaosValue": 896.9,
+   "exaltedValue": 1725,
+   "divineValue": 7.4,
+   "count": 2,
+   "detailsId": "perfect-forest-tiger",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Forest Tiger"
+     }
+    }
+   },
+   "listingCount": 2
+  },
+  {
+   "id": 169148,
+   "name": "Perfect Guardian Turtle",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Jvbmdva3VyYWlTcGlyaXRUb3J0b2lzZUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/5cdaded7da/RongokuraiSpiritTortoiseCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 46.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     46.67
+    ]
+   },
+   "chaosValue": 220.0,
+   "exaltedValue": 423.1,
+   "divineValue": 1.82,
+   "count": 126,
+   "detailsId": "perfect-guardian-turtle",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Guardian Turtle"
+     }
+    }
+   },
+   "listingCount": 126
+  },
+  {
+   "id": 169149,
+   "name": "Perfect Warlord",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL09ha0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/9a9c4d9ada/OakCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -0.14,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -0.14
+    ]
+   },
+   "chaosValue": 90.0,
+   "exaltedValue": 173.1,
+   "divineValue": 0.74,
+   "count": 34,
+   "detailsId": "perfect-warlord",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Warlord"
+     }
+    }
+   },
+   "listingCount": 34
+  },
+  {
+   "id": 169262,
+   "name": "Perfect Conjuror of Rot",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5XYXJsb2NrIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/e49d8bcf85/FaridunWarlock.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -40.01,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -40.01
+    ]
+   },
+   "chaosValue": 83.5,
+   "exaltedValue": 160.6,
+   "divineValue": 0.69,
+   "count": 8,
+   "detailsId": "perfect-conjuror-of-rot",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Conjuror of Rot"
+     }
+    }
+   },
+   "listingCount": 8
+  },
+  {
+   "id": 169194,
+   "name": "Perfect Blood Demon",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0hlbGxzY2FwZURlbW9uQm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/9bcd7bb5b8/HellscapeDemonBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "chaosValue": 62.8,
+   "exaltedValue": 120.8,
+   "divineValue": 0.52,
+   "count": 9,
+   "detailsId": "perfect-blood-demon",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Blood Demon"
+     }
+    }
+   },
+   "listingCount": 9
+  },
+  {
+   "id": 169168,
+   "name": "Perfect Spirit of Fortune",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0t1ZHVrdVRvdGVtQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/7faf1de77b/KudukuTotemCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -60.95,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -60.95
+    ]
+   },
+   "chaosValue": 45.0,
+   "exaltedValue": 86.54,
+   "divineValue": 0.37,
+   "count": 57,
+   "detailsId": "perfect-spirit-of-fortune",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Spirit of Fortune"
+     }
+    }
+   },
+   "listingCount": 57
+  },
+  {
+   "id": 169171,
+   "name": "Perfect Judgemental Spirit",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0dvZGRlc3NPZkp1c3RpY2VDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/e674a594ff/GoddessOfJusticeCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -79.32,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -79.32
+    ]
+   },
+   "chaosValue": 23.0,
+   "exaltedValue": 44.23,
+   "divineValue": 0.19,
+   "count": 67,
+   "detailsId": "perfect-judgemental-spirit",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Judgemental Spirit"
+     }
+    }
+   },
+   "listingCount": 67
+  },
+  {
+   "id": 169147,
+   "name": "Perfect Forest Warrior",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zpa2luZ01hcEJvc3NDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/cc6f33141d/VikingMapBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -54.77,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -54.77
+    ]
+   },
+   "chaosValue": 18.0,
+   "exaltedValue": 34.62,
+   "divineValue": 0.15,
+   "count": 165,
+   "detailsId": "perfect-forest-warrior",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Forest Warrior"
+     }
+    }
+   },
+   "listingCount": 165
+  },
+  {
+   "id": 169161,
+   "name": "Perfect Blasphemer",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0dlb2ZyaUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/c8c02e1c54/GeofriCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -70.99,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -70.99
+    ]
+   },
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 157,
+   "detailsId": "perfect-blasphemer",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Blasphemer"
+     }
+    }
+   },
+   "listingCount": 157
+  },
+  {
+   "id": 169197,
+   "name": "Perfect Hulking Miscreation",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JvYm90QXJndXNNaW5pYm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/b72efcb93e/RobotArgusMinibossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -81.38,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -81.38
+    ]
+   },
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 115,
+   "detailsId": "perfect-hulking-miscreation",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Hulking Miscreation"
+     }
+    }
+   },
+   "listingCount": 115
+  },
+  {
+   "id": 169151,
+   "name": "Hulking Miscreation",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JvYm90QXJndXNNaW5pYm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/b72efcb93e/RobotArgusMinibossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -83.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -83.26
+    ]
+   },
+   "chaosValue": 12.0,
+   "exaltedValue": 23.08,
+   "divineValue": 0.1,
+   "count": 127,
+   "detailsId": "hulking-miscreation",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Hulking Miscreation"
+     }
+    }
+   },
+   "listingCount": 127
+  },
+  {
+   "id": 169182,
+   "name": "Perfect Hydra",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0h5ZHJhQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/cd848db11b/HydraCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -69.59,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -69.59
+    ]
+   },
+   "chaosValue": 9.0,
+   "exaltedValue": 17.31,
+   "divineValue": 0.07,
+   "count": 79,
+   "detailsId": "perfect-hydra",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Hydra"
+     }
+    }
+   },
+   "listingCount": 79
+  },
+  {
+   "id": 169160,
+   "name": "Guardian Turtle",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Jvbmdva3VyYWlTcGlyaXRUb3J0b2lzZUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/5cdaded7da/RongokuraiSpiritTortoiseCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -30,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -30
+    ]
+   },
+   "chaosValue": 7.0,
+   "exaltedValue": 13.46,
+   "divineValue": 0.06,
+   "count": 97,
+   "detailsId": "guardian-turtle",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Guardian Turtle"
+     }
+    }
+   },
+   "listingCount": 97
+  },
+  {
+   "id": 169195,
+   "name": "Perfect Dark Marionette",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JvYm90TWFubmVxdWluQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/2ad85223a4/RobotMannequinCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -51.05,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -51.05
+    ]
+   },
+   "chaosValue": 7.0,
+   "exaltedValue": 13.46,
+   "divineValue": 0.06,
+   "count": 132,
+   "detailsId": "perfect-dark-marionette",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Dark Marionette"
+     }
+    }
+   },
+   "listingCount": 132
+  },
+  {
+   "id": 169225,
+   "name": "Perfect Naval Officer",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0FkbWlyYWxEYXJuYXdDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/ccfa254872/AdmiralDarnawCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -55.97,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -55.97
+    ]
+   },
+   "chaosValue": 7.0,
+   "exaltedValue": 13.46,
+   "divineValue": 0.06,
+   "count": 31,
+   "detailsId": "perfect-naval-officer",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Naval Officer"
+     }
+    }
+   },
+   "listingCount": 31
+  },
+  {
+   "id": 169150,
+   "name": "Perfect Pain Artist",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0FmZmxpY3Rpb25NaW5pb24yQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/afa1eaea1c/AfflictionMinion2Corpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -78.1,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -78.1
+    ]
+   },
+   "chaosValue": 6.0,
+   "exaltedValue": 11.54,
+   "divineValue": 0.05,
+   "count": 255,
+   "detailsId": "perfect-pain-artist",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Pain Artist"
+     }
+    }
+   },
+   "listingCount": 255
+  },
+  {
+   "id": 169200,
+   "name": "Dark Marionette",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JvYm90TWFubmVxdWluQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/2ad85223a4/RobotMannequinCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -51.81,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -51.81
+    ]
+   },
+   "chaosValue": 6.0,
+   "exaltedValue": 11.54,
+   "divineValue": 0.05,
+   "count": 123,
+   "detailsId": "dark-marionette",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Dark Marionette"
+     }
+    }
+   },
+   "listingCount": 123
+  },
+  {
+   "id": 169192,
+   "name": "Blasphemer",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0dlb2ZyaUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/c8c02e1c54/GeofriCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -83.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -83.33
+    ]
+   },
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 127,
+   "detailsId": "blasphemer",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Blasphemer"
+     }
+    }
+   },
+   "listingCount": 127
+  },
+  {
+   "id": 169243,
+   "name": "Perfect Adherent of Zarokh",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5Bc3RyYWxBY29seXRlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/01f2ec510e/FaridunAstralAcolyte.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -89.92,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -89.92
+    ]
+   },
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 54,
+   "detailsId": "perfect-adherent-of-zarokh",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Adherent of Zarokh"
+     }
+    }
+   },
+   "listingCount": 54
+  },
+  {
+   "id": 169153,
+   "name": "Perfect Primal Thunderbird",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JhdmVuQm9zc0JsdWVDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/1a1ed30e2f/RavenBossBlueCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 104,
+   "detailsId": "perfect-primal-thunderbird",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Primal Thunderbird"
+     }
+    }
+   },
+   "listingCount": 104
+  },
+  {
+   "id": 169156,
+   "name": "Forest Tiger",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1RpZ2VyQmVzdGlhcnlTcGlyaXRCb3NzQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/6a46a7dc19/TigerBestiarySpiritBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -60,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -60
+    ]
+   },
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 43,
+   "detailsId": "forest-tiger",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Forest Tiger"
+     }
+    }
+   },
+   "listingCount": 43
+  },
+  {
+   "id": 169183,
+   "name": "Forest Warrior",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zpa2luZ01hcEJvc3NDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/cc6f33141d/VikingMapBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -57.14,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -57.14
+    ]
+   },
+   "chaosValue": 3.0,
+   "exaltedValue": 5.77,
+   "divineValue": 0.02,
+   "count": 399,
+   "detailsId": "forest-warrior",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Forest Warrior"
+     }
+    }
+   },
+   "listingCount": 443
+  },
+  {
+   "id": 169188,
+   "name": "Judgemental Spirit",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0dvZGRlc3NPZkp1c3RpY2VDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/e674a594ff/GoddessOfJusticeCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -87.76,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -87.76
+    ]
+   },
+   "chaosValue": 3.0,
+   "exaltedValue": 5.77,
+   "divineValue": 0.02,
+   "count": 63,
+   "detailsId": "judgemental-spirit",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Judgemental Spirit"
+     }
+    }
+   },
+   "listingCount": 63
+  },
+  {
+   "id": 169189,
+   "name": "Warlord",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL09ha0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/9a9c4d9ada/OakCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -57.14,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -57.14
+    ]
+   },
+   "chaosValue": 3.0,
+   "exaltedValue": 5.77,
+   "divineValue": 0.02,
+   "count": 78,
+   "detailsId": "warlord",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Warlord"
+     }
+    }
+   },
+   "listingCount": 78
+  },
+  {
+   "id": 169239,
+   "name": "Imperfect Blood Demon",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0hlbGxzY2FwZURlbW9uQm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/9bcd7bb5b8/HellscapeDemonBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "chaosValue": 3.0,
+   "exaltedValue": 5.77,
+   "divineValue": 0.02,
+   "count": 1,
+   "detailsId": "imperfect-blood-demon",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Blood Demon"
+     }
+    }
+   },
+   "listingCount": 1
+  },
+  {
+   "id": 169163,
+   "name": "Imperfect Guardian Turtle",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Jvbmdva3VyYWlTcGlyaXRUb3J0b2lzZUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/5cdaded7da/RongokuraiSpiritTortoiseCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 97,
+   "detailsId": "imperfect-guardian-turtle",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Guardian Turtle"
+     }
+    }
+   },
+   "listingCount": 97
+  },
+  {
+   "id": 169178,
+   "name": "Perfect Spider Matriarch",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0JsYWNrRGVhdGhCb3NzQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/658153825a/BlackDeathBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.33
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 123,
+   "detailsId": "perfect-spider-matriarch",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Spider Matriarch"
+     }
+    }
+   },
+   "listingCount": 123
+  },
+  {
+   "id": 169179,
+   "name": "Perfect Primal Demiurge",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0NydXNhZGVyTWFuYVBoYW50YXNtQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/66bb067c9b/CrusaderManaPhantasmCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 88,
+   "detailsId": "perfect-primal-demiurge",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Primal Demiurge"
+     }
+    }
+   },
+   "listingCount": 88
+  },
+  {
+   "id": 169180,
+   "name": "Spirit of Fortune",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0t1ZHVrdVRvdGVtQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/7faf1de77b/KudukuTotemCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 120,
+   "detailsId": "spirit-of-fortune",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Spirit of Fortune"
+     }
+    }
+   },
+   "listingCount": 120
+  },
+  {
+   "id": 169181,
+   "name": "Imperfect Forest Warrior",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zpa2luZ01hcEJvc3NDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/cc6f33141d/VikingMapBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 164,
+   "detailsId": "imperfect-forest-warrior",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Forest Warrior"
+     }
+    }
+   },
+   "listingCount": 164
+  },
+  {
+   "id": 169184,
+   "name": "Imperfect Naval Officer",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0FkbWlyYWxEYXJuYXdDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/ccfa254872/AdmiralDarnawCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -81.13,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -81.13
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 14,
+   "detailsId": "imperfect-naval-officer",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Naval Officer"
+     }
+    }
+   },
+   "listingCount": 14
+  },
+  {
+   "id": 169191,
+   "name": "Hydra",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0h5ZHJhQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/cd848db11b/HydraCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -75,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -75
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 30,
+   "detailsId": "hydra",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Hydra"
+     }
+    }
+   },
+   "listingCount": 30
+  },
+  {
+   "id": 169193,
+   "name": "Perfect Half-remembered Goliath",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1N5bnRoZXNpc0dvbGVtQm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/aed2848215/SynthesisGolemBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -93.16,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -93.16
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 48,
+   "detailsId": "perfect-half-remembered-goliath",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Half-remembered Goliath"
+     }
+    }
+   },
+   "listingCount": 48
+  },
+  {
+   "id": 169199,
+   "name": "Imperfect Dark Marionette",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JvYm90TWFubmVxdWluQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/2ad85223a4/RobotMannequinCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 320,
+   "detailsId": "imperfect-dark-marionette",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Dark Marionette"
+     }
+    }
+   },
+   "listingCount": 320
+  },
+  {
+   "id": 169203,
+   "name": "Perfect Runic Skeleton",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1N3b3JkU2tlbGV0b25Db3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/171f40accf/SwordSkeletonCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -47.37,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -47.37
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 31,
+   "detailsId": "perfect-runic-skeleton",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Runic Skeleton"
+     }
+    }
+   },
+   "listingCount": 31
+  },
+  {
+   "id": 169209,
+   "name": "Imperfect Forest Tiger",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1RpZ2VyQmVzdGlhcnlTcGlyaXRCb3NzQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/6a46a7dc19/TigerBestiarySpiritBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -62.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -62.26
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 22,
+   "detailsId": "imperfect-forest-tiger",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Forest Tiger"
+     }
+    }
+   },
+   "listingCount": 22
+  },
+  {
+   "id": 169211,
+   "name": "Perfect Serpent Warrior",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0F0bGFzRXhpbGUzQXBwYXJpdGlvbkNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/127b613caf/AtlasExile3ApparitionCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -71.43,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -71.43
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 62,
+   "detailsId": "perfect-serpent-warrior",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Serpent Warrior"
+     }
+    }
+   },
+   "listingCount": 62
+  },
+  {
+   "id": 169217,
+   "name": "Half-remembered Goliath",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1N5bnRoZXNpc0dvbGVtQm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/aed2848215/SynthesisGolemBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -90.38,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -90.38
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 48,
+   "detailsId": "half-remembered-goliath",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Half-remembered Goliath"
+     }
+    }
+   },
+   "listingCount": 48
+  },
+  {
+   "id": 169221,
+   "name": "Perfect Dark Reaper",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1JlYXBlckJvc3NDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/d6c81d82f9/ReaperBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -66.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -66.67
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 80,
+   "detailsId": "perfect-dark-reaper",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Dark Reaper"
+     }
+    }
+   },
+   "listingCount": 80
+  },
+  {
+   "id": 169236,
+   "name": "Naval Officer",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0FkbWlyYWxEYXJuYXdDb3Jwc2UiLCJ3IjozLCJoIjoyLCJzY2FsZSI6MX1d/ccfa254872/AdmiralDarnawCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -91.8,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -91.8
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 24,
+   "detailsId": "naval-officer",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Naval Officer"
+     }
+    }
+   },
+   "listingCount": 24
+  },
+  {
+   "id": 169237,
+   "name": "Perfect Astral Lich",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5Hb2xlbWFuY2VyIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/c8368d199e/FaridunGolemancer.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -66.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -66.67
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 21,
+   "detailsId": "perfect-astral-lich",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Astral Lich"
+     }
+    }
+   },
+   "listingCount": 21
+  },
+  {
+   "id": 169244,
+   "name": "Imperfect Conjuror of Rot",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5XYXJsb2NrIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/e49d8bcf85/FaridunWarlock.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.33
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 70,
+   "detailsId": "imperfect-conjuror-of-rot",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Conjuror of Rot"
+     }
+    }
+   },
+   "listingCount": 70
+  },
+  {
+   "id": 169252,
+   "name": "Adherent of Zarokh",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5Bc3RyYWxBY29seXRlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/01f2ec510e/FaridunAstralAcolyte.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.33
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 65,
+   "detailsId": "adherent-of-zarokh",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Adherent of Zarokh"
+     }
+    }
+   },
+   "listingCount": 65
+  },
+  {
+   "id": 169259,
+   "name": "Conjuror of Rot",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZhcmlkdW5XYXJsb2NrIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/e49d8bcf85/FaridunWarlock.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.33
+    ]
+   },
+   "chaosValue": 2.0,
+   "exaltedValue": 3.85,
+   "divineValue": 0.02,
+   "count": 23,
+   "detailsId": "conjuror-of-rot",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Conjuror of Rot"
+     }
+    }
+   },
+   "listingCount": 23
+  },
+  {
+   "id": 169226,
+   "name": "Imperfect Half-remembered Goliath",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1N5bnRoZXNpc0dvbGVtQm9zc0NvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/aed2848215/SynthesisGolemBossCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -70,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -70
+    ]
+   },
+   "chaosValue": 1.5,
+   "exaltedValue": 2.88,
+   "divineValue": 0.01,
+   "count": 16,
+   "detailsId": "imperfect-half-remembered-goliath",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Half-remembered Goliath"
+     }
+    }
+   },
+   "listingCount": 16
+  },
+  {
+   "id": 169152,
+   "name": "Perfect Frozen Cannibal",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0hhaWxyYWtlQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/a3828d3005/HailrakeCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 135,
+   "detailsId": "perfect-frozen-cannibal",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Frozen Cannibal"
+     }
+    }
+   },
+   "listingCount": 135
+  },
+  {
+   "id": 169154,
+   "name": "Perfect Fiery Cannibal",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0ZpcmVGdXJ5Q29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/458c4ab871/FireFuryCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 113,
+   "detailsId": "perfect-fiery-cannibal",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Fiery Cannibal"
+     }
+    }
+   },
+   "listingCount": 113
+  },
+  {
+   "id": 169155,
+   "name": "Perfect Meatsack",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0Z1bmd1c1pvbWJpZUNvcnBzZSIsInciOjMsImgiOjIsInNjYWxlIjoxfV0/4da2b7756d/FungusZombieCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": -50,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -50
+    ]
+   },
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 143,
+   "detailsId": "perfect-meatsack",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Perfect Meatsack"
+     }
+    }
+   },
+   "listingCount": 143
+  },
+  {
+   "id": 169157,
+   "name": "Imperfect Primal Demiurge",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0NydXNhZGVyTWFuYVBoYW50YXNtQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/66bb067c9b/CrusaderManaPhantasmCorpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 86,
+   "detailsId": "imperfect-primal-demiurge",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Primal Demiurge"
+     }
+    }
+   },
+   "listingCount": 86
+  },
+  {
+   "id": 169158,
+   "name": "Imperfect Pain Artist",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL0FmZmxpY3Rpb25NaW5pb24yQ29ycHNlIiwidyI6MywiaCI6Miwic2NhbGUiOjF9XQ/afa1eaea1c/AfflictionMinion2Corpse.png",
+   "itemClass": 5,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "chaosValue": 1.0,
+   "exaltedValue": 1.92,
+   "divineValue": 0.01,
+   "count": 163,
+   "detailsId": "imperfect-pain-artist",
+   "tradeFilter": {
+    "query": {
+     "type": {
+      "option": "Imperfect Pain Artist"
+     }
+    }
+   },
+   "listingCount": 163
+  }
+ ]
+}

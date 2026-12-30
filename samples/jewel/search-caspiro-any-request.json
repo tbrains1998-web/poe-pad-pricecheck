@@ -1,0 +1,1 @@
+{"query":{"status":{"option":"online"},"name":"Elegant Hubris","type":"Timeless Jewel","stats":[{"type":"and","filters":[{"id":"explicit.pseudo_timeless_jewel_caspiro"}]}],"filters":{"trade_filters":{"filters":{"sale_type":{"option":"priced"}}}}},"sort":{"price":"asc"}}

@@ -1,0 +1,21 @@
+{
+  "query": {
+    "status": { "option": "online" },
+    "stats": [
+      { "type": "and", "filters": [
+        { "id": "explicit.stat_1589917703", "value": { "min": 34, "max": 42 } },
+        { "id": "explicit.stat_2162097452", "value": { "min": 1 } }
+      ] },
+      { "type": "count", "value": { "min": 1 }, "filters": [
+        { "id": "pseudo.pseudo_total_life" },
+        { "id": "explicit.stat_1050105434" }
+      ] }
+    ],
+    "filters": {
+      "type_filters": { "filters": { "category": { "option": "weapon.wand" }, "rarity": { "option": "rare" } } },
+      "misc_filters": { "filters": { "corrupted": { "option": "false" }, "ilvl": { "min": 70 } } },
+      "trade_filters": { "filters": { "sale_type": { "option": "priced" } } }
+    }
+  },
+  "sort": { "price": "asc" }
+}

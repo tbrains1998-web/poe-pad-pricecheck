@@ -1,0 +1,17 @@
+{
+  "query": {
+    "status": {
+      "option": "online"
+    },
+    "have": [
+      "chaos"
+    ],
+    "want": [
+      "divine"
+    ]
+  },
+  "sort": {
+    "have": "asc"
+  },
+  "engine": "new"
+}

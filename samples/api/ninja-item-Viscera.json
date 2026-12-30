@@ -1,0 +1,1520 @@
+{
+ "lines": [
+  {
+   "id": 173675,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Area Skills have #% chance to deal Double Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Area Skills have (6-8)% chance to deal Double Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 4,
+   "detailsId": "coven-queens-crown-area-skills-have-chance-to-deal-double-damage",
+   "listingCount": 4
+  },
+  {
+   "id": 173696,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Damaging Ailments inflicted by Minions deal damage #% Faster",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Damaging Ailments inflicted by Minions deal damage (17-20)% Faster",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-damaging-ailments-inflicted-by-minions-deal-damage-faster",
+   "listingCount": 1
+  },
+  {
+   "id": 173917,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Damage with Hits against Rare monsters",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(45-47)% increased Damage with Hits against Rare monsters",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 12120,
+   "exaltedValue": 23308,
+   "divineValue": 100.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-damage-with-hits-against-rare-monsters",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2137878565",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173878,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+# to maximum number of Spectres",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+1 to maximum number of Spectres",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 7272,
+   "exaltedValue": 13985,
+   "divineValue": 60.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-to-maximum-number-of-spectres",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_125218179",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173879,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Skills deal #% increased Projectile damage per Projectile created",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Skills deal (4-5)% increased Projectile damage per Projectile created",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 4727,
+   "exaltedValue": 9090,
+   "divineValue": 39.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-skills-deal-increased-projectile-damage-per-projectile-created",
+   "listingCount": 3
+  },
+  {
+   "id": 173706,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% more Maximum Physical Attack Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(10-12)% more Maximum Physical Attack Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 4327,
+   "exaltedValue": 8321,
+   "divineValue": 35.7,
+   "count": 2,
+   "detailsId": "coven-queens-crown-more-maximum-physical-attack-damage",
+   "listingCount": 2
+  },
+  {
+   "id": 173976,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Projectiles Pierce, Fork or Chain an additional time at random",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Projectiles Pierce, Fork or Chain an additional time at random",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3878,
+   "exaltedValue": 7458,
+   "divineValue": 32.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-projectiles-pierce-fork-or-chain-an-additional-time-at-random",
+   "listingCount": 1
+  },
+  {
+   "id": 173651,
+   "name": "Greater Incarnation of Neglect's Cube",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhTmVnbGVjdEN1YmUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/eea31ed2fe/VisceraNeglectCube.png",
+   "variant": "Damaging Retaliation Skills become Usable every # seconds",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Damaging Retaliation Skills become Usable every 4 seconds",
+     "optional": false
+    }
+   ],
+   "itemType": "Upper Limb",
+   "chaosValue": 3806,
+   "exaltedValue": 7319,
+   "divineValue": 31.4,
+   "count": 3,
+   "detailsId": "greater-incarnation-of-neglects-cube-damaging-retaliation-skills-become-usable-every-seconds",
+   "listingCount": 3
+  },
+  {
+   "id": 173834,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Arrows Pierce all Targets after Forking",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Arrows Pierce all Targets after Forking",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3757,
+   "exaltedValue": 7225,
+   "divineValue": 31.0,
+   "count": 2,
+   "detailsId": "coven-queens-crown-arrows-pierce-all-targets-after-forking",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2138799639",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173707,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Non-Vaal Strike Skills target # additional nearby Enemy",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Non-Vaal Strike Skills target 1 additional nearby Enemy",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 4,
+   "detailsId": "coven-queens-crown-non-vaal-strike-skills-target-additional-nearby-enemy",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1661253443",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 4
+  },
+  {
+   "id": 173837,
+   "name": "Greater Maven's Orrery",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhTWF2ZW5PcnJlcnkiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/d676363594/VisceraMavenOrrery.png",
+   "variant": "+# to maximum number of Sacred Wisps / +# to number of Sacred Wisps Summoned",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+1 to maximum number of Sacred Wisps",
+     "optional": false
+    },
+    {
+     "text": "+1 to number of Sacred Wisps Summoned",
+     "optional": false
+    }
+   ],
+   "itemType": "Torso",
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 2,
+   "detailsId": "greater-mavens-orrery-to-maximum-number-of-sacred-wisps-to-number-of-sacred-wisps-summoned",
+   "listingCount": 2
+  },
+  {
+   "id": 173863,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Damage against Beasts",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(40-56)% increased Damage against Beasts",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3636,
+   "exaltedValue": 6992,
+   "divineValue": 30.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-damage-against-beasts",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_4276479762",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173790,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% more Maximum Life",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(5-7)% more Maximum Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3151,
+   "exaltedValue": 6060,
+   "divineValue": 26.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-more-maximum-life",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1214601201",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 173721,
+   "name": "Greater Sirus' Head",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhU2lydXNIZWFkIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/1f9f1da27c/VisceraSirusHead.png",
+   "variant": "Enemies you Kill have a #% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Enemies you Kill have a (5-10)% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+     "optional": false
+    }
+   ],
+   "itemType": "Head",
+   "chaosValue": 3091,
+   "exaltedValue": 5943,
+   "divineValue": 25.5,
+   "count": 2,
+   "detailsId": "greater-sirus-head-enemies-you-kill-have-a-chance-to-explode-dealing-a-tenth-of-their-maximum-life-as-damage-of-a-random-element",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2360921519",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173734,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Quantity of Gold Dropped by Slain Enemies",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(8-12)% increased Quantity of Gold Dropped by Slain Enemies",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-quantity-of-gold-dropped-by-slain-enemies",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_253956903",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173754,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Life Recovery rate per #% missing Unreserved Life",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "2% increased Life Recovery rate per 5% missing Unreserved Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-life-recovery-rate-per-missing-unreserved-life",
+   "listingCount": 1
+  },
+  {
+   "id": 173797,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% chance to gain a Frenzy Charge on Hit",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "3% chance to gain a Frenzy Charge on Hit",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-chance-to-gain-a-frenzy-charge-on-hit",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2323242761",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173824,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% of Damage taken from Stunning Hits is Recovered as Life",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(10-14)% of Damage taken from Stunning Hits is Recovered as Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 3030,
+   "exaltedValue": 5827,
+   "divineValue": 25.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-of-damage-taken-from-stunning-hits-is-recovered-as-life",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3913936991",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173729,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Minions have #% chance to deal Double Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Minions have (8-12)% chance to deal Double Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2739,
+   "exaltedValue": 5268,
+   "divineValue": 22.6,
+   "count": 2,
+   "detailsId": "coven-queens-crown-minions-have-chance-to-deal-double-damage",
+   "listingCount": 2
+  },
+  {
+   "id": 173811,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Skills fire an additional Projectile if you've used a Movement Skill Recently",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Skills fire an additional Projectile if you've used a Movement Skill Recently",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2691,
+   "exaltedValue": 5174,
+   "divineValue": 22.2,
+   "count": 2,
+   "detailsId": "coven-queens-crown-skills-fire-an-additional-projectile-if-youve-used-a-movement-skill-recently",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2809802678",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173919,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Impale Effect",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(16-20)% increased Impale Effect",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2666,
+   "exaltedValue": 5128,
+   "divineValue": 22.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-impale-effect",
+   "listingCount": 1
+  },
+  {
+   "id": 173992,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Damage with Hits against Chilled Enemies",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(25-35)% increased Damage with Hits against Chilled Enemies",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2545,
+   "exaltedValue": 4895,
+   "divineValue": 21.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-increased-damage-with-hits-against-chilled-enemies",
+   "listingCount": 3
+  },
+  {
+   "id": 173612,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Evasion Rating from Equipped Helmet and Boots",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(38-49)% increased Evasion Rating from Equipped Helmet and Boots",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-increased-evasion-rating-from-equipped-helmet-and-boots",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_623823763",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173685,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% chance to gain a Power Charge on Hit",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(2-3)% chance to gain a Power Charge on Hit",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2424,
+   "exaltedValue": 4662,
+   "divineValue": 20.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-chance-to-gain-a-power-charge-on-hit",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1453197917",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173800,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Enemies near your Banner take #% increased Fire Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Enemies near your Banner take (6-8)% increased Fire Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2363,
+   "exaltedValue": 4545,
+   "divineValue": 19.5,
+   "count": 2,
+   "detailsId": "coven-queens-crown-enemies-near-your-banner-take-increased-fire-damage",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_4163360392",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173940,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+#% to Physical Damage over Time Multiplier",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+10% to Physical Damage over Time Multiplier",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2303,
+   "exaltedValue": 4428,
+   "divineValue": 19.0,
+   "count": 2,
+   "detailsId": "coven-queens-crown-to-physical-damage-over-time-multiplier",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1314617696",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173649,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% chance for a Coin Shower on Kill",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "2% chance for a Coin Shower on Kill",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2279,
+   "exaltedValue": 4382,
+   "divineValue": 18.8,
+   "count": 5,
+   "detailsId": "coven-queens-crown-chance-for-a-coin-shower-on-kill",
+   "listingCount": 5
+  },
+  {
+   "id": 173763,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Hits have #% chance to treat Enemy Monster Fire Resistance values as inverted",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Hits have (10-15)% chance to treat Enemy Monster Fire Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2254,
+   "exaltedValue": 4335,
+   "divineValue": 18.6,
+   "count": 4,
+   "detailsId": "coven-queens-crown-hits-have-chance-to-treat-enemy-monster-fire-resistance-values-as-inverted",
+   "listingCount": 4
+  },
+  {
+   "id": 173902,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Bleeding you inflict deals Damage #% Faster",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Bleeding you inflict deals Damage (10-15)% Faster",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 2149,
+   "exaltedValue": 4133,
+   "divineValue": 17.73,
+   "count": 2,
+   "detailsId": "coven-queens-crown-bleeding-you-inflict-deals-damage-faster",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3828375170",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173732,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Hits have #% chance to treat Enemy Monster Cold Resistance values as inverted",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Hits have (10-14)% chance to treat Enemy Monster Cold Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1818,
+   "exaltedValue": 3496,
+   "divineValue": 15.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-hits-have-chance-to-treat-enemy-monster-cold-resistance-values-as-inverted",
+   "listingCount": 1
+  },
+  {
+   "id": 173656,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+#% to maximum Fire Resistance",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+(2-3)% to maximum Fire Resistance",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1757,
+   "exaltedValue": 3380,
+   "divineValue": 14.5,
+   "count": 6,
+   "detailsId": "coven-queens-crown-to-maximum-fire-resistance",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_4095671657",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 6
+  },
+  {
+   "id": 173684,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Projectiles deal #% increased Damage with Hits and Ailments for each Enemy Pierced",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Projectiles deal (15-19)% increased Damage with Hits and Ailments for each Enemy Pierced",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1697,
+   "exaltedValue": 3263,
+   "divineValue": 14.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-projectiles-deal-increased-damage-with-hits-and-ailments-for-each-enemy-pierced",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_883169830",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 173776,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% chance to gain Phasing on Hit",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(4-6)% chance to gain Phasing on Hit",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-chance-to-gain-phasing-on-hit",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_62884658",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 173896,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Skills Supported by Unleash have #% increased Seal gain frequency",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Skills Supported by Unleash have (15-20)% increased Seal gain frequency",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-skills-supported-by-unleash-have-increased-seal-gain-frequency",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1504513372",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173975,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+# to maximum number of Skeletons",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+(1-2) to maximum number of Skeletons",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1454,
+   "exaltedValue": 2797,
+   "divineValue": 12.0,
+   "count": 1,
+   "detailsId": "coven-queens-crown-to-maximum-number-of-skeletons",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1225383362",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 1
+  },
+  {
+   "id": 173982,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+# to maximum Life",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "+80 to maximum Life",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1418,
+   "exaltedValue": 2727,
+   "divineValue": 11.7,
+   "count": 2,
+   "detailsId": "coven-queens-crown-to-maximum-life",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3299347043",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173880,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% of Physical Damage from Hits taken as Fire Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(5-6)% of Physical Damage from Hits taken as Fire Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1394,
+   "exaltedValue": 2680,
+   "divineValue": 11.5,
+   "count": 2,
+   "detailsId": "coven-queens-crown-of-physical-damage-from-hits-taken-as-fire-damage",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3342989455",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173672,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Global Physical Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "(22-30)% increased Global Physical Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1333,
+   "exaltedValue": 2564,
+   "divineValue": 11.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-increased-global-physical-damage",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_1310194496",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 173609,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Withered you Inflict expires #% slower",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Withered you Inflict expires (15-20)% slower",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1248,
+   "exaltedValue": 2401,
+   "divineValue": 10.3,
+   "count": 4,
+   "detailsId": "coven-queens-crown-withered-you-inflict-expires-slower",
+   "listingCount": 4
+  },
+  {
+   "id": 173607,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Immune to Hinder",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Immune to Hinder",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 4,
+   "detailsId": "coven-queens-crown-immune-to-hinder",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3660138886",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 4
+  },
+  {
+   "id": 173798,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Hits have #% chance to treat Enemy Monster Lightning Resistance values as inverted",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Hits have (11-15)% chance to treat Enemy Monster Lightning Resistance values as inverted",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-hits-have-chance-to-treat-enemy-monster-lightning-resistance-values-as-inverted",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2705969278",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 3
+  },
+  {
+   "id": 173907,
+   "name": "Greater Incarnation of Fear's Head",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhRmVhckhlYWQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/417a874269/VisceraFearHead.png",
+   "variant": "Your Chaos Damage can Freeze",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "Your Chaos Damage can Freeze",
+     "optional": false
+    }
+   ],
+   "itemType": "Head",
+   "chaosValue": 1212,
+   "exaltedValue": 2331,
+   "divineValue": 10.0,
+   "count": 7,
+   "detailsId": "greater-incarnation-of-fears-head-your-chaos-damage-can-freeze",
+   "listingCount": 7
+  },
+  {
+   "id": 173870,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "+#% chance to Suppress Spell Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "+(9-12)% chance to Suppress Spell Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1164,
+   "exaltedValue": 2238,
+   "divineValue": 9.6,
+   "count": 7,
+   "detailsId": "coven-queens-crown-chance-to-suppress-spell-damage",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3680664274",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 7
+  },
+  {
+   "id": 173841,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% increased Strength",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(4-6)% increased Strength",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1139,
+   "exaltedValue": 2191,
+   "divineValue": 9.4,
+   "count": 5,
+   "detailsId": "coven-queens-crown-increased-strength",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_734614379",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 5
+  },
+  {
+   "id": 173740,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Regenerate #% of Life per second if you have been Hit Recently",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Regenerate (3.1-3.8)% of Life per second if you have been Hit Recently",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 1079,
+   "exaltedValue": 2074,
+   "divineValue": 8.9,
+   "count": 2,
+   "detailsId": "coven-queens-crown-regenerate-of-life-per-second-if-you-have-been-hit-recently",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_2201614328",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 2
+  },
+  {
+   "id": 173864,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% chance that if you would gain Power Charges, you instead gain up to",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(9-12)% chance that if you would gain Power Charges, you instead gain up to",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 993.8,
+   "exaltedValue": 1911,
+   "divineValue": 8.2,
+   "count": 5,
+   "detailsId": "coven-queens-crown-chance-that-if-you-would-gain-power-charges-you-instead-gain-up-to",
+   "listingCount": 5
+  },
+  {
+   "id": 173702,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Consecrated Ground you create grants #% reduced damage taken to you and Allies",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Consecrated Ground you create grants (4-6)% reduced damage taken to you and Allies",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 3,
+   "detailsId": "coven-queens-crown-consecrated-ground-you-create-grants-reduced-damage-taken-to-you-and-allies",
+   "listingCount": 3
+  },
+  {
+   "id": 173710,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "#% of Lightning Damage from Hits taken as Fire Damage",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "implicitModifiers": [
+    {
+     "text": "(10-15)% of Lightning Damage from Hits taken as Fire Damage",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 969.6,
+   "exaltedValue": 1865,
+   "divineValue": 8.0,
+   "count": 7,
+   "detailsId": "coven-queens-crown-of-lightning-damage-from-hits-taken-as-fire-damage",
+   "tradeInfo": [
+    {
+     "mod": "implicit.stat_3375859421",
+     "min": 0,
+     "max": 0
+    }
+   ],
+   "listingCount": 7
+  },
+  {
+   "id": 173615,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "Your chance to cause monsters to Flee on Hit is also chance to Terrify Monsters on Hit",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "Your chance to cause monsters to Flee on Hit is also chance to Terrify Monsters on Hit",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 957.5,
+   "exaltedValue": 1841,
+   "divineValue": 7.9,
+   "count": 4,
+   "detailsId": "coven-queens-crown-your-chance-to-cause-monsters-to-flee-on-hit-is-also-chance-to-terrify-monsters-on-hit",
+   "listingCount": 4
+  },
+  {
+   "id": 173865,
+   "name": "Coven Queen's Crown",
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvVmlzY2VyYS9QaW5uYWNsZUFuZE1hcEJvc3Nlcy9WaXNjZXJhQXVndXJ5TGVhZ3VlQm9zcyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f242d0b2ca/VisceraAuguryLeagueBoss.png",
+   "variant": "your maximum number of Power Charges",
+   "itemClass": 15,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "implicitModifiers": [
+    {
+     "text": "your maximum number of Power Charges",
+     "optional": false
+    }
+   ],
+   "flavourText": "Sinew cleft from bone, the crown was placed atop her head,\neyes alight with shadow. In the gloom, the gathered witches\nwhispered reverence to the first and last Queen of Umbra.",
+   "itemType": "Head",
+   "chaosValue": 957.5,
+   "exaltedValue": 1841,
+   "divineValue": 7.9,
+   "count": 4,
+   "detailsId": "coven-queens-crown-your-maximum-number-of-power-charges",
+   "listingCount": 4
+  }
+ ]
+}

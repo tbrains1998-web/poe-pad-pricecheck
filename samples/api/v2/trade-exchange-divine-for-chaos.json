@@ -1,0 +1,271 @@
+{
+ "id": "H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUsrPy8nMS1Wq1VHKSCxLVbKKVkrOSMwvVorVUSpPzCsBCaRkloGUxNYCAI9KQ6JBAAAA",
+ "complexity": null,
+ "result": {
+  "f18341992978c8501d0ba6db8a719f623db247859e634243238389": {
+   "id": "65ce47afc2f18341992978c8501d0ba6db8a719f623db247859e634243238389",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:13:38+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 1,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 9,
+       "id": "65ce47afc2f18341992978c8501d0ba6db8a719f623db247859e634243238389",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "46578f487f2f21022f7f39f5019b2dc7d5346f0a8b0e91a2b6501a": {
+   "id": "7c5939394746578f487f2f21022f7f39f5019b2dc7d5346f0a8b0e91a2b6501a",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T09:48:51+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "ko_KR",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 1,
+       "whisper": "{0} 카오스 오브"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 1,
+       "id": "7c5939394746578f487f2f21022f7f39f5019b2dc7d5346f0a8b0e91a2b6501a",
+       "whisper": "{0} 신성한 오브"
+      }
+     }
+    ],
+    "whisper": "@SellerChar 안녕하세요, Covens 리그의 {0}(을)를 {1}(으)로 구매하고 싶습니다"
+   }
+  },
+  "3353de00546588be665793cb88af74b5efa343d179de25b8bbfe81": {
+   "id": "4b339f1f5f3353de00546588be665793cb88af74b5efa343d179de25b8bbfe81",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:12:09+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 135,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 6,
+       "id": "4b339f1f5f3353de00546588be665793cb88af74b5efa343d179de25b8bbfe81",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "9bcb8b8a58b87985d2ecbdd81769194574d55a8f3d907d463e10dd": {
+   "id": "a80642a0029bcb8b8a58b87985d2ecbdd81769194574d55a8f3d907d463e10dd",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:04:01+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 145,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 1,
+       "id": "a80642a0029bcb8b8a58b87985d2ecbdd81769194574d55a8f3d907d463e10dd",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "8148ef8f9b3a53f7923c414dbb1292870095d6a7d5769ff45739a2": {
+   "id": "24468f5dd98148ef8f9b3a53f7923c414dbb1292870095d6a7d5769ff45739a2",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:08:20+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 148,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 1,
+       "id": "24468f5dd98148ef8f9b3a53f7923c414dbb1292870095d6a7d5769ff45739a2",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "39c3b266acade7a789ab31e6044d4d4bb7f671e21a57703c5f2477": {
+   "id": "3112ec3cdb39c3b266acade7a789ab31e6044d4d4bb7f671e21a57703c5f2477",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-15T19:53:18+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 173,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 1,
+       "id": "3112ec3cdb39c3b266acade7a789ab31e6044d4d4bb7f671e21a57703c5f2477",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "f730d50f3599aa7835aa4aae3ae33958afb6647677f4a9c6ced6bb": {
+   "id": "0589b3b665f730d50f3599aa7835aa4aae3ae33958afb6647677f4a9c6ced6bb",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:13:56+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 175,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 3,
+       "id": "0589b3b665f730d50f3599aa7835aa4aae3ae33958afb6647677f4a9c6ced6bb",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  },
+  "2b289ffe36471e6a020b95367f9a3fd0a6a7165c2b39c8d44f282e": {
+   "id": "af89c416062b289ffe36471e6a020b95367f9a3fd0a6a7165c2b39c8d44f282e",
+   "item": null,
+   "listing": {
+    "indexed": "2026-11-16T10:10:41+00:00",
+    "account": {
+     "name": "SellerAccount#0000",
+     "online": {
+      "league": "Covens"
+     },
+     "lastCharacterName": "SellerChar",
+     "language": "en_US",
+     "realm": "pc"
+    },
+    "offers": [
+     {
+      "exchange": {
+       "currency": "chaos",
+       "amount": 600,
+       "whisper": "{0} Chaos Orb"
+      },
+      "item": {
+       "currency": "divine",
+       "amount": 1,
+       "stock": 6,
+       "id": "af89c416062b289ffe36471e6a020b95367f9a3fd0a6a7165c2b39c8d44f282e",
+       "whisper": "{0} Divine Orb"
+      }
+     }
+    ],
+    "whisper": "@SellerChar Hi, I'd like to buy your {0} for my {1} in Covens"
+   }
+  }
+ },
+ "total": 8
+}

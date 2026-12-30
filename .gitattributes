@@ -1,0 +1,2 @@
+# keep every byte as it is: a test compares the data files byte for byte
+* -text

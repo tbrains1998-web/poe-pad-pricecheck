@@ -1,0 +1,1232 @@
+{
+ "lines": [
+  {
+   "id": 169604,
+   "name": "Grand Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/52f0b42c56/lifeflask5.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 20399,
+   "exaltedValue": 39229,
+   "divineValue": 168.3,
+   "count": 1,
+   "detailsId": "grand-life-flask-82",
+   "listingCount": 1
+  },
+  {
+   "id": 168428,
+   "name": "Colossal Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png",
+   "levelRequired": 83,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 2043,
+   "exaltedValue": 3928,
+   "divineValue": 16.85,
+   "count": 2,
+   "detailsId": "colossal-life-flask-83",
+   "listingCount": 2
+  },
+  {
+   "id": 168424,
+   "name": "Hallowed Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/67262f06f5/lifeflask9.png",
+   "levelRequired": 83,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 46.0,
+   "exaltedValue": 88.46,
+   "divineValue": 0.38,
+   "count": 3,
+   "detailsId": "hallowed-life-flask-83",
+   "listingCount": 3
+  },
+  {
+   "id": 168482,
+   "name": "Iron Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 28.5,
+   "exaltedValue": 54.81,
+   "divineValue": 0.24,
+   "count": 8,
+   "detailsId": "iron-flask-85",
+   "listingCount": 8
+  },
+  {
+   "id": 168350,
+   "name": "Iron Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/4271294c48/Wardflask01.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 23.9,
+   "exaltedValue": 45.96,
+   "divineValue": 0.2,
+   "count": 11,
+   "detailsId": "iron-flask-84",
+   "listingCount": 11
+  },
+  {
+   "id": 168485,
+   "name": "Hallowed Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/67262f06f5/lifeflask9.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 23.1,
+   "exaltedValue": 44.42,
+   "divineValue": 0.19,
+   "count": 4,
+   "detailsId": "hallowed-life-flask-84",
+   "listingCount": 4
+  },
+  {
+   "id": 168377,
+   "name": "Granite Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/101bce8899/granite.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 169,
+   "detailsId": "granite-flask-82",
+   "listingCount": 169
+  },
+  {
+   "id": 168463,
+   "name": "Silver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 399,
+   "detailsId": "silver-flask-85",
+   "listingCount": 501
+  },
+  {
+   "id": 168464,
+   "name": "Quicksilver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
+   "levelRequired": 85,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": -0.66,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -0.66
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 399,
+   "detailsId": "quicksilver-flask-85",
+   "listingCount": 1076
+  },
+  {
+   "id": 168472,
+   "name": "Granite Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/425d5f6b4c/granite.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -10.71,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -10.71
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 15.0,
+   "exaltedValue": 28.85,
+   "divineValue": 0.12,
+   "count": 399,
+   "detailsId": "granite-flask-85",
+   "listingCount": 589
+  },
+  {
+   "id": 168323,
+   "name": "Granite Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/101bce8899/granite.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 9.38,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     9.38
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 14.0,
+   "exaltedValue": 26.92,
+   "divineValue": 0.12,
+   "count": 399,
+   "detailsId": "granite-flask-83",
+   "listingCount": 469
+  },
+  {
+   "id": 168332,
+   "name": "Granite Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/425d5f6b4c/granite.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -6.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -6.67
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 14.0,
+   "exaltedValue": 26.92,
+   "divineValue": 0.12,
+   "count": 399,
+   "detailsId": "granite-flask-84",
+   "listingCount": 1139
+  },
+  {
+   "id": 168345,
+   "name": "Diamond Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -4.31,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -4.31
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 10.0,
+   "exaltedValue": 19.23,
+   "divineValue": 0.08,
+   "count": 183,
+   "detailsId": "diamond-flask-82",
+   "listingCount": 183
+  },
+  {
+   "id": 168442,
+   "name": "Colossal Mana Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png",
+   "levelRequired": 83,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Mana Flask",
+   "chaosValue": 10.0,
+   "exaltedValue": 19.23,
+   "divineValue": 0.08,
+   "count": 1,
+   "detailsId": "colossal-mana-flask-83",
+   "listingCount": 1
+  },
+  {
+   "id": 168462,
+   "name": "Diamond Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/5f46f59057/diamond.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -25.09,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -25.09
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 10.0,
+   "exaltedValue": 19.23,
+   "divineValue": 0.08,
+   "count": 399,
+   "detailsId": "diamond-flask-85",
+   "listingCount": 556
+  },
+  {
+   "id": 168395,
+   "name": "Silver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -8.65,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -8.65
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 9.5,
+   "exaltedValue": 18.27,
+   "divineValue": 0.08,
+   "count": 151,
+   "detailsId": "silver-flask-82",
+   "listingCount": 151
+  },
+  {
+   "id": 168324,
+   "name": "Silver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -31.3,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -31.3
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 9.0,
+   "exaltedValue": 17.31,
+   "divineValue": 0.07,
+   "count": 399,
+   "detailsId": "silver-flask-84",
+   "listingCount": 1200
+  },
+  {
+   "id": 168326,
+   "name": "Silver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -10.89,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -10.89
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 9.0,
+   "exaltedValue": 17.31,
+   "divineValue": 0.07,
+   "count": 399,
+   "detailsId": "silver-flask-83",
+   "listingCount": 520
+  },
+  {
+   "id": 168415,
+   "name": "Iron Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -5.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -5.26
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 9.0,
+   "exaltedValue": 17.31,
+   "divineValue": 0.07,
+   "count": 14,
+   "detailsId": "iron-flask-83",
+   "listingCount": 14
+  },
+  {
+   "id": 168451,
+   "name": "Sacred Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 8.2,
+   "exaltedValue": 15.77,
+   "divineValue": 0.07,
+   "count": 2,
+   "detailsId": "sacred-life-flask-83",
+   "listingCount": 2
+  },
+  {
+   "id": 168344,
+   "name": "Diamond Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/5f46f59057/diamond.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -20,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -20
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 8.0,
+   "exaltedValue": 15.38,
+   "divineValue": 0.07,
+   "count": 399,
+   "detailsId": "diamond-flask-83",
+   "listingCount": 601
+  },
+  {
+   "id": 168465,
+   "name": "Divine Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 166.7,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     166.7
+    ]
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 8.0,
+   "exaltedValue": 15.38,
+   "divineValue": 0.07,
+   "count": 399,
+   "detailsId": "divine-life-flask-84",
+   "listingCount": 888
+  },
+  {
+   "id": 168470,
+   "name": "Quartz Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 60,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     60
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 8.0,
+   "exaltedValue": 15.38,
+   "divineValue": 0.07,
+   "count": 363,
+   "detailsId": "quartz-flask-85",
+   "listingCount": 363
+  },
+  {
+   "id": 168335,
+   "name": "Diamond Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -36.36,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -36.36
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 7.0,
+   "exaltedValue": 13.46,
+   "divineValue": 0.06,
+   "count": 399,
+   "detailsId": "diamond-flask-84",
+   "listingCount": 1261
+  },
+  {
+   "id": 168477,
+   "name": "Eternal Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 40,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     40
+    ]
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 7.0,
+   "exaltedValue": 13.46,
+   "divineValue": 0.06,
+   "count": 366,
+   "detailsId": "eternal-life-flask-84",
+   "listingCount": 366
+  },
+  {
+   "id": 168461,
+   "name": "Jade Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -40,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -40
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 6.0,
+   "exaltedValue": 11.54,
+   "divineValue": 0.05,
+   "count": 399,
+   "detailsId": "jade-flask-85",
+   "listingCount": 554
+  },
+  {
+   "id": 168469,
+   "name": "Sulphur Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/63fbfd35d3/gold.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -14.29,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -14.29
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 6.0,
+   "exaltedValue": 11.54,
+   "divineValue": 0.05,
+   "count": 338,
+   "detailsId": "sulphur-flask-85",
+   "listingCount": 338
+  },
+  {
+   "id": 168336,
+   "name": "Quicksilver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/3f8edd74f2/sprint.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -41.52,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -41.52
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 399,
+   "detailsId": "quicksilver-flask-84",
+   "listingCount": 2145
+  },
+  {
+   "id": 168346,
+   "name": "Quicksilver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -30.56,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -30.56
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 399,
+   "detailsId": "quicksilver-flask-83",
+   "listingCount": 1028
+  },
+  {
+   "id": 168349,
+   "name": "Divine Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 150,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     150
+    ]
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 399,
+   "detailsId": "divine-life-flask-83",
+   "listingCount": 444
+  },
+  {
+   "id": 168387,
+   "name": "Sulphur Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -16.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -16.67
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 91,
+   "detailsId": "sulphur-flask-82",
+   "listingCount": 91
+  },
+  {
+   "id": 168389,
+   "name": "Eternal Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 117.4,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     117.4
+    ]
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 142,
+   "detailsId": "eternal-life-flask-83",
+   "listingCount": 142
+  },
+  {
+   "id": 168403,
+   "name": "Eternal Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 20.48,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     20.48
+    ]
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 67,
+   "detailsId": "eternal-life-flask-82",
+   "listingCount": 67
+  },
+  {
+   "id": 168409,
+   "name": "Quicksilver Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 335,
+   "detailsId": "quicksilver-flask-82",
+   "listingCount": 335
+  },
+  {
+   "id": 168468,
+   "name": "Basalt Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RvbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/00261d09db/stone.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 66.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     66.67
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 327,
+   "detailsId": "basalt-flask-85",
+   "listingCount": 327
+  },
+  {
+   "id": 168475,
+   "name": "Ruby Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/e6ecc91189/ruby.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -16.67,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -16.67
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 399,
+   "detailsId": "ruby-flask-85",
+   "listingCount": 757
+  },
+  {
+   "id": 168476,
+   "name": "Gold Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29sZEZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmcyI6dHJ1ZX1d/0de293b349/GoldFlask.png",
+   "levelRequired": 85,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 5.26,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     5.26
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 91,
+   "detailsId": "gold-flask-85",
+   "listingCount": 91
+  },
+  {
+   "id": 168492,
+   "name": "Colossal Mana Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png",
+   "levelRequired": 84,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Mana Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 1,
+   "detailsId": "colossal-mana-flask-84",
+   "listingCount": 1
+  },
+  {
+   "id": 168496,
+   "name": "Sacred Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 1,
+   "detailsId": "sacred-life-flask-82",
+   "listingCount": 1
+  },
+  {
+   "id": 168552,
+   "name": "Giant Life Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/13cd1c8a08/lifeflask6.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "itemType": "Life Flask",
+   "chaosValue": 5.0,
+   "exaltedValue": 9.62,
+   "divineValue": 0.04,
+   "count": 1,
+   "detailsId": "giant-life-flask-84",
+   "listingCount": 1
+  },
+  {
+   "id": 168329,
+   "name": "Sulphur Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/4046c9cdb4/gold.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -20,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -20
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.8,
+   "exaltedValue": 9.23,
+   "divineValue": 0.04,
+   "count": 224,
+   "detailsId": "sulphur-flask-83",
+   "listingCount": 224
+  },
+  {
+   "id": 168372,
+   "name": "Jade Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png",
+   "levelRequired": 82,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -33.82,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -33.82
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.5,
+   "exaltedValue": 8.65,
+   "divineValue": 0.04,
+   "count": 212,
+   "detailsId": "jade-flask-82",
+   "listingCount": 212
+  },
+  {
+   "id": 168322,
+   "name": "Sulphur Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -42.45,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -42.45
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 399,
+   "detailsId": "sulphur-flask-84",
+   "listingCount": 547
+  },
+  {
+   "id": 168334,
+   "name": "Jade Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZzIjp0cnVlfV0/1acca1132e/evasionflask01.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -42.86,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -42.86
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 399,
+   "detailsId": "jade-flask-84",
+   "listingCount": 1347
+  },
+  {
+   "id": 168352,
+   "name": "Quartz Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 399,
+   "detailsId": "quartz-flask-84",
+   "listingCount": 697
+  },
+  {
+   "id": 168360,
+   "name": "Quartz Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     33.33
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 329,
+   "detailsId": "quartz-flask-83",
+   "listingCount": 329
+  },
+  {
+   "id": 168378,
+   "name": "Jade Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png",
+   "levelRequired": 83,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": -36.51,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     -36.51
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 399,
+   "detailsId": "jade-flask-83",
+   "listingCount": 603
+  },
+  {
+   "id": 168392,
+   "name": "Quartz Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png",
+   "levelRequired": 82,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 33.33,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     33.33
+    ]
+   },
+   "itemType": "Utility Flask",
+   "chaosValue": 4.0,
+   "exaltedValue": 7.69,
+   "divineValue": 0.03,
+   "count": 134,
+   "detailsId": "quartz-flask-82",
+   "listingCount": 134
+  },
+  {
+   "id": 168414,
+   "name": "Hallowed Mana Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png",
+   "levelRequired": 83,
+   "itemClass": 0,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Mana Flask",
+   "chaosValue": 3.8,
+   "exaltedValue": 7.31,
+   "divineValue": 0.03,
+   "count": 10,
+   "detailsId": "hallowed-mana-flask-83",
+   "listingCount": 10
+  },
+  {
+   "id": 168487,
+   "name": "Hallowed Mana Flask",
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png",
+   "levelRequired": 84,
+   "itemClass": 1,
+   "sparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ]
+   },
+   "itemType": "Mana Flask",
+   "chaosValue": 3.6,
+   "exaltedValue": 6.92,
+   "divineValue": 0.03,
+   "count": 7,
+   "detailsId": "hallowed-mana-flask-84",
+   "listingCount": 7
+  }
+ ]
+}
